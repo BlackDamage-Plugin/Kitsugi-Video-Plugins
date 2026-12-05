@@ -1,0 +1,976 @@
+﻿anahtar,İngilizce (kaynak),Önerilen Türkçe
+morphe_glass_menus_screen_title,Glass menus,Cam menüler
+morphe_glass_menus_title,Enable glass menus,Cam menüleri etkinleştir
+morphe_glass_menus_summary,"Show frosted menus on Android 12+ devices. The system blurs the picture behind a menu in real time when window blur is on, and the app blurs a copy of it when window blur is off. With Battery saver on, menus keep a plain, readable tint without blur.","Android 12+ cihazlarda buzlu menüler gösterir. Pencere bulanıklığı açıkken sistem menünün arkasındaki görüntüyü gerçek zamanlı bulanıklaştırır; kapalıyken uygulama bir kopyasını bulanıklaştırır. Pil tasarrufu açıkken menüler bulanıklık olmadan düz, okunabilir bir renkte kalır"
+morphe_glass_menus_opacity_title,Glass opacity,Cam saydamlığı
+morphe_glass_menus_blur_title,Background blur,Arka plan bulanıklığı
+morphe_glass_menus_dim_title,Dim behind the menu,Menü arkasını karart
+morphe_glass_snackbars_title,Glass snack bars,Cam bildirim çubukları
+morphe_glass_snackbars_summary,"Show snack bars, such as Saved to Watch later, as frosted glass in the colors of the app theme.","""Daha sonra izle'ye kaydedildi"" gibi bilgi çubuklarını uygulama temasının renklerinde buzlu cam olarak gösterir"
+morphe_glass_menus_video_tint_title,Video color tint,Video renk tonu
+morphe_glass_menus_video_tint_summary,"Tint menus over a video, such as Shorts, with the colors of the video, and keep their text readable on bright scenes. When the system blurs the menu, the tint is set once, as the menu opens.","Shorts gibi videonun üzerindeki menüleri videonun renkleriyle tonlandır ve parlak sahnelerde metinlerini okunur tut. Sistem menüyü bulanıklaştırırken ton, menü açılırken bir kez ayarlanır"
+morphe_glass_menus_video_rate_title,Video glass update rate,Video camı yenileme hızı
+morphe_glass_menus_video_rate_summary,"How closely the blurred picture and the tint follow a video when window blur is off and the app blurs a copy of it. With window blur on, the system blurs the video in real time and this setting is not used.",Pencere bulanıklığı kapalıyken ve uygulama bir kopyayı bulanıklaştırırken bulanık görüntünün ve tonun videoyu ne kadar yakından takip edeceği. Pencere bulanıklığı açıkken sistem videoyu gerçek zamanlı bulanıklaştırır ve bu ayar kullanılmaz
+morphe_glass_menus_video_rate_entry_1,"Real time (every frame, uses more battery)","Gerçek zamanlı (her karede, daha fazla pil tüketir)"
+morphe_glass_menus_video_rate_entry_2,Smooth (default),Akıcı (varsayılan)
+morphe_glass_menus_video_rate_entry_3,Battery saver (every few seconds),Pil tasarrufu (birkaç saniyede bir)
+morphe_glass_menus_video_rate_entry_4,"Static (once, when the menu opens)","Sabit (bir kez, menü açılırken)"
+revanced_patches_update_notice_title,Patches update notice,Yamalar güncelleme bildirimi
+revanced_patches_update_check_title,Check now,Şimdi denetle
+revanced_patches_update_check_summary,"Check for newer patches now, including skipped versions. When notices are off, use the installed patches channel.",Atlanan sürümler de dâhil olmak üzere daha yeni yamaları şimdi denetler. Bildirimler kapalıyken yüklü yamalar kanalını kullanın
+revanced_patches_update_off,Off,Kapalı
+revanced_patches_update_stable,Stable,Kararlı
+revanced_patches_update_development,Development,Geliştirme
+revanced_patches_update_title,Patches update available,Yamalar güncellemesi mevcut
+revanced_patches_update_message,"""Installed patches: %1$s\nNew patches: %2$s\n\nRe-patch with Manager to update. This notice does not download or install APKs.""","""Yüklü yamalar: %1$s\nYeni yamalar: %2$s\n\nGüncellemek için Manager ile yeniden yamalayın. Bu bildirim APK indirmez veya kurmaz."""
+revanced_patches_update_manager,Open Manager,Manager'ı aç
+revanced_patches_update_later,Later,Daha sonra
+revanced_patches_update_skip,Skip this version,Bu sürümü atla
+revanced_patches_update_checking,Checking for patches updates…,Yamalar güncellemeleri denetleniyor…
+revanced_patches_update_current,Your patches are up to date for this channel.,Bu kanal için yamalarınız güncel
+revanced_patches_update_error,Could not check for patches updates. Try again later.,Yamalar güncellemeleri denetlenemedi. Daha sonra yeniden deneyin
+revanced_preference_screen_about_title,About,Hakkında
+morphe_debug_feature_flags_manager_action_force_off,Block,Engelle
+morphe_debug_feature_flags_manager_action_force_on,Force on,Zorla açık
+morphe_debug_feature_flags_manager_action_remove,Remove,Kaldır
+morphe_debug_feature_flags_manager_bisect_absent,Behavior is not present,Davranış mevcut değil
+morphe_debug_feature_flags_manager_bisect_cancel,Cancel binary search,İkili aramayı iptal et
+morphe_debug_feature_flags_manager_bisect_canceled,Binary search canceled,İkili arama iptal edildi
+morphe_debug_feature_flags_manager_bisect_exhausted,"""Could not find a feature flag.\n\nThe app behavior does not appear to be controlled by a feature flag""","""Bir özellik bayrağı bulunamadı.\n\nUygulama davranışı bir özellikle bayrağıyla denetleniyor gibi görünmüyor"""
+morphe_debug_feature_flags_manager_bisect_exhausted_multiple,"""Could not find a single feature flag.\n\nThe behavior went away earlier in the search, so more than one flag may be involved or one of the answers was wrong""","""Tek bir özellik bayrağı bulunamadı.\n\nDavranış aramanın daha önceki aşamasında kayboldu; birden fazla bayrak devrede olabilir ya da cevaplardan biri yanlıştı"""
+morphe_debug_feature_flags_manager_bisect_found,"""Feature flag %s causes the behavior.\n\nIt is now blocked""","""%s özellik bayrağı davranışı neden oluyor.\n\nŞimdi engellendi"""
+morphe_debug_feature_flags_manager_bisect_in_progress,Feature flag search in progress,Özellik bayrağı araması sürüyor
+morphe_debug_feature_flags_manager_bisect_no_candidates,"""No feature flags to search.\n\nOnly flags that the app has hit and are not currently forced on can be used in a binary search""","""Aranacak özellik bayrağı yok.\n\nİkili aramada yalnızca uygulamanın karşılaştığı ve şu anda zorla açık olmayan bayraklar kullanılabilir"""
+morphe_debug_feature_flags_manager_bisect_present,Behavior is present,Davranış mevcut
+morphe_debug_feature_flags_manager_bisect_start_button,Start,Başlat
+morphe_debug_feature_flags_manager_bisect_start_message,"""Finds which feature flag causes an app behavior.\n\nHalf of the %s flags are blocked, and after each restart you tell if the behavior is still present.\n\nReproduce the behavior once before starting, otherwise flags the app has not asked for yet are missing from the search""","""Hangi özellik bayrağının uygulama davranışına neden olduğunu bulur.\n\n%s bayrağın yarısı engellenir ve her yeniden başlatmadan sonra davranışın hâlâ mevcut olup olmadığını söylersiniz.\n\nBaşlamadan önce davranışı bir kez yeniden üretin; aksi hâlde uygulamanın henüz istemediği bayraklar aramada yer almaz"""
+morphe_debug_feature_flags_manager_bisect_status,"""Step %1$s\n\n%2$s flags left, %3$s of them blocked for this step.\n\nRestart the app, check if the behavior is present, then answer below""","""Adım %1$s\n\n%2$s bayrak kaldı, bunlardan %3$s tanesi bu adım için engellendi.\n\nUygulamayı yeniden başlatın, davranışın mevcut olup olmadığına bakın, sonra aşağıda yanıtlayın"""
+morphe_debug_feature_flags_manager_bisect_title,Binary search,İkili arama
+morphe_debug_feature_flags_manager_export_file_failed,Failed to export feature flags,Özellik bayrakları dışa aktarılamadı
+morphe_debug_feature_flags_manager_export_file_success,Feature flags exported successfully,Özellik bayrakları başarıyla dışa aktarıldı
+morphe_debug_feature_flags_manager_filter_active,Active (%s),Etkin (%s)
+morphe_debug_feature_flags_manager_filter_blocked,Blocked (%s),Engelli (%s)
+morphe_debug_feature_flags_manager_filter_forced,Forced (%s),Zorlanmış (%s)
+morphe_debug_feature_flags_manager_filter_inactive,Not active (%s),Etkin değil (%s)
+morphe_debug_feature_flags_manager_import_export_title,Export and import,Dışa ve içe aktar
+morphe_debug_feature_flags_manager_import_failed,No feature flags found,Özellik bayrağı bulunamadı
+morphe_debug_feature_flags_manager_import_file_failed,Failed to read the file,Dosya okunamadı
+morphe_debug_feature_flags_manager_import_file_success,"Feature flags loaded, tap Save to apply",Özellik bayrakları yüklendi; uygulamak için Kaydet'e dokunun
+morphe_debug_feature_flags_manager_import_success,Imported %s feature flags,%s özellik bayrağı içe aktarıldı
+morphe_debug_feature_flags_manager_search_hint,Search feature flags…,Özellik bayrağı ara…
+morphe_debug_feature_flags_manager_startup_reset,\n        Feature flag overrides were reset because the app failed to start. Any binary search was canceled\n    ,"""\n        Uygulama başlatılamadığı için özellik bayrağı geçersiz kılmaları sıfırlandı. Tüm ikili aramalar iptal edildi\n    """
+morphe_debug_feature_flags_manager_summary,Manage boolean feature flags,Boole özellik bayraklarını yönetir
+morphe_debug_feature_flags_manager_title,Feature flags manager,Özellik bayrakları yöneticisi
+morphe_debug_feature_flags_manager_toast_copied,Feature flags copied to clipboard,Özellik bayrakları panoya kopyalandı
+morphe_debug_feature_flags_manager_toast_no_flags,Restart the app to use this setting,Bu ayarı kullanmak için uygulamayı yeniden başlatın
+morphe_debug_feature_flags_manager_toast_reset,Feature flags reset,Özellik bayrakları sıfırlandı
+morphe_debug_feature_flags_manager_toast_saved,Feature flags saved,Özellik bayrakları kaydedildi
+morphe_settings_export_file,Export to file,Dosyaya dışa aktar
+morphe_settings_import_file,Import from file,Dosyadan içe aktar
+morphe_settings_save,Save,Kaydet
+revanced_about_app_info,App info,Uygulama bilgileri
+revanced_about_patch_inclusion,Recorded patch inclusion,Kaydedilen yama dâhil edilmesi
+revanced_about_patch_inclusion_summary,"Included means a patch left a settings record,\n        not that patching succeeded.\n\nNot recorded does not tell you whether a patch was excluded.","""Dâhil edildi, yamalamanın başarılı olduğunu değil bir yamanın bir ayar kaydı bıraktığını gösterir.\n\nKaydedilmedi bilgisi bir yamanın dışlanıp dışlanmadığını söylemez"""
+revanced_about_patch_not_recorded,Not recorded,Kaydedilmedi
+revanced_about_actions,Actions,İşlemler
+revanced_about_more,More,Daha fazla
+revanced_about_patches,RVX Patches,RVX Yamaları
+revanced_about_patched,Patched on,Yamalama tarihi
+revanced_about_github,GitHub,GitHub
+revanced_about_report_issue,Report an issue,Sorun bildir
+revanced_about_request_feature,Request a feature,Özellik iste
+revanced_about_credits,Credits and licences,Katkıda bulunanlar ve lisanslar
+revanced_about_copy_debug,Copy debug info,Hata ayıklama bilgilerini kopyala
+revanced_about_copied,Copied,Kopyalandı
+revanced_about_debug_format,RVX Patches: %1$s\nApp: %2$s %3$s\nPatched: %4$s\nAndroid: %5$s (SDK %6$d)\nDevice: %7$s %8$s,RVX Yamaları: %1$s\nUygulama: %2$s %3$s\nYamalama: %4$s\nAndroid: %5$s (SDK %6$d)\nCihaz: %7$s %8$s
+morphe_channel_search_failed,Could not search this channel,Bu kanalda arama yapılamadı
+morphe_channel_search_hint,Search channel,Kanalda ara
+morphe_channel_search_no_results,Nothing found on this channel,Bu kanalda hiçbir şey bulunamadı
+morphe_channel_search_results,Channel search results,Kanal arama sonuçları
+morphe_channel_search_sort_least_viewed,Least viewed,En az izlenen
+morphe_channel_search_sort_longest,Longest,En uzun
+morphe_channel_search_sort_most_viewed,Most viewed,En çok izlenen
+morphe_channel_search_sort_newest,Newest,En yeni
+morphe_channel_search_sort_oldest,Oldest,En eski
+morphe_channel_search_sort_relevance,Relevance,İlgi düzeyi
+morphe_channel_search_sort_shortest,Shortest,En kısa
+morphe_channel_search_summary,Adds a second search button on channel pages to search only that channel,Yalnızca o kanalda arama yapmak için kanal sayfalarına ikinci bir arama düğmesi ekler
+morphe_channel_search_title,Search within channel,Kanal içinde ara
+morphe_custom_branding_splash_icon_entry_same,Same as app icon,Uygulama simgesiyle aynı
+morphe_custom_branding_splash_icon_entry_stock,Stock (YouTube splash),Özgün (YouTube açılış ekranı)
+morphe_custom_branding_splash_icon_title,Splash screen icon,Açılış ekranı simgesi
+morphe_disable_notification_media_seekbar_summary,Prevents dragging the seekbar on the lock screen and notification panel,Kilit ekranında ve bildirim panelinde oynatma çubuğunun sürüklenmesini önler
+morphe_disable_notification_media_seekbar_title,Disable seekbar,Oynatma çubuğunu devre dışı bırak
+morphe_feed_card_layout_comments,Comments,Yorumlar
+morphe_feed_card_layout_corner_radius_summary,"Corner radius of the cards and of the Shorts of the feed, in dp. Restart the app to apply changes","Kartların ve akıştaki Shorts videolarının köşe yarıçapı, dp cinsinden. Değişiklikleri uygulamak için uygulamayı yeniden başlatın"
+morphe_feed_card_layout_corner_radius_title,Card corner radius,Kart köşe yarıçapı
+morphe_feed_card_layout_entry_0,Default,Varsayılan
+morphe_feed_card_layout_entry_1,Classic,Klasik
+morphe_feed_card_layout_entry_2,Cards,Kartlar
+morphe_feed_card_layout_entry_3,"Cards with like, comment and save buttons","Beğeni, yorum ve kaydet düğmeli kartlar"
+morphe_feed_card_layout_title,Feed card layout,Akış kartı düzeni
+morphe_feed_view_count_summary,"The view count of feed videos is shown at the bottom left of their thumbnails instead of below the title. Some videos, such as in shelves, may not show a view count",Akış videolarının izlenme sayısı başlığın altında değil küçük resimlerinin sol altında gösterilir. Raf gibi yerlerdeki bazı videolarda izlenme sayısı görünmeyebilir
+morphe_feed_view_count_title,Show view count on thumbnails,İzlenme sayılarını küçük resimlerde göster
+morphe_hide_feed_subtitle_views_title,Hide view counts below feed videos,Akış videolarının altındaki izlenme sayılarını gizle
+morphe_hide_feed_subtitle_views_summary,Hides recognized view counts below video titles without filtering out videos or hiding the thumbnail badge.,Videoları süzmeden veya küçük resim rozetini gizlemeden video başlıklarının altındaki tanınan izlenme sayılarını gizler
+morphe_hide_feed_subtitle_age_title,Hide upload dates below feed videos,Akış videolarının altındaki yükleme tarihlerini gizle
+morphe_hide_feed_subtitle_age_summary,"Hides recognized upload dates and relative times, such as “2 days ago”, below video titles.","Video başlıklarının altındaki tanınan yükleme tarihlerini ve ""2 gün önce"" gibi göreli zamanları gizler"
+morphe_home_feed_channel_names_title,Show channel names on Home,Ana Sayfa'da kanal adlarını göster
+morphe_home_feed_channel_names_summary,Shows channel display names instead of @handles below video titles on Home when YouTube provides the name.,YouTube adı sağladığında Ana Sayfa'da video başlıklarının altında @kullanıcı adları yerine kanal görünen adlarını gösterir
+morphe_force_animations_entry_always_off,Always off,Her zaman kapalı
+morphe_force_animations_entry_always_on,Always on,Her zaman açık
+morphe_force_animations_entry_default,Default,Varsayılan
+morphe_force_animations_title,Force animations,Animasyonları zorla
+morphe_hide_aislist_attribution_title,AiSList,AiSList
+morphe_hide_comments_gif_button_summary_off,GIF button in the comment box is shown,Yorum kutusundaki GIF düğmesi gösteriliyor
+morphe_hide_comments_gif_button_summary_on,GIF button in the comment box is hidden,Yorum kutusundaki GIF düğmesi gizli
+morphe_hide_comments_gif_button_title,Hide GIF button,GIF düğmesini gizle
+morphe_hide_comments_gifs_and_images_summary_off,GIFs and images in comments and replies are shown,Yorumlardaki ve yanıtlardaki GIF'ler ve görseller gösteriliyor
+morphe_hide_comments_gifs_and_images_summary_on,GIFs and images in comments and replies are hidden,Yorumlardaki ve yanıtlardaki GIF'ler ve görseller gizli
+morphe_hide_comments_gifs_and_images_title,Hide GIFs and images in comments,Yorumlardaki GIF'leri ve görselleri gizle
+morphe_hide_comments_live_chat_scroll_to_bottom_button_summary_off,Live chat scroll to bottom button is shown,Canlı sohbette alta kaydır düğmesi gösteriliyor
+morphe_hide_comments_live_chat_scroll_to_bottom_button_summary_on,Live chat scroll to bottom button is hidden,Canlı sohbette alta kaydır düğmesi gizli
+morphe_hide_comments_live_chat_scroll_to_bottom_button_title,Hide live chat scroll to bottom button,Canlı sohbet alta kaydır düğmesini gizle
+morphe_hide_get_premium_button_summary_off,Get Premium button in the You tab header is shown,Sen sekmesi başlığındaki Premium Al düğmesi gösteriliyor
+morphe_hide_get_premium_button_summary_on,Get Premium button in the You tab header is hidden and View channel takes the full width,Sen sekmesi başlığındaki Premium Al düğmesi gizli ve Kanalı görüntüle tüm genişliği kaplıyor
+morphe_hide_live_chat_gift_animation_and_cards_summary_off,Gift animations and cards in live chat are shown,Canlı sohbette hediye animasyonları ve kartları gösteriliyor
+morphe_hide_live_chat_gift_animation_and_cards_summary_on,Gift animations and cards in live chat are hidden,Canlı sohbette hediye animasyonları ve kartları gizli
+morphe_hide_live_chat_gift_animation_and_cards_title,Hide gift animations and cards,Hediye animasyonlarını ve kartlarını gizle
+morphe_hide_live_chat_gift_button_summary_off,Gift and Super Chat ($) buttons next to the live chat message box are shown,Canlı sohbet mesaj kutusunun yanındaki Hediye ve Süper Sohbet ($) düğmeleri gösteriliyor
+morphe_hide_live_chat_gift_button_summary_on,Gift and Super Chat ($) buttons next to the live chat message box are hidden,Canlı sohbet mesaj kutusunun yanındaki Hediye ve Süper Sohbet ($) düğmeleri gizli
+morphe_hide_live_chat_gift_button_title,Hide gift button,Hediye düğmesini gizle
+morphe_hide_members_only_videos_summary,"Hides videos with the \'Members only\' badge of channel memberships in the feeds, channel pages and related videos, and the \'Members only\' chip of the channel filter bar","Akışlarda, kanal sayfalarında ve ilgili videolarda kanal üyeliklerinin \'Yalnızca üyeler\' rozetli videolarını ve kanal filtre çubuğundaki \'Yalnızca üyeler\' çipini gizler"
+morphe_hide_members_only_videos_title,Hide \'Members only\' videos,\'Yalnızca üyeler\' videolarını gizle
+morphe_hide_notification_media_prev_next_summary,"Hides Previous and Next buttons in media notification, lock screen, and headphone controls","Bildirim, kilit ekranı ve kulaklık kontrollerindeki Önceki ve Sonraki düğmelerini gizler"
+morphe_hide_notification_media_prev_next_title,Hide Previous & Next buttons (notification controls),Önceki ve Sonraki düğmelerini gizle (bildirim kontrolleri)
+morphe_hide_search_ask_summary,Hides the Ask button and its hint in the search field,Arama alanındaki Sor düğmesini ve ipucunu gizler
+morphe_hide_search_ask_title,Hide Ask in search,Aramada Sor'u gizle
+morphe_local_queue_added,Added to queue,Kuyruğa eklendi
+morphe_local_queue_clear,Clear all,Tümünü temizle
+morphe_local_queue_empty,Nothing queued,Kuyrukta bir şey yok
+morphe_local_queue_empty_hint,Use Play next in queue on any video,Herhangi bir videoda Sıradaki oynat'ı kullanın
+morphe_local_queue_full,Queue is full,Kuyruk dolu
+morphe_local_queue_now_playing,Now playing,Şimdi oynatılıyor
+morphe_local_queue_open,Queue (%s),Kuyruk (%s)
+morphe_local_queue_play_failed,Could not start the video,Video başlatılamadı
+morphe_local_queue_play_last,Play last in queue,Kuyruğun sonunda oynat
+morphe_local_queue_play_next,Play next in queue,Kuyrukta sıradaki olarak oynat
+morphe_local_queue_playlist_unsupported,Playlists cannot be added to the queue,Oynatma listeleri kuyruğa eklenemez
+morphe_local_queue_remove,Remove,Kaldır
+morphe_local_queue_reorder,Reorder,Yeniden sırala
+morphe_local_queue_sheet_title,Queue,Kuyruk
+morphe_local_queue_summary,"""Replaces the RVX queue with one that lives on the device, plays through on its own, and can be reordered by dragging\n\nTakes priority over Unlock queue\n\nInfo: The next queued video only starts while YouTube is on screen""","""RVX kuyruğunu cihazda yaşayan, kendi kendine oynatan ve sürüklenerek yeniden sıralanabilen bir kuyrukla değiştirir\n\nKuyruğun kilidini aç'ın önünde önceliklidir\n\nBilgi: Sıradaki video yalnızca YouTube ekrandayken başlar"""
+morphe_local_queue_title,Premium-style queue,Premium tarzı kuyruk
+morphe_local_queue_unavailable,Could not add this video to the queue,Bu video kuyruğa eklenemedi
+morphe_navigation_bar_glass_size_bottom_spacing,Bottom spacing,Alt boşluk
+morphe_opaque_system_navigation_bar_light_title,Opaque system navigation bar in light theme,Açık temada opak sistem gezinme çubuğu
+morphe_opaque_system_navigation_bar_dark_title,Opaque system navigation bar in dark theme,Koyu temada opak sistem gezinme çubuğu
+morphe_opaque_system_navigation_bar_summary,Makes the area behind Android’s navigation controls solid on Android 13 and newer. Does not change the glass capsule. The Opaque navigation bar style applies to both themes.,Android 13 ve üzerinde Android'in gezinme kontrollerinin arkasındaki alanı dolgun hale getirir. Cam kapsülü değiştirmez. Opak gezinme çubuğu stili her iki temaya da uygulanır
+morphe_notification_media_screen_summary,Customize the playback controls shown on your lock screen and notification panel,Kilit ekranınızda ve bildirim panelinizde gösterilen oynatma kontrollerini özelleştirin
+morphe_notification_media_screen_title,Notification media controls,Bildirim medya kontrolleri
+morphe_offline_video_quality_2160p,4K (2160p),4K (2160p)
+morphe_pause_on_audio_interrupt_summary,Pauses instead of lowering the volume when another app briefly takes audio focus,Başka bir uygulama kısa süreliğine ses odağını aldığında sesi kısma yerine duraklatır
+morphe_pause_on_audio_interrupt_title,Pause on audio interruptions,Ses kesintilerinde duraklat
+morphe_center_playback_button_size_summary,"Resize the play, pause, and replay button and its touch area. 100% leaves the original size unchanged.","Oynat, duraklat ve yeniden oynat düğmesini ve dokunma alanını yeniden boyutlandırır. %100 özgün boyutu değiştirmez"
+morphe_center_playback_button_size_title,Play/Pause/Replay button size,Oynat/Duraklat/Yeniden oynat düğmesi boyutu
+morphe_player_icon_style_entry_auto,Automatic,Otomatik
+morphe_player_icon_style_entry_bold,Bold,Kalın
+morphe_player_icon_style_entry_custom,Custom,Özel
+morphe_player_icon_style_entry_fluent,Fluent,Fluent
+morphe_player_icon_style_entry_ionicons,Ionicons,Ionicons
+morphe_player_icon_style_entry_phosphor,Phosphor,Phosphor
+morphe_player_icon_style_entry_phosphor_duotone,Phosphor Duotone,Phosphor Duotone
+morphe_player_icon_style_entry_phosphor_fill,Phosphor Fill,Phosphor Fill
+morphe_player_icon_style_entry_phosphor_light,Phosphor Light,Phosphor Light
+morphe_player_icon_style_entry_regular,Thin,İnce
+morphe_player_icon_style_entry_sharp,Sharp,Keskin
+morphe_player_icon_style_summary,Changes the style of the player button icons. Restart the app to apply a new style,Oynatıcı düğme simgelerinin stilini değiştirir. Yeni bir stil uygulamak için uygulamayı yeniden başlatın
+morphe_player_icon_style_title,Player icon style,Oynatıcı simgesi stili
+morphe_potoken_provider_summary,"""Fixes playback issues using the built-in PoToken provider (Experimental)\n\nIf you are a YouTube Premium user, this setting may not be required""","""Yerleşik PoToken sağlayıcısını kullanarak oynatma sorunlarını düzeltir (Deneysel)\n\nYouTube Premium kullanıcısıysanız bu ayar gerekli olmayabilir"""
+morphe_potoken_provider_unavailable_summary,"""Fixes playback issues using the built-in PoToken provider (Experimental)\n\nTo use this feature, turn off \'Spoof video streams\'""","""Yerleşik PoToken sağlayıcısını kullanarak oynatma sorunlarını düzeltir (Deneysel)\n\nBu özelliği kullanmak için \'Video akışlarını taklit et\' seçeneğini kapatın"""
+morphe_preferred_caption_language_entry_off,Off,Kapalı
+morphe_proxy_allow_direct_fallback_summary,Connect directly if the proxy fails,Vekil sunucu başarısız olursa doğrudan bağlanır
+morphe_proxy_allow_direct_fallback_title,Allow direct fallback,Doğrudan bağlantı yedeğine izin ver
+morphe_proxy_auth_enabled_summary,Sends Basic authentication with proxy requests,Vekil sunucu istekleriyle Basic kimlik doğrulaması gönderir
+morphe_proxy_auth_enabled_title,Proxy authentication,Vekil sunucu kimlik doğrulaması
+morphe_proxy_auth_password_summary,Password for Basic proxy authentication,Basic vekil sunucu kimlik doğrulaması için parola
+morphe_proxy_auth_password_title,Proxy password,Vekil sunucu parolası
+morphe_proxy_auth_username_summary,Username for Basic proxy authentication,Basic vekil sunucu kimlik doğrulaması için kullanıcı adı
+morphe_proxy_auth_username_title,Proxy username,Vekil sunucu kullanıcı adı
+morphe_proxy_enabled_summary,Routes supported network requests through a configured HTTP or HTTPS proxy,Desteklenen ağ isteklerini yapılandırılmış bir HTTP veya HTTPS vekil sunucusu üzerinden yönlendirir
+morphe_proxy_enabled_title,Enable proxy,Vekil sunucuyu etkinleştir
+morphe_proxy_host_summary,Hostname or IP address of the proxy server,Vekil sunucunun ana bilgisayar adı veya IP adresi
+morphe_proxy_host_title,Proxy host,Vekil sunucu ana bilgisayarı
+morphe_proxy_https_summary,Use HTTPS to connect to the proxy server instead of HTTP,Vekil sunucuya HTTP yerine HTTPS ile bağlan
+morphe_proxy_https_title,Use HTTPS proxy,HTTPS vekil sunucusu kullan
+morphe_proxy_port_summary,Port of the proxy server,Vekil sunucunun bağlantı noktası
+morphe_proxy_port_title,Proxy port,Vekil sunucu bağlantı noktası
+morphe_proxy_screen_summary,Route supported network requests through a proxy,Desteklenen ağ isteklerini bir vekil sunucu üzerinden yönlendirir
+morphe_proxy_screen_title,Network proxy,Ağ vekil sunucusu
+morphe_queue_add_flyout_menu_summary,"Adds an additional flyout item. Enable this if \""Add to queue\"" is not shown","""Ek bir açılır menü öğesi ekler. """"Kuyruğa ekle"""" görünmüyorsa bunu etkinleştirin"""
+morphe_queue_add_flyout_menu_title,Add feed flyout queue menu item,Akış açılır menüsüne kuyruk öğesi ekle
+morphe_queue_flyout_title,Add to RVX queue,RVX kuyruğuna ekle
+morphe_queue_override_flyout_menu_summary,"""Opens the RVX queue instead of the YouTube queue\n\nNot used while Unlock queue or Premium-style queue is on""","""YouTube kuyruğu yerine RVX kuyruğunu açar\n\nKuyruğun kilidini aç veya Premium tarzı kuyruk açıkken kullanılmaz"""
+morphe_queue_override_flyout_menu_title,Override feed flyout queue button,Akış açılır menüsü kuyruk düğmesini geçersiz kıl
+morphe_queue_thumbnail_button_title,Show Add to queue on thumbnails,Küçük resimlerde Kuyruğa ekle'yi göster
+morphe_queue_thumbnail_button_summary,"Adds an upper-left queue button to supported thumbnails. The button queues the selected video, or plays it if no video is open.",Desteklenen küçük resimlere sol üstte bir kuyruk düğmesi ekler. Düğme seçili videoyu kuyruğa alır; açık video yoksa oynatır
+morphe_queue_thumbnail_unavailable,No queue is available for this video.,Bu video için kullanılabilir bir kuyruk yok
+morphe_restore_cast_play_queue_summary,"Shows Play or Queue when you select another video while casting, without leaving the receiver session",Yayın sırasında başka bir video seçtiğinizde alıcı oturumundan çıkmadan Oynat veya Kuyruk gösterir
+morphe_restore_cast_play_queue_title,Restore Cast Play/Queue,Yayında Oynat/Kuyruk'u geri getir
+morphe_ryd_feed_like_count_title,Show feed thumbnail like count,Akış küçük resimlerinde beğeni sayısını göster
+morphe_ryd_feed_like_ratio_title,Show feed thumbnail like percentage,Akış küçük resimlerinde beğeni yüzdesini göster
+morphe_search_comments_dialog_title,Search comments,Yorumlarda ara
+morphe_search_comments_search,Search,Ara
+morphe_seek_notification_media_fast_forward_length_summary,Seconds to fast forward with the Next button,"Sonraki düğmesiyle ileri sarma süresi, saniye cinsinden"
+morphe_seek_notification_media_fast_forward_length_title,Fast forward length,İleri sarma uzunluğu
+morphe_seek_notification_media_length_invalid,Seek length must be between 1 and %d seconds. Using default,Sarma uzunluğu 1 ile %d saniye arasında olmalıdır. Varsayılan kullanılıyor
+morphe_seek_notification_media_prev_next_summary,"Rewinds and fast forwards with Previous and Next buttons in media notification, lock screen, and headphone controls, instead of changing videos","Medya bildiriminde, kilit ekranında ve kulaklık kontrollerinde video değiştirmek yerine Önceki ve Sonraki düğmeleriyle geri ve ileri sarar"
+morphe_seek_notification_media_prev_next_title,Seek with Previous & Next buttons,Önceki ve Sonraki düğmeleriyle sar
+morphe_seek_notification_media_rewind_length_summary,Seconds to rewind with the Previous button,"Önceki düğmesiyle geri sarma süresi, saniye cinsinden"
+morphe_seek_notification_media_rewind_length_title,Rewind length,Geri sarma uzunluğu
+morphe_hide_seekbar_thumbnail_preview_border_title,Hide old seekbar thumbnail border,Eski oynatma çubuğu küçük resmi kenarlığını gizle
+morphe_hide_seekbar_thumbnail_preview_border_summary_on,The white thumbnail border is hidden,Beyaz küçük resim kenarlığı gizli
+morphe_hide_seekbar_thumbnail_preview_border_summary_off,The white thumbnail border is shown,Beyaz küçük resim kenarlığı gösteriliyor
+morphe_custom_seekbar_thumb_summary,Replace the seekbar thumb with an image or animated GIF. Animated images require Android 9 or newer,Oynatma çubuğu işaretçisini bir görselle veya hareketli GIF ile değiştirir. Hareketli görseller için Android 9 veya üzeri gerekir
+morphe_custom_seekbar_thumb_file_summary,Select an image or animated GIF from device storage,Cihaz deposundan bir görsel veya hareketli GIF seçin
+morphe_custom_seekbar_thumb_reset_title,Reset seekbar thumb,Oynatma çubuğu işaretçisini sıfırla
+morphe_settings_name_entry_1,ReVanced Extended,ReVanced Extended
+morphe_settings_name_entry_2,Extras,Ekstralar
+morphe_settings_name_entry_3,Tweaks,İnce Ayarlar
+morphe_settings_name_entry_4,Premium,Premium
+morphe_shorts_icon_style_entry_cairo,Cairo,Cairo
+morphe_shorts_icon_style_entry_fluent,Fluent,Fluent
+morphe_shorts_icon_style_entry_ionicons,Ionicons,Ionicons
+morphe_shorts_icon_style_entry_original,YouTube,YouTube
+morphe_shorts_icon_style_entry_outline,Outline,Çizgili
+morphe_shorts_icon_style_entry_outline_circle,Outline circle,Çizgili daire
+morphe_shorts_icon_style_entry_phosphor,Phosphor,Phosphor
+morphe_shorts_icon_style_entry_phosphor_duotone,Phosphor Duotone,Phosphor Duotone
+morphe_shorts_icon_style_entry_phosphor_light,Phosphor Light,Phosphor Light
+morphe_shorts_icon_style_entry_round,Round,Yuvarlak
+morphe_shorts_icon_style_entry_sharp,Sharp,Keskin
+morphe_shorts_icon_style_entry_youtube_outline,YouTube outline,YouTube çizgili
+morphe_shorts_icon_style_title,Shorts icon style,Shorts simgesi stili
+morphe_skip_live_shorts_summary,Skips live streams that appear in the Shorts feed,Shorts akışında görünen canlı yayınları atlar
+morphe_skip_live_shorts_title,Skip live Shorts,Canlı Shorts'ları atla
+morphe_show_full_video_title_summary,Shows long video titles below the player on two lines instead of one,Uzun video başlıklarını oynatıcının altında tek satır yerine iki satırda gösterir
+morphe_show_full_video_title_title,Show full video title,Tam video başlığını göster
+morphe_spoof_video_streams_about_mobile_web,• Experimental signed-out playback. Startup may take longer.,• Deneysel oturum açmamış oynatma. Başlangıç daha uzun sürebilir
+morphe_spoof_video_streams_about_mobile_web_unavailable,• Mobile Web is unavailable. Using the default client.,• Mobil Web kullanılamıyor. Varsayılan istemci kullanılıyor
+morphe_spoof_video_streams_about_webview_missing,"• Android System WebView is turned off or not installed.\nTurn it on and update it, or playback may fail",• Android System WebView kapalı veya kurulu değil.\nEtkinleştirin ve güncelleyin; aksi hâlde oynatma başarısız olabilir
+morphe_spoof_video_streams_about_webview_outdated,"• Android System WebView is out of date.\nUpdate it, or playback may fail",• Android System WebView güncel değil.\nGüncelleyin; aksi hâlde oynatma başarısız olabilir
+morphe_spoof_video_streams_webview_dialog_title,Android System WebView,Android System WebView
+morphe_spoof_video_streams_webview_dialog_message_missing,"""Android System WebView is unavailable.\n\nVideo playback needs Android System WebView. Turn it on and update it to the latest version.\n\nTap OK to open Android System WebView.""","""Android System WebView kullanılamıyor.\n\nVideo oynatma için Android System WebView gerekir. Etkinleştirin ve son sürüme güncelleyin.\n\nAndroid System WebView'i açmak için Tamam'a dokunun."""
+morphe_spoof_video_streams_webview_dialog_message_outdated,"""WebView is out of date (version %s).\n\nVideo playback may fail until Android System WebView is updated to the latest version.\n\nTap OK to open Android System WebView.""","""WebView güncel değil (sürüm %s).\n\nAndroid System WebView son sürüme güncellenene kadar video oynatma başarısız olabilir.\n\nAndroid System WebView'i açmak için Tamam'a dokunun."""
+morphe_spoof_video_streams_webview_dialog_ignore,Do not show again,Bir daha gösterme
+morphe_spoof_video_streams_webview_toast_not_installed,Android System WebView is not installed.\nInstall it to fix video playback,Android System WebView kurulu değil.\nVideo oynatmayı düzeltmek için kurun
+morphe_theme_entry_material_you_neutral,Material You (Neutral),Material You (Nötr)
+morphe_theme_entry_material_you_primary,Material You - Primary,Material You - Birincil
+morphe_theme_entry_material_you_secondary,Material You - Secondary,Material You - İkincil
+morphe_theme_entry_material_you_tertiary,Material You - Tertiary,Material You - Üçüncül
+morphe_theme_entry_modern_youtube,Modern YouTube,Modern YouTube
+morphe_theme_entry_patch_option,Patch option,Yama seçeneği
+morphe_theme_settings_summary,"Customize the app theme, appearance, and branding","Uygulama temasını, görünümü ve markalamayı özelleştirin"
+morphe_video_delay_bluetooth_only_summary,"Only delays the video while Bluetooth audio is connected, so the phone speaker stays in sync",Yalnızca Bluetooth sesi bağlıyken videoyu geciktirir; böylece telefon hoparlörü senkron kalır
+morphe_video_delay_bluetooth_only_title,Only delay with Bluetooth audio,Yalnızca Bluetooth sesiyle geciktir
+morphe_video_delay_button_flyout_title,Show Video delay menu,Video gecikmesi menüsünü göster
+morphe_video_delay_button_overlay_summary,Tap and hold to reset the delay to 0 ms,Gecikmeyi 0 ms'ye sıfırlamak için dokunup basılı tutun
+morphe_video_delay_button_overlay_title,Show Video delay button,Video gecikmesi düğmesini göster
+morphe_video_delay_dialog_input_hint,Delay in milliseconds,Milisaniye cinsinden gecikme
+morphe_video_delay_summary,"Delays the video to keep it in sync with laggy audio, such as Bluetooth headphones (0-5000 ms)","Videoyu, Bluetooth kulaklıklar gibi gecikmeli sesle senkron tutmak için geciktirir (0-5000 ms)"
+morphe_video_delay_title,Video delay,Video gecikmesi
+morphe_ungroup_notifications_summary,Shows each video in grouped uploads as a separate entry in the Notifications tab,Gruplanmış yüklemelerdeki her videoyu Bildirimler sekmesinde ayrı bir kayıt olarak gösterir
+morphe_unlock_queue_summary,"""Unlocks YouTube’s video queue\n\nTurn off Premium-style queue to use Unlock queue""","""YouTube'un video kuyruğunun kilidini açar\n\nKuyruğun kilidini aç'ı kullanmak için Premium tarzı kuyruğu kapatın"""
+morphe_unlock_queue_title,Unlock queue,Kuyruğun kilidini aç
+morphe_vot_auto_translate_summary_off,Tap the translation button to start Google translation,Google çevirmeyi başlatmak için çeviri düğmesine dokunun
+morphe_vot_openrouter_model_deepseek_flash_v4,DeepSeek V4 Flash,DeepSeek V4 Flash
+morphe_vot_openrouter_model_gemma4_26b_a4b,Gemma 4,Gemma 4
+morphe_vot_openrouter_model_hint,e.g. qwen/qwen3.5-flash-02-23,ör. qwen/qwen3.5-flash-02-23
+morphe_vot_openrouter_model_mistral_nemo,Mistral Nemo,Mistral Nemo
+morphe_vot_service_google,Google Translate,Google Çeviri
+morphe_vot_service_mymemory,MyMemory,MyMemory
+morphe_vot_service_openrouter,OpenRouter,OpenRouter
+revanced_back_button_always_exits_feed_summary_off,Pressing back scrolls to the top of the feed,Geri tuşuna basmak akışın en üstüne kaydırır
+morphe_enhanced_ambient_mode_summary,"Lights the whole watch page and black bars with the video, in place of Ambient mode. Requires Android 10 or newer",Ortam modu yerine tüm izleme sayfasını ve siyah çubukları videoyla aydınlatır. Android 10 veya üzeri gerekir
+morphe_enhanced_ambient_mode_dim_duration_summary,"How long the light stays dim after scrolling stops. With 0, the light starts returning as soon as scrolling stops",Kaydırmadan sonra ışığın ne kadar süre sönük kalacağı. 0 ise kaydırma durur durmaz ışık geri gelmeye başlar
+revanced_snack_bar_corner_radius_title,Corner radius,Köşe yarıçapı
+revanced_snack_bar_light_fill_title,Light background color,Açık arka plan rengi
+revanced_snack_bar_light_fill_summary,"Used for light snack bars, normally shown in the dark app theme",Genellikle koyu uygulama temasında gösterilen açık bilgi çubukları için kullanılır
+revanced_snack_bar_dark_fill_title,Dark background color,Koyu arka plan rengi
+revanced_snack_bar_dark_fill_summary,"Used for dark snack bars, normally shown in the light app theme",Genellikle açık uygulama temasında gösterilen koyu bilgi çubukları için kullanılır
+revanced_snack_bar_border_preset_title,Border color preset,Kenarlık rengi ön ayarı
+revanced_snack_bar_border_preset_entry_chip,Chip,Çip
+revanced_snack_bar_stroke_color_title,Custom border color,Özel kenarlık rengi
+revanced_snack_bar_stroke_width_title,Border width,Kenarlık kalınlığı
+revanced_snack_bar_stroke_width_summary,Set to zero for no border,Kenarlık olmaması için sıfır yapın
+revanced_snack_bar_playlist_radius_title,Apply corner radius to playlist bottom bar,Köşe yarıçapını oynatma listesi alt çubuğuna uygula
+revanced_snack_bar_playlist_radius_summary,Use the snack bar radius instead of the playlist bar’s original radius,Oynatma listesi çubuğunun özgün yarıçapı yerine bilgi çubuğu yarıçapını kullanır
+revanced_snack_bar_playlist_border_title,Apply border color to playlist bottom bar,Kenarlık rengini oynatma listesi alt çubuğuna uygula
+revanced_snack_bar_playlist_border_summary,Use the snack bar border color and width on the playlist bar,Oynatma listesi çubuğunda bilgi çubuğu kenarlık rengini ve kalınlığını kullanır
+revanced_change_start_page_entry_home,Home,Ana Sayfa
+revanced_custom_dpi_summary,Forced display density in dots-per-inch for this app only (0 = system default),"Yalnızca bu uygulama için zorlanan, nokta/inç cinsinden ekran yoğunluğu (0 = sistem varsayılanı)"
+revanced_custom_playback_audio_pitches_invalid,Custom audio pitches must be between %1$sx and %2$sx,Özel ses perdeleri %1$sx ile %2$sx arasında olmalıdır
+revanced_custom_playback_audio_pitches_summary,"Add audio pitch presets such as 0.85x or 1.3x, separated by spaces or new lines (0.05x to 8x)","0,85x veya 1,3x gibi ses perdesi ön ayarlarını boşluklarla veya yeni satırlarla ayırarak ekleyin (0,05x ile 8x arası)"
+revanced_custom_playback_audio_pitches_title,Edit custom audio pitch presets,Özel ses perdesi ön ayarlarını düzenle
+revanced_default_playback_audio_pitch_title,Default playback audio pitch,Varsayılan oynatma ses perdesi
+revanced_double_tap_seek_backward_title,Double-tap to seek backward,Geri sarmak için çift dokunun
+revanced_double_tap_seek_forward_title,Double-tap to seek forward,İleri sarmak için çift dokunun
+revanced_double_tap_seek_length_entry_youtube,Use YouTube setting,YouTube ayarını kullan
+revanced_disable_fullscreen_zoom_gesture_summary_off,Pinch-to-zoom gesture is enabled,Yakınlaştırma hareketi etkin
+revanced_disable_fullscreen_zoom_gesture_summary_on,Pinch-to-zoom gesture is disabled,Yakınlaştırma hareketi devre dışı
+revanced_disable_layout_updates_summary_off,YouTube can receive hot/cold configuration updates,YouTube sıcak/soğuk yapılandırma güncellemelerini alabilir
+revanced_disable_layout_updates_summary_on,YouTube\'s hot/cold configuration headers are blocked,YouTube\'un sıcak/soğuk yapılandırma başlıkları engellendi
+revanced_disable_layout_updates_user_dialog_message,"""Blocks YouTube's hot/cold configuration headers to prevent some layout updates\n\nThe server still delivers the navigation bar. This setting does not restore or keep the old Library tab\n\nPossible effects include:\n• Components in the player flyout menu (or related settings) may not work\n• Rolling numbers may not animate\n• The Music section of video descriptions may not work\n• The account switch button may not appear in the You tab. Use the 'Enable wide search bar in You tab' setting""","""Bazı düzen güncellemelerini önlemek için YouTube'un sıcak/soğuk yapılandırma başlıklarını engeller\n\nSunucu gezinme çubuğunu yine de gönderir. Bu ayar eski Kitaplık sekmesini geri getirmez veya korumaz\n\nOlası etkiler şunlardır:\n• Oynatıcı açılır menüsündeki bileşenler (veya ilgili ayarlar) çalışmayabilir\n• Sayan sayılar animasyonlu olmayabilir\n• Video açıklamalarındaki Müzik bölümü çalışmayabilir\n• Hesap değiştir düğmesi Sen sekmesinde görünmeyebilir. 'Sen sekmesinde geniş arama çubuğunu etkinleştir' ayarını kullanın"""
+revanced_disable_continue_watching_prompt_title,Disable \'Continue watching?\' prompt,\'İzlemeye devam?\' sorusunu devre dışı bırak
+revanced_disable_continue_watching_prompt_summary_on,Autoplay keeps going after a period of inactivity,Bir süre hareketsizlikten sonra otomatik oynatma devam eder
+revanced_disable_continue_watching_prompt_summary_off,Autoplay pauses with a \'Continue watching?\' prompt after a period of inactivity,Bir süre hareketsizlikten sonra otomatik oynatma \'İzlemeye devam?\' sorusuyla duraklar
+revanced_disable_playlist_autoplay_summary_off,Playlists automatically advance to the next video,Oynatma listeleri otomatik olarak sonraki videoya geçer
+revanced_disable_playlist_autoplay_summary_on,Playlists are prevented from automatically advancing to the next video,Oynatma listelerinin otomatik olarak sonraki videoya geçmesi önlenir
+revanced_disable_precise_seeking_gesture_summary_off,Swipe up on the seekbar to open precise seeking,Kesin arama\'yı açmak için oynatma çubuğunda yukarı kaydırın
+revanced_disable_precise_seeking_gesture_summary_on,Swiping up on the seekbar no longer opens precise seeking,Oynatma çubuğunda yukarı kaydırmak artık kesin arama\'yı açmıyor
+revanced_disable_precise_seeking_gesture_title,Disable swipe-up precise seeking,Yukarı kaydırarak kesin aramayı devre dışı bırak
+revanced_disable_translucent_navigation_bar_summary_off,Navigation bar is translucent,Gezinme çubuğu yarı saydam
+revanced_disable_translucent_navigation_bar_summary_on,Navigation bar is opaque,Gezinme çubuğu opak
+revanced_disable_translucent_navigation_bar_title,Disable translucent navigation bar,Yarı saydam gezinme çubuğunu devre dışı bırak
+revanced_enable_playback_audio_pitch_controls_summary_off,Audio pitch controls disabled,Ses perdesi kontrolleri devre dışı
+revanced_enable_playback_audio_pitch_controls_summary_on,Audio pitch controls enabled,Ses perdesi kontrolleri etkin
+revanced_feed_card_layout_dynamic_colors_summary,Tints the background of the cards of the feed with a color sampled from the thumbnail of each video,Akış kartlarının arka planını her videonun küçük resminden alınan bir renkle tonlandırır
+revanced_feed_card_layout_dynamic_colors_title,Dynamic card colors,Dinamik kart renkleri
+revanced_force_system_font_summary,Shows the app with the device font instead of YouTube Sans,Uygulamayı YouTube Sans yerine cihaz yazı tipiyle gösterir
+revanced_force_system_font_title,Force system font,Sistem yazı tipini zorla
+revanced_gemini_models_title,Model cascade,Model zinciri
+revanced_gemini_models_summary,"Enter one model ID per line, in fallback order. All API keys are tried for each model before moving to the next. Leave empty to use the default cascade, or use Reset to restore it.",Yedek sırasına göre satır başına bir model kimliği girin. Sıradakine geçmeden önce her model için tüm API anahtarları denenir. Varsayılan zinciri kullanmak için boş bırakın ya da geri yüklemek için Sıfırla'yı kullanın
+revanced_gemini_google_search_title,Ground with Google Search,Google Arama ile temellendir
+revanced_gemini_google_search_summary,"Let Gemini search the web for summaries and chat answers, with source links and Google Search attribution. Paid Gemini API access and available quota may be required, depending on the model. Google AI subscription plans do not include paid API access; API billing is separate. Additional API charges may apply.","Gemini\'nin özetler ve sohbet yanıtları için web\'de arama yapmasına, kaynak bağlantıları ve Google Arama atfıyla birlikte izin verir. Modele bağlı olarak ücretli Gemini API erişimi ve kullanılabilir kota gerekebilir. Google AI abonelik planları ücretli API erişimini içermez; API faturalandırması ayrıdır. Ek API ücretleri uygulanabilir"
+revanced_gemini_highlight_words_summary,Highlight each spoken word in video subtitles,Video altyazılarında söylenen her kelimeyi vurgular
+revanced_gemini_highlight_words_title,Highlight spoken words,Söylenen kelimeleri vurgula
+revanced_hide_ask_gemini_button_summary_off,\'Ask Gemini\' button is shown,\'Gemini\'ye sor\' düğmesi gösteriliyor
+revanced_hide_ask_gemini_button_summary_on,\'Ask Gemini\' button is hidden,\'Gemini\'ye sor\' düğmesi gizli
+revanced_hide_ask_gemini_button_title,Hide \'Ask Gemini\' button,\'Gemini\'ye sor\' düğmesini gizle
+revanced_hide_category_bar_in_comments_summary_off,Shown in comments,Yorumlarda gösteriliyor
+revanced_hide_category_bar_in_comments_summary_on,Hidden in comments,Yorumlarda gizli
+revanced_hide_channel_profile_button_summary_off,Channel avatar and Subscribe button are shown,Kanal avatarı ve Abone Ol düğmesi gösteriliyor
+revanced_hide_channel_profile_button_summary_on,Channel avatar and Subscribe button are hidden,Kanal avatarı ve Abone Ol düğmesi gizli
+revanced_hide_channel_profile_button_title,Hide channel and Subscribe button,Kanal ve Abone Ol düğmesini gizle
+revanced_hide_channel_profile_subscribe_button_summary_off,Subscribe and Join buttons next to the channel avatar are shown,Kanal avatarının yanındaki Abone Ol ve Katıl düğmeleri gösteriliyor
+revanced_hide_channel_profile_subscribe_button_summary_on,Subscribe and Join buttons next to the channel avatar are hidden,Kanal avatarının yanındaki Abone Ol ve Katıl düğmeleri gizli
+revanced_hide_channel_profile_subscribe_button_title,Hide Subscribe button,Abone Ol düğmesini gizle
+revanced_hide_comments_carousel_filter_type_summary_off,Filter if matches.<br><br>Enter the full carousel title to hide it. Matching is case-sensitive,Eşleşiyorsa süz.<br><br>Gizlemek için tam karusel başlığını girin. Eşleştirme büyük/küçük harfe duyarlıdır
+revanced_hide_comments_carousel_filter_type_summary_on,Filter if contains.<br><br>Enter <b>community</b> to hide every carousel whose title contains that text. Matching is case-sensitive. Wildcards are not needed,İçeriyorsa süz.<br><br>İçeriği geçen her karuseli gizlemek için <b>community</b> girin. Eşleştirme büyük/küçük harfe duyarlıdır. Joker karakterler gerekmez
+revanced_hide_comments_carousel_filter_type_title,Comments carousel filter type,Yorumlar karuseli süzme türü
+revanced_hide_comments_carousel_user_dialog_message,"""Note:\n• Enter a full carousel title for exact matching, or part of a title for substring matching. Matching is case-sensitive\n• Hiding carousel items may have unintended side effects\n• If all carousel items are hidden, the entire comments section will also be hidden""","""Not:\n• Tam eşleşme için tam karusel başlığını, alt dize eşleşmesi için başlığın bir kısmını girin. Eşleştirme büyük/küçük harfe duyarlıdır\n• Karusel öğelerini gizlemek istenmeyen yan etkilere yol açabilir\n• Tüm karusel öğeleri gizlenirse tüm yorumlar bölümü de gizlenir"""
+revanced_hide_comments_dislike_button_summary_off,Dislike button is shown,Beğenmeme düğmesi gösteriliyor
+revanced_hide_comments_dislike_button_summary_on,Dislike button is hidden,Beğenmeme düğmesi gizli
+revanced_hide_comments_dislike_button_title,Hide Dislike button,Beğenmeme düğmesini gizle
+revanced_hide_comments_menu_button_summary_off,Menu button is shown,Menü düğmesi gösteriliyor
+revanced_hide_comments_menu_button_summary_on,Menu button is hidden,Menü düğmesi gizli
+revanced_hide_comments_menu_button_title,Hide Menu button,Menü düğmesini gizle
+revanced_hide_comments_translate_button_summary_off,Translate button is shown,Çevir düğmesi gösteriliyor
+revanced_hide_comments_translate_button_summary_on,Translate button is hidden,Çevir düğmesi gizli
+revanced_hide_comments_translate_button_title,Hide Translate button,Çevir düğmesini gizle
+revanced_hide_comments_zero_state_summary_off,\'No comments yet\' message is shown,\'Henüz yorum yok\' mesajı gösteriliyor
+revanced_hide_comments_zero_state_summary_on,\'No comments yet\' message is hidden,\'Henüz yorum yok\' mesajı gizli
+revanced_hide_comments_zero_state_title,Hide \'No comments yet\' message,\'Henüz yorum yok\' mesajını gizle
+revanced_hide_corrections_section_summary_off,Corrections section is shown,Düzeltmeler bölümü gösteriliyor
+revanced_hide_corrections_section_summary_on,Corrections section is hidden,Düzeltmeler bölümü gizli
+revanced_hide_course_progress_section_summary_off,Course progress section is shown,Kurs ilerlemesi bölümü gösteriliyor
+revanced_hide_course_progress_section_summary_on,Course progress section is hidden,Kurs ilerlemesi bölümü gizli
+revanced_hide_explore_course_section_summary_off,Explore this course section is shown,Bu kursu keşfet bölümü gösteriliyor
+revanced_hide_explore_course_section_summary_on,Explore this course section is hidden,Bu kursu keşfet bölümü gizli
+revanced_hide_explore_section_summary_off,Explore this course and Explore the podcast sections are shown,Bu kursu keşfet ve Podcast'i keşfet bölümleri gösteriliyor
+revanced_hide_explore_section_summary_on,Explore this course and Explore the podcast sections are hidden,Bu kursu keşfet ve Podcast'i keşfet bölümleri gizli
+revanced_hide_featured_channels_section_summary_off,Featured channels section is shown,Öne çıkan kanallar bölümü gösteriliyor
+revanced_hide_featured_channels_section_summary_on,Featured channels section is hidden,Öne çıkan kanallar bölümü gizli
+revanced_hide_featured_playlists_section_summary_off,Featured playlists section is shown,Öne çıkan oynatma listeleri bölümü gösteriliyor
+revanced_hide_featured_playlists_section_summary_on,Featured playlists section is hidden,Öne çıkan oynatma listeleri bölümü gizli
+revanced_hide_hashtag_section_summary_off,Hashtag section is shown,Etiket bölümü gösteriliyor
+revanced_hide_hashtag_section_summary_on,Hashtag section is hidden,Etiket bölümü gizli
+revanced_hide_help_feedback_menu_summary_off,\'Help & feedback\' is shown in the three-dot menus of the app bar,Uygulama çubuğundaki üç noktalı menülerde \'Yardım ve geri bildirim\' gösteriliyor
+revanced_hide_help_feedback_menu_summary_on,"\'Help & feedback\' is hidden in the three-dot menus of the app bar, such as the search results menu",Arama sonuçları menüsü gibi uygulama çubuğundaki üç noktalı menülerde \'Yardım ve geri bildirim\' gizli
+revanced_hide_help_feedback_menu_title,Hide \'Help & feedback\' in menus,Menülerde \'Yardım ve geri bildirim\'i gizle
+revanced_hide_history_shelf_summary,Hides the History shelf in the You tab,Sen sekmesinde Geçmiş rafını gizler
+revanced_hide_history_shelf_title,Hide History shelf,Geçmiş rafını gizle
+revanced_hide_navigation_new_content_dot_title,Hide new content dot,Yeni içerik noktasını gizle
+morphe_hide_toolbar_companion_button_title,Hide Companion button,Eşlik düğmesini gizle
+morphe_hide_toolbar_companion_button_summary,Hides the toolbar button for using your phone as a companion to YouTube on TV,Telefonunuzu TV\'deki YouTube\'a eşlikçi olarak kullanma düğmesini gizler
+revanced_hide_toolbar_messages_button_title,Hide Messages button,Mesajlar düğmesini gizle
+revanced_hide_toolbar_messages_button_summary,Hides the Messages button from the toolbar when YouTube shows it,YouTube bunu gösterdiğinde araç çubuğundaki Mesajlar düğmesini gizler
+morphe_hide_player_flyout_additional_settings_title,Hide \'Additional settings\' / More menu,\'Ek ayarlar\' / Daha fazla menüsünü gizle
+morphe_hide_player_flyout_additional_settings_summary,Also hidden automatically when every option below is hidden,Aşağıdaki tüm seçenekler gizlendiğinde de otomatik olarak gizlenir
+revanced_hide_search_inside_this_video_section_summary_off,Search inside this video section is shown,Bu videoda ara bölümü gösteriliyor
+revanced_hide_search_inside_this_video_section_summary_on,Search inside this video section is hidden,Bu videoda ara bölümü gizli
+revanced_hide_shorts_dimming_summary_off,Top and bottom dimming on Shorts is shown,Shorts'taki üst ve alt karartma gösteriliyor
+revanced_hide_shorts_dimming_summary_on,Top and bottom dimming on Shorts is hidden,Shorts'taki üst ve alt karartma gizli
+revanced_hide_shorts_dimming_title,Hide Shorts dimming,Shorts karartmasını gizle
+revanced_shorts_overlay_opacity_title,Shorts overlay opacity,Shorts kaplama saydamlığı
+revanced_shorts_overlay_opacity_summary,"Adjust the opacity of Shorts controls, including the toolbar and progress bar. 100% uses the original opacity. Does not change video brightness.",Araç çubuğu ve ilerleme çubuğu dâhil Shorts kontrollerinin saydamlığını ayarlar. %100 özgün saydamlığı kullanır. Video parlaklığını değiştirmez
+revanced_shorts_immersive_status_bar_title,Immersive status bar,Sürükleyici durum çubuğu
+revanced_shorts_immersive_status_bar_summary,Hide the system status bar only while the Shorts player is open. Swipe down from the top to temporarily show it.,Sistem durum çubuğunu yalnızca Shorts oynatıcı açıkken gizler. Geçici olarak göstermek için üstten aşağı kaydırın
+revanced_shorts_ambient_mode_title,Shorts ambient mode,Shorts ortam modu
+revanced_shorts_ambient_mode_summary,"Fill the empty areas around a Short that does not fill the screen, such as a wide video, with a soft glow in the colors of the video. Uses more battery while a Short plays. Applies to Shorts opened after you change it.",Geniş video gibi ekranı doldurmayan bir Short'un etrafındaki boş alanları videonun renklerinde yumuşak bir parıltıyla doldurur. Short oynarken daha fazla pil tüketir. Değişiklikten sonra açılan Shorts'lara uygulanır
+revanced_hide_shorts_lens_button_summary_off,Lens button is shown while a Short is paused,Bir Short duraklatıldığında Lens düğmesi gösteriliyor
+revanced_hide_shorts_lens_button_summary_on,Lens button is hidden while a Short is paused,Bir Short duraklatıldığında Lens düğmesi gizli
+revanced_hide_shorts_lens_button_title,Hide Lens button,Lens düğmesini gizle
+revanced_hide_shorts_menu_report_summary_off,Report is shown in the Shorts menu,Shorts menüsünde Bildir gösteriliyor
+revanced_hide_shorts_menu_report_summary_on,Report is hidden in the Shorts menu\n\nThe Report menu of the regular video player is not changed,Shorts menüsünde Bildir gizli\n\nNormal video oynatıcının Bildir menüsü değiştirilmez
+revanced_hide_shorts_menu_report_title,Hide Report,Bildir'i gizle
+revanced_hide_shorts_menu_send_feedback_summary_off,Send feedback is shown in the Shorts menu,Shorts menüsünde Geri bildirim gönder gösteriliyor
+revanced_hide_shorts_menu_send_feedback_summary_on,Send feedback is hidden in the Shorts menu,Shorts menüsünde Geri bildirim gönder gizli
+revanced_hide_shorts_menu_send_feedback_title,Hide Send feedback,Geri bildirim gönder'i gizle
+revanced_hide_shorts_menu_stats_for_nerds_summary_off,Stats for nerds is shown in the Shorts menu,Shorts menüsünde İstatistik meraklıları için seçeneği gösteriliyor
+revanced_hide_shorts_menu_stats_for_nerds_summary_on,Stats for nerds is hidden in the Shorts menu\n\nThe Stats for nerds menu of the regular video player is not changed,Shorts menüsünde İstatistik meraklıları için seçeneği gizli\n\nNormal video oynatıcının İstatistik meraklıları için menüsü değiştirilmez
+revanced_hide_shorts_menu_stats_for_nerds_title,Hide Stats for nerds,İstatistik meraklıları için seçeneğini gizle
+revanced_hide_shorts_speed_education_title,Hide Shorts 2× speed tutorial,Shorts 2× hız öğreticisini gizle
+revanced_hide_shorts_speed_education_summary,Hides the hint for locking or exiting 2× speed. The gesture and speed indicator still work.,2× hızı kilitleme veya çıkış ipucunu gizler. Hareket ve hız göstergesi çalışmaya devam eder
+revanced_shorts_play_pause_button_background_opacity_title,Play & Pause button background opacity,Oynat ve Duraklat düğmesi arka plan saydamlığı
+revanced_shorts_play_pause_button_background_opacity_summary,Adjust the opacity of the dark circle behind the Play & Pause icon that shows when tapping a Short. 60% uses the original opacity. Not used while the background is hidden.,Bir Short'a dokunulduğunda görünen Oynat ve Duraklat simgesinin arkasındaki koyu dairenin saydamlığını ayarlar. %60 özgün saydamlığı kullanır. Arka plan gizliyken kullanılmaz
+revanced_hide_status_bar_summary,Hides the system status bar. Swipe down from the top edge to show it for a moment,Sistem durum çubuğunu gizler. Bir an göstermek için üst kenardan aşağı kaydırın
+revanced_hide_status_bar_title,Hide status bar,Durum çubuğunu gizle
+revanced_hide_subscribed_channels_bar_names_summary,Hides the channel names under the channel avatars in the subscribed channels bar,Abone olunan kanallar çubuğunda kanal avatarlarının altındaki kanal adlarını gizler
+revanced_hide_subscribed_channels_bar_names_title,Hide channel names in subscribed channels bar,Abone olunan kanallar çubuğundaki kanal adlarını gizle
+revanced_hide_video_details_section_summary_off,Video details section is shown,Video ayrıntıları bölümü gösteriliyor
+revanced_hide_video_details_section_summary_on,Video details section is hidden,Video ayrıntıları bölümü gizli
+revanced_minimal_comments_button_summary_off,Sliding cards and page selector are shown on the comments button,Yorumlar düğmesinde kayan kartlar ve sayfa seçici gösteriliyor
+revanced_minimal_comments_button_summary_on,Sliding cards and page selector are hidden on the comments button,Yorumlar düğmesinde kayan kartlar ve sayfa seçici gizli
+revanced_minimal_comments_button_title,Enable minimal comments button,Minimal yorumlar düğmesini etkinleştir
+revanced_miniplayer_glass_summary,Match the glass navigation bar and its opacity,Cam gezinme çubuğuyla ve onun saydamlığıyla eşleşir
+revanced_miniplayer_glass_title,Glass miniplayer,Cam mini oynatıcı
+revanced_navigation_bar_order_drag_handle,Drag to reorder,Yeniden sıralamak için sürükleyin
+revanced_navigation_bar_order_summary,Tap items to show or hide them. Drag to reorder. Changes apply after restarting,Öğeleri göstermek veya gizlemek için dokunun. Yeniden sıralamak için sürükleyin. Değişiklikler yeniden başlatmadan sonra uygulanır
+revanced_navigation_bar_order_title,Navigation bar items,Gezinme çubuğu öğeleri
+revanced_navigation_bar_order_hide,Hide %s,%s öğesini gizle
+revanced_navigation_bar_order_instructions,"Tap an item to show or hide it, and drag its handle to reorder. Create and Notifications share a slot. Explore is available only in supported YouTube layouts",Bir öğeye dokunarak gösterin veya gizleyin; yeniden sıralamak için tutamağını sürükleyin. Oluştur ve Bildirimler aynı yuva paylaşır. Keşfet yalnızca desteklenen YouTube düzenlerinde kullanılabilir
+revanced_navigation_bar_order_show,Show %s,%s öğesini göster
+revanced_navigation_bar_order_you,You,Sen
+revanced_navigation_bar_visibility_instructions,Tap an item to show or hide it. Create and Notifications share a slot. Changes apply after restarting,Bir öğeye dokunarak gösterin veya gizleyin. Oluştur ve Bildirimler aynı yuva paylaşır. Değişiklikler yeniden başlatmadan sonra uygulanır
+revanced_overlay_button_queue_manager_title,Queue manager (player button),Kuyruk yöneticisi (oynatıcı düğmesi)
+revanced_override_video_download_button_queue_manager_title,Queue manager (download action),Kuyruk yöneticisi (indirme işlemi)
+revanced_overlay_button_external_downloader_summary,"""Tap to download the video.\nRVX > General > Hook buttons > Built-in downloader selects the built-in or external downloader""","""Videoyu indirmek için dokunun.\nRVX > Genel > Düğmeleri bağla > Yerleşik indirici, yerleşik veya harici indiriciyi seçer"""
+revanced_overlay_button_external_downloader_title,Show download button,İndir düğmesini göster
+revanced_overlay_button_loop_segment_marker_size_summary,Adjust the size of the A and B seekbar markers,A ve B oynatma çubuğu işaretçilerinin boyutunu ayarlar
+revanced_overlay_button_loop_segment_marker_size_title,A & B size,A ve B boyutu
+revanced_overlay_button_loop_segment_seekbar_summary,Show the loop range on the seekbar with A and B markers,Döngü aralığını oynatma çubuğunda A ve B işaretleriyle gösterir
+revanced_overlay_button_loop_segment_seekbar_title,Loop segment,Döngü aralığı
+revanced_overlay_button_video_quality_current,Video quality: %1$dp,Video kalitesi: %1$dp
+revanced_overlay_button_video_quality_label,Video quality,Video kalitesi
+revanced_overlay_button_video_quality_resolution_summary,Show a number such as 1080 instead of a label such as FHD.,FHD gibi bir etiket yerine 1080 gibi bir sayı gösterir
+revanced_overlay_button_video_quality_resolution_title,Show exact resolution on the quality button,Kalite düğmesinde tam çözünürlüğü göster
+revanced_overlay_button_video_quality_summary,Show the current quality and tap to change it. Replaces the quality shortcut on the timestamp.,Geçerli kaliteyi gösterir ve değiştirmek için dokunun. Zaman damgasındaki kalite kısayolunun yerine geçer
+revanced_overlay_button_video_quality_title,Show video quality button,Video kalitesi düğmesini göster
+revanced_overlay_buttons_change_top_summary,"Changes the settings, collapse and captions icons at the top of the player to the selected icon type\n\nOnly for the old player button style, the new player keeps its own icons","Oynatıcının üstündeki ayarlar, simge durumuna küçült ve altyazı simgelerini seçilen simge türüyle değiştirir\n\nYalnızca eski oynatıcı düğme stili içindir; yeni oynatıcı kendi simgelerini korur"
+revanced_overlay_buttons_change_top_title,Change top buttons,Üst düğmeleri değiştir
+revanced_overlay_buttons_icon_type_entry_bold,Bold,Kalın
+revanced_overlay_buttons_icon_type_entry_rounded,Rounded,Yuvarlatılmış
+revanced_overlay_buttons_icon_type_entry_thin,Thin,İnce
+revanced_overlay_buttons_icon_type_summary,"Changes the design of the overlay button icons, and of the fullscreen, repeat and shuffle icons of the player","Kaplama düğmesi simgelerinin ve oynatıcının tam ekran, tekrar ve karıştır simgelerinin tasarımını değiştirir"
+revanced_overlay_buttons_icon_type_title,Overlay button icon type,Kaplama düğmesi simgesi türü
+revanced_overlay_buttons_margin_entry_default,Default,Varsayılan
+revanced_overlay_buttons_margin_entry_minimum,Minimum,En az
+revanced_overlay_buttons_margin_entry_wider,Wider,Daha geniş
+revanced_overlay_buttons_margin_summary,"The space below the overlay buttons and the timestamp\n\nOnly for the old player button style, the new player has no space to change",Kaplama düğmelerinin ve zaman damgasının altındaki boşluk\n\nYalnızca eski oynatıcı düğme stili içindir; yeni oynatıcıda değiştirilecek boşluk yoktur
+revanced_overlay_buttons_margin_title,Bottom margin,Alt kenar boşluğu
+revanced_overlay_buttons_wider_space_summary,"Adds more space between the overlay buttons, to prevent pressing the wrong one",Yanlış düğmeye basmayı önlemek için kaplama düğmeleri arasına daha fazla boşluk ekler
+revanced_overlay_buttons_wider_space_title,Wider between-buttons space,Düğmeler arası daha geniş boşluk
+revanced_override_play_next_in_queue_summary_off,Play next in queue uses YouTube's native queue,"Kuyrukta sıradaki olarak oynat, YouTube'un yerel kuyruğunu kullanır"
+revanced_override_play_next_in_queue_summary_on,Play next in queue opens the RVX queue manager,"Kuyrukta sıradaki olarak oynat, RVX kuyruk yöneticisini açar"
+revanced_override_play_next_in_queue_title,Override Play next in queue,Kuyrukta sıradaki olarak oynat'ı geçersiz kıl
+revanced_in_app_downloader_title,Built-in downloader,Yerleşik indirici
+revanced_in_app_downloader_summary_on,"""Video download buttons download with the built-in downloader and save videos to Movies/RVX/Video and audio to Music/RVX/Audio\n\nThe quality picker is shown for every download""","""Video indirme düğmeleri yerleşik indiriciyle indirir ve videoları Filmler/RVX/Video, sesleri Müzik/RVX/Ses klasörüne kaydeder\n\nHer indirme için kalite seçici gösterilir"""
+revanced_in_app_downloader_summary_off,Video download buttons use your external downloader,Video indirme düğmeleri harici indiricinizi kullanır
+morphe_external_downloader_quick_menu_title,Quick download menu,Hızlı indirme menüsü
+morphe_external_downloader_quick_menu_summary,"Video download buttons open a menu to download the video or its audio in the background with the default settings of your downloader, or to open the downloader\n\nWorks with YTDLnis and YTindir as the video downloader","Video indirme düğmeleri, videoyu veya sesini indiricinizin varsayılan ayarlarıyla arka planda indirmek ya da indiriciyi açmak için bir menü açar\n\nVideo indirici olarak YTDLnis ve YTindir ile çalışır"
+morphe_external_downloader_quick_menu_video,Video,Video
+morphe_external_downloader_quick_menu_audio,Audio,Ses
+morphe_external_downloader_quick_menu_video_quality,"Video (Full HD, 1080p)","Video (Tam HD, 1080p)"
+morphe_external_downloader_quick_menu_audio_quality,Audio (192 kbps),Ses (192 kbps)
+morphe_external_downloader_quick_menu_all_options,All options,Tüm seçenekler
+morphe_external_downloader_quick_menu_title_dialog,Download,İndir
+revanced_replace_downloads_page_title,Replace Downloads page,İndirilenler sayfasının yerine geç
+revanced_replace_downloads_page_summary_on,YouTube\'s Downloads page opens the offline library,YouTube'un İndirilenler sayfası çevrimdışı kitaplığı açar
+revanced_replace_downloads_page_summary_off,YouTube\'s Downloads page is shown,YouTube'un İndirilenler sayfası gösterilir
+revanced_show_offline_library_button_title,Downloads button in You tab,Sen sekmesinde İndirilenler düğmesi
+revanced_show_offline_library_button_summary_on,A Downloads button next to Settings in the You tab opens the offline library,Sen sekmesinde Ayarlar'ın yanındaki bir İndirilenler düğmesi çevrimdışı kitaplığı açar
+revanced_show_offline_library_button_summary_off,No Downloads button in the You tab,Sen sekmesinde İndirilenler düğmesi yok
+revanced_offline_use_youtube_player_title,Play downloads in YouTube\'s player,İndirilenleri YouTube'un oynatıcısında oynat
+revanced_offline_use_youtube_player_summary_on,"""Downloads open on the video page of YouTube, with comments, SponsorBlock and player buttons. Needs an internet connection, otherwise the built-in player opens""","""İndirilenler, yorumlar, SponsorBlock ve oynatıcı düğmeleriyle YouTube'un video sayfasında açılır. İnternet bağlantısı gerekir; yoksa yerleşik oynatıcı açılır"""
+revanced_offline_use_youtube_player_summary_off,Downloads open in the built-in player,İndirilenler yerleşik oynatıcıda açılır
+revanced_offline_download_options_title,Download options,İndirme seçenekleri
+revanced_offline_download_options_summary,"Codecs, quality range, folders, file names and thumbnails of the built-in downloader","Yerleşik indiricinin kodekleri, kalite aralığı, klasörleri, dosya adları ve küçük resimleri"
+revanced_offline_category_formats,Formats,Biçimler
+revanced_offline_category_quality,Quality range,Kalite aralığı
+revanced_offline_category_folders,Folders,Klasörler
+revanced_offline_category_file_names,File names,Dosya adları
+revanced_offline_file_name_video_id_title,Include video ID in file names,Dosya adlarında video kimliğini dâhil et
+revanced_offline_file_name_video_id_summary_on,"""Files are named like Title [videoId]""","""Dosyalar Başlık [videoId] biçiminde adlandırılır"""
+revanced_offline_file_name_video_id_summary_off,"""Files are named like Title. A number is added when that name is taken""","""Dosyalar Başlık biçiminde adlandırılır. Bu ad alınmışsa bir numara eklenir"""
+revanced_offline_category_thumbnails,Thumbnails,Küçük resimler
+revanced_offline_codec_h264_title,H.264 video,H.264 video
+revanced_offline_codec_h264_summary_on,H.264 (MP4) qualities are offered,H.264 (MP4) kaliteleri sunulur
+revanced_offline_codec_h264_summary_off,H.264 qualities are hidden,H.264 kaliteleri gizli
+revanced_offline_codec_vp9_title,VP9 video,VP9 video
+revanced_offline_codec_vp9_summary_on,VP9 (WebM) qualities are offered,VP9 (WebM) kaliteleri sunulur
+revanced_offline_codec_vp9_summary_off,VP9 qualities are hidden,VP9 kaliteleri gizli
+revanced_offline_codec_av1_title,AV1 video,AV1 video
+revanced_offline_codec_av1_summary_on,AV1 (MP4) qualities are offered,AV1 (MP4) kaliteleri sunulur
+revanced_offline_codec_av1_summary_off,AV1 qualities are hidden,AV1 kaliteleri gizli
+revanced_offline_audio_opus_title,Opus audio,Opus ses
+revanced_offline_audio_opus_summary_on,Audio-only Opus downloads are offered,Yalnızca ses Opus indirmeleri sunulur
+revanced_offline_audio_opus_summary_off,Audio-only Opus downloads are hidden,Yalnızca ses Opus indirmeleri gizli
+revanced_offline_audio_aac_title,M4A audio,M4A ses
+revanced_offline_audio_aac_summary_on,Audio-only M4A (AAC) downloads are offered,Yalnızca ses M4A (AAC) indirmeleri sunulur
+revanced_offline_audio_aac_summary_off,Audio-only M4A downloads are hidden,Yalnızca ses M4A indirmeleri gizli
+revanced_offline_show_format_ids_title,Show format IDs,Biçim kimliklerini göster
+revanced_offline_show_format_ids_summary_on,The quality picker shows the format ID of each stream,Kalite seçici her akışın biçim kimliğini gösterir
+revanced_offline_show_format_ids_summary_off,Format IDs are hidden,Biçim kimlikleri gizli
+revanced_offline_show_option_icons_title,Show download option icons,İndirme seçeneği simgelerini göster
+revanced_offline_show_option_icons_summary,"Show icons beside the options of the built-in downloader: subtitles, SponsorBlock, audio language and voice-over","Yerleşik indiricinin seçeneklerinin yanında simgeler gösterir: altyazılar, SponsorBlock, ses dili ve seslendirme"
+revanced_offline_min_height_title,Lowest quality,En düşük kalite
+revanced_offline_max_height_title,Highest quality,En yüksek kalite
+revanced_offline_video_folder_title,Video folder,Video klasörü
+revanced_offline_video_folder_summary,Folder inside Movies for downloaded videos,İndirilen videolar için Filmler içindeki klasör
+revanced_offline_audio_folder_title,Audio folder,Ses klasörü
+revanced_offline_audio_folder_summary,Folder inside Music for downloaded audio,İndirilen sesler için Müzik içindeki klasör
+revanced_offline_thumbnail_folder_title,Thumbnail folder,Küçük resim klasörü
+revanced_offline_thumbnail_folder_summary,Folder inside Pictures for saved thumbnails,Kaydedilen küçük resimler için Resimler içindeki klasör
+revanced_offline_save_thumbnail_title,Save thumbnail with downloads,Küçük resmi indirmelerle birlikte kaydet
+revanced_offline_save_thumbnail_summary_on,Every download also saves the thumbnail of the video to the thumbnail folder,"Her indirme, videonun küçük resmini de küçük resim klasörüne kaydeder"
+revanced_offline_save_thumbnail_summary_off,Only the downloaded video or audio is saved,Yalnızca indirilen video veya ses kaydedilir
+revanced_open_offline_library_title,Open offline library,Çevrimdışı kitaplığı aç
+revanced_open_offline_library_summary,Videos downloaded with the built-in downloader,Yerleşik indiriciyle indirilen videolar
+revanced_offline_notification_channel_downloads,Video downloads,Video indirmeleri
+revanced_offline_notification_channel_playback,Offline playback,Çevrimdışı oynatma
+revanced_offline_loading_formats,Loading available qualities…,Kullanılabilir kaliteler yükleniyor…
+revanced_offline_picker_subtitle,Download quality,İndirme kalitesi
+revanced_offline_subtitles_include,Include subtitles,Altyazıları dâhil et
+revanced_offline_sponsorblock_include,Include SponsorBlock,SponsorBlock'u dâhil et
+revanced_offline_sponsorblock_summary,Skip selected interruptions in the built-in player using your SponsorBlock category settings,SponsorBlock kategori ayarlarınızı kullanarak yerleşik oynatıcıda seçilen kesintileri atlar
+revanced_offline_sponsorblock_loading,Checking SponsorBlock segments…,SponsorBlock segmentleri denetleniyor…
+revanced_offline_sponsorblock_none,No SponsorBlock segments available,Kullanılabilir SponsorBlock segmenti yok
+revanced_offline_sponsorblock_error,SponsorBlock lookup failed,SponsorBlock sorgulaması başarısız oldu
+revanced_offline_subtitles_none,No subtitles to download,İndirilecek altyazı yok
+revanced_offline_subtitles_languages,Languages (%1$d/%2$d selected),Diller (%1$d/%2$d seçili)
+revanced_offline_subtitles_languages_title,Subtitle languages,Altyazı dilleri
+revanced_offline_subtitles_translated,Auto-translated,Otomatik çevrilmiş
+revanced_offline_subtitles_cap,Choose up to %d subtitle tracks,En fazla %d altyazı parçası seçin
+revanced_offline_subtitles_format,Format: %s,Biçim: %s
+revanced_offline_subtitles_format_title,Subtitle format,Altyazı biçimi
+revanced_offline_subtitles_style,Subtitle style,Altyazı stili
+revanced_offline_subtitles_footer,Subtitles (if available) are saved to Movies/RVX/Subtitles,Altyazılar (varsa) Filmler/RVX/Altyazılar klasörüne kaydedilir
+revanced_offline_subtitles_limited,Video saved. %s subtitles limited; remaining tracks skipped,Video kaydedildi. %s altyazıları sınırlı; kalan parçalar atlandı
+revanced_offline_subtitles_failed,Video saved. Could not download %s subtitles,Video kaydedildi. %s altyazıları indirilemedi
+revanced_offline_subtitles_preparing,Saving subtitles (auto-translation may take about a minute)…,Altyazılar kaydediliyor (otomatik çeviri yaklaşık bir dakika sürebilir)…
+revanced_offline_subtitles_delete_failed,A subtitle file could not be deleted,Bir altyazı dosyası silinemedi
+revanced_offline_subtitles_cc,Subtitles,Altyazılar
+revanced_offline_subtitles_off,Off,Kapalı
+revanced_offline_subtitles_size,Size,Boyut
+revanced_offline_subtitles_colour,Colour,Renk
+revanced_offline_subtitles_background,Background opacity,Arka plan saydamlığı
+revanced_offline_subtitles_position,Position,Konum
+revanced_offline_subtitles_small,Small,Küçük
+revanced_offline_subtitles_medium,Medium,Orta
+revanced_offline_subtitles_large,Large,Büyük
+revanced_offline_subtitles_extra_large,Extra large,Çok büyük
+revanced_offline_subtitles_white,White,Beyaz
+revanced_offline_subtitles_yellow,Yellow,Sarı
+revanced_offline_subtitles_cyan,Cyan,Turkuaz
+revanced_offline_subtitles_green,Green,Yeşil
+revanced_offline_subtitles_bottom,Bottom,Alt
+revanced_offline_subtitles_middle,Middle,Orta
+revanced_offline_subtitles_top,Top,Üst
+revanced_offline_subtitles_custom,Custom…,Özel…
+revanced_offline_subtitles_custom_colour,Custom (%s),Özel (%s)
+revanced_offline_subtitles_custom_colour_title,Custom subtitle colour,Özel altyazı rengi
+revanced_offline_subtitles_vertical_position,Vertical position (centre from top),Dikey konum (üstten orta)
+revanced_offline_subtitles_percentage,%1$s · %2$d%%,%1$s · %2$d%%
+revanced_offline_subtitles_done,Done,Tamam
+revanced_offline_subtitles_preview,Subtitle appearance preview,Altyazı görünümü önizlemesi
+revanced_offline_subtitles_font,Font,Yazı tipi
+revanced_offline_subtitles_font_default,Default (sans-serif),Varsayılan (sans-serif)
+revanced_offline_subtitles_font_medium,Sans-serif medium,Sans-serif medium
+revanced_offline_subtitles_font_condensed,Condensed,Daraltılmış
+revanced_offline_subtitles_font_serif,Serif,Serif
+revanced_offline_subtitles_font_monospace,Monospace,Monospace
+revanced_offline_subtitles_font_casual,Casual,Rahat
+revanced_offline_subtitles_font_cursive,Cursive,El yazısı
+revanced_offline_picker_footer,"""Videos are saved to %1$s\nAudio is saved to %2$s""","""Videolar %1$s konumuna kaydedilir\nSes %2$s konumuna kaydedilir"""
+revanced_offline_picker_audio_section,Audio only,Yalnızca ses
+revanced_offline_picker_audio_opus,Opus,Opus
+revanced_offline_picker_audio_m4a,M4A,M4A
+revanced_offline_picker_opus_hint,Ogg file,Ogg dosyası
+revanced_offline_picker_m4a_file_hint,M4A file,M4A dosyası
+revanced_offline_picker_thumbnail_section,Thumbnail,Küçük resim
+revanced_offline_picker_thumbnail,Thumbnail image,Küçük resim görseli
+revanced_offline_picker_thumbnail_hint,"Original size, saved to %s","Özgün boyut, %s konumuna kaydedilir"
+revanced_offline_picker_format_id,id: %d,kimlik: %d
+revanced_offline_picker_no_video_match,No video quality matches the codecs and the quality range in Download options,Hiçbir video kalitesi İndirme seçeneklerindeki kodeklerle ve kalite aralığıyla eşleşmiyor
+revanced_offline_codecs_all_off,"Every video codec is turned off in Download options, so all codecs are used",İndirme seçeneklerinde tüm video kodekleri kapatıldığı için tüm kodekler kullanılır
+revanced_offline_premium,Premium,Premium
+revanced_offline_audio_label,%s audio,%s ses
+revanced_offline_thumbnail_saved,Thumbnail saved to %s,Küçük resim %s konumuna kaydedildi
+revanced_offline_thumbnail_failed,The thumbnail could not be saved,Küçük resim kaydedilemedi
+revanced_offline_picker_mp4_hint,MP4 with AAC audio,AAC sesli MP4
+revanced_offline_picker_vp9_hint,WebM with Opus audio,Opus sesli WebM
+revanced_offline_audio_track,Audio language,Ses dili
+revanced_offline_voice_over_include,Include voice-over translation,Sesli çeviriyi dâhil et
+revanced_offline_voice_over_summary,Also saves the Yandex translation as an MP3 in the audio folder,Yandex çevirisini ses klasörüne MP3 olarak da kaydeder
+revanced_offline_voice_over_preparing,Preparing the voice-over translation…,Sesli çeviri hazırlanıyor…
+revanced_offline_voice_over_waiting,Waiting for the voice-over translation…,Sesli çeviri bekleniyor…
+revanced_offline_voice_over_saving,Saving the voice-over translation…,Sesli çeviri kaydediliyor…
+revanced_offline_voice_over_saved,Voice-over saved to %s,Sesli çeviri %s konumuna kaydedildi
+revanced_offline_voice_over_failed,The voice-over was not saved: %s,Sesli çeviri kaydedilmedi: %s
+revanced_offline_voice_over_same_language,The video is already in the translation language,Video zaten çeviri dilinde
+revanced_offline_voice_over_too_long,The video is too long to translate,Video çevrilemeyecek kadar uzun
+revanced_offline_picker_av1_unplayable,can\'t play on this device,bu cihazda oynatılamıyor
+revanced_offline_av1_unplayable_toast,This device may not be able to play this AV1 video. The picture may stay blank.,Bu cihaz bu AV1 videosunu oynatamayabilir. Görüntü boş kalabilir
+revanced_offline_no_formats,No downloadable quality found for this video,Bu video için indirilebilir kalite bulunamadı
+revanced_offline_download_unavailable,This video cannot be downloaded,Bu video indirilemez
+revanced_offline_already_downloading,This video is already downloading,Bu video zaten indiriliyor
+revanced_offline_already_downloaded,This video is already downloaded,Bu video zaten indirildi
+revanced_offline_download_started,Download started,İndirme başladı
+revanced_offline_download_preparing,Preparing download…,İndirme hazırlanıyor…
+revanced_offline_download_queued,Queued,Kuyruğa alındı
+revanced_offline_download_starting,Starting…,Başlatılıyor…
+revanced_offline_download_progress,Downloading %d%%,İndiriliyor %%%d
+revanced_offline_download_pausing,Pausing…,Duraklatılıyor…
+revanced_offline_download_paused,Paused,Duraklatıldı
+revanced_offline_download_waiting,Waiting for connection…,Bağlantı bekleniyor…
+revanced_offline_download_queued_count,%d queued,%d kuyrukta
+revanced_offline_download_merging,Merging video and audio…,Video ve ses birleştiriliyor…
+revanced_offline_download_saving,Saving…,Kaydediliyor…
+revanced_offline_download_complete,Download complete,İndirme tamamlandı
+revanced_offline_download_complete_toast,Downloaded: %s,İndirildi: %s
+revanced_offline_download_failed,Download failed: %s,İndirme başarısız oldu: %s
+revanced_offline_error_forbidden,The video server refused the download,Video sunucusu indirmeyi reddetti
+revanced_offline_error_space,"Not enough free space, %s needed","Yeterli boş alan yok, %s gerekli"
+revanced_offline_error_time_limit,Android\'s background download time limit was reached,Android\'in arka plan indirme süresi sınırına ulaşıldı
+revanced_offline_cancel,Cancel,İptal
+revanced_offline_download_pause,Pause download,İndirmeyi duraklat
+revanced_offline_download_resume,Resume download,İndirmeye devam et
+revanced_offline_cancel_all,Cancel all,Tümünü iptal et
+revanced_offline_cancel_all_message,Cancel %d queued and running downloads?,%d kuyrukta ve çalışan indirme iptal edilsin mi?
+revanced_offline_batch_title,Playlist,Oynatma listesi
+revanced_offline_batch_menu,Download playlist,Oynatma listesini indir
+revanced_offline_batch_input_message,Paste a playlist link or id. A copied playlist link is filled in.,Bir oynatma listesi bağlantısı veya kimliği yapıştırın. Kopyalanan bir oynatma listesi bağlantısı doldurulur
+revanced_offline_batch_input_hint,youtube.com/playlist?list=…,youtube.com/playlist?list=…
+revanced_offline_batch_input_invalid,This is not a playlist link or id,Bu bir oynatma listesi bağlantısı veya kimliği değil
+revanced_offline_batch_loading,Loading playlist…,Oynatma listesi yükleniyor…
+revanced_offline_batch_unavailable,"This playlist could not be loaded, or it has no videos",Bu oynatma listesi yüklenemedi veya videoları yok
+revanced_offline_batch_count,%d videos,%d video
+revanced_offline_batch_subtitle,Maximum quality,En yüksek kalite
+revanced_offline_batch_best,Best available,En iyi kullanılabilir
+revanced_offline_batch_footer,Choose videos or audio only per item. The codec determines the container; no transcoding. Already-downloaded items are skipped.,Öğe başına video veya yalnızca ses seçin. Kodek kapsayıcıyı belirir; yeniden kodlama yapılmaz. Zaten indirilen öğeler atlanır
+revanced_offline_batch_range,Quality range in Download options: %1$s to %2$s,İndirme seçeneklerindeki kalite aralığı: %1$s ile %2$s
+revanced_offline_batch_queued,%d items queued,%d öğe kuyruğa alındı
+revanced_offline_batch_nothing_new,Every video of this playlist is already downloaded or downloading,Bu oynatma listesinin tüm videoları zaten indirilmiş veya indiriliyor
+revanced_offline_batch_no_quality,No quality within the limit,Sınır içinde kalite yok
+revanced_offline_batch_part_downloaded,%d downloaded,%d indirildi
+revanced_offline_batch_part_failed,%d failed,%d başarısız
+revanced_offline_batch_part_cancelled,%d cancelled,%d iptal edildi
+revanced_offline_batch_part_already_downloaded,%d already downloaded,%d zaten indirilmişti
+revanced_offline_batch_subtitles_saved,%d subtitle tracks saved,%d altyazı parçası kaydedildi
+revanced_offline_batch_subtitles_skipped,%d subtitle tracks skipped,%d altyazı parçası atlandı
+revanced_offline_batch_subtitles_limited,Subtitles rate-limited; remaining subtitle requests skipped,Altyazı istekleri sınırlandırıldı; kalan altyazı istekleri atlandı
+revanced_offline_batch_select_all,Select all,Tümünü seç
+revanced_offline_batch_select_none,Select none,Hiçbirini seçme
+revanced_offline_batch_edit,Edit,Düzenle
+revanced_offline_batch_audio,Audio only,Yalnızca ses
+revanced_offline_batch_video,Video · %s,Video · %s
+revanced_offline_batch_global_quality,Maximum video quality: %s,En yüksek video kalitesi: %s
+revanced_offline_batch_download_selected,Download (%d selected),İndir (%d seçili)
+revanced_offline_previous,Previous,Önceki
+revanced_offline_pause,Pause,Duraklat
+revanced_offline_play,Play,Oynat
+revanced_offline_next,Next,Sonraki
+revanced_offline_close,Close,Kapat
+revanced_offline_library_title,Downloads,İndirilenler
+revanced_offline_library_search,Search downloads,İndirilenlerde ara
+revanced_offline_library_sort,Sort,Sırala
+revanced_offline_library_sort_newest,Newest first,Önce en yeni
+revanced_offline_library_sort_oldest,Oldest first,Önce en eski
+revanced_offline_library_sort_title,Title,Başlık
+revanced_offline_library_sort_size,Largest first,Önce en büyük
+revanced_offline_library_empty,No downloaded videos yet,Henüz indirilmiş video yok
+revanced_offline_library_no_results,No downloads match your search,Aramanızla eşleşen indirme yok
+revanced_offline_library_resume,Resume at %s,%s konumundan devam et
+revanced_offline_library_bitrate,%dkbps,%dkbps
+revanced_offline_action_play_background,Play in background,Arka planda oynat
+revanced_offline_action_share,Share,Paylaş
+revanced_offline_action_play_builtin,Play in built-in player,Yerleşik oynatıcıda oynat
+revanced_offline_action_open_youtube,Open on YouTube,YouTube'da aç
+revanced_offline_action_delete,Delete,Sil
+revanced_offline_playing_background,Playing in background,Arka planda oynatılıyor
+revanced_offline_share_unsupported,Sharing is not supported on this Android version,Paylaşma bu Android sürümünde desteklenmiyor
+revanced_offline_delete_title,Delete download,İndirmeyi sil
+revanced_offline_delete_message,"Delete \""%s\"" from this device?","""%s"" bu cihazdan silinsin mi?"
+revanced_offline_playback_error,This video cannot be played,Bu video oynatılamıyor
+revanced_offline_nothing_playing,Nothing is playing,Hiçbir şey oynatılmıyor
+revanced_offline_video_missing,This download no longer exists,Bu indirme artık mevcut değil
+revanced_offline_player_speed,Playback speed,Oynatma hızı
+revanced_offline_player_speed_normal,Normal,Normal
+revanced_offline_player_speed_unsupported,This download cannot play at %s,Bu indirme %s hızında oynatılamıyor
+revanced_offline_player_seek_hint,%1$+ds,%1$+ds
+revanced_offline_player_repeat,Always repeat,Her zaman tekrarla
+revanced_offline_player_repeat_pause,"Always repeat, then pause","Her zaman tekrarla, sonra duraklat"
+revanced_offline_player_fullscreen,Fullscreen,Tam ekran
+revanced_offline_player_aspect,Aspect ratio,En-boy oranı
+revanced_offline_aspect_fit,Fit,Sığdır
+revanced_offline_aspect_stretch,Stretch,Genişlet
+revanced_offline_aspect_zoom,Zoom,Yakınlaştır
+revanced_offline_aspect_original,Original (100%),Özgün (%100)
+revanced_playback_audio_pitch_sync,Sync,Eşitle
+revanced_playback_audio_pitch_sync_summary_off,Audio pitch is independent of playback speed,Ses perdesi oynatma hızından bağımsızdır
+revanced_playback_audio_pitch_sync_summary_on,Audio pitch is synced with playback speed,Ses perdesi oynatma hızıyla eşitlenir
+revanced_playback_audio_pitch_title,Audio pitch,Ses perdesi
+revanced_preference_category_playback,Playback,Oynatma
+revanced_preference_category_shorts_menu_items,Menu items,Menü öğeleri
+revanced_preference_category_shorts_video_quality,Shorts video quality,Shorts video kalitesi
+revanced_preference_category_shorts_playback_speed,Shorts playback speed,Shorts oynatma hızı
+revanced_preference_screen_player_flyout_menu_title,Player flyout menu,Oynatıcı açılır menüsü
+revanced_preference_screen_gemini_title,Gemini,Gemini
+revanced_preference_screen_patch_information_summary,App details and recorded patch inclusion,Uygulama ayrıntıları ve kaydedilen yama dâhil edilmesi
+revanced_remember_playback_speed_shorts_last_selected_toast_title,Show a toast when Shorts speed changes,Shorts hızı değiştiğinde bir bildirim göster
+revanced_remember_video_quality_last_selected_toast_title,Show a toast when video quality changes,Video kalitesi değiştiğinde bir bildirim göster
+revanced_remember_video_quality_shorts_last_selected_toast_title,Show a toast when Shorts quality changes,Shorts kalitesi değiştiğinde bir bildirim göster
+morphe_video_action_bar_layout_entry_1,Default,Varsayılan
+morphe_video_action_bar_layout_entry_3,Classic Two-Rows,Klasik İki Satır
+morphe_video_action_bar_layout_entry_4,Minimal,Minimal
+morphe_video_action_bar_layout_user_dialog_message,Limitation: Classic layouts revert to the old style \'More videos\' overlay.,Sınır: Klasik düzenler eski tarz \'Daha fazla video\' kaplamasına döner
+revanced_ryd_morphe_dislike_pill_title,Morphe-style dislike pill,Morphe tarzı beğenmeme rozeti
+revanced_ryd_morphe_dislike_pill_summary_on,"Dislike count is shown beside the dislike icon, with a single divider","Beğenmeme sayısı, tek bir ayırıcıyla beğenmeme simgesinin yanında gösterilir"
+revanced_ryd_morphe_dislike_pill_summary_off,"Dislike count is shown beside the like count, with a dot separator","Beğenmeme sayısı, nokta ayırıcıyla beğeni sayısının yanında gösterilir"
+revanced_sb_new_segment_alignment,New segment alignment,Yeni segment hizalaması
+revanced_sb_new_segment_alignment_left,Left,Sol
+revanced_sb_new_segment_alignment_right,Right,Sağ
+revanced_sb_new_segment_alignment_sum,Side of the player where the new segment controls are shown,Yeni segment kontrollerinin gösterildiği oynatıcı tarafı
+revanced_search_in_channel_no_results,No videos found in search results,Arama sonuçlarında video bulunamadı
+revanced_search_in_channel_query_hint,Search this channel,Bu kanalda ara
+revanced_search_in_channel_scroll_tip,Scroll down to load more videos before creating a queue,Kuyruk oluşturmadan önce daha fazla video yüklemek için aşağı kaydırın
+revanced_search_in_channel_search_youtube,Search YouTube,YouTube'da ara
+revanced_search_in_channel_dialog_title,Show channel search dialog,Kanal arama iletişim kutusunu göster
+revanced_search_in_channel_dialog_summary_on,Tapping search on a channel page asks whether to search the channel or YouTube,"Bir kanal sayfasında aramaya dokunmak, kanalda mı yoksa YouTube'da mı aranacağını sorar"
+revanced_search_in_channel_dialog_summary_off,Tapping search on a channel page opens the normal YouTube search,Bir kanal sayfasında aramaya dokunmak normal YouTube aramasını açar
+revanced_search_in_channel_title,Search channel,Kanalda ara
+revanced_search_in_channel_use_webview_summary_off,Channel search uses native YouTube search. This will show some irrelevant results,"Kanal araması yerel YouTube aramasını kullanır. Bu, bazı ilgisiz sonuçlar gösterir"
+revanced_search_in_channel_use_webview_summary_on,Channel search opens the mobile web channel search page,"Kanal araması, mobil web kanal arama sayfasını açar"
+revanced_search_in_channel_use_webview_title,Use WebView for channel search,Kanal araması için WebView kullan
+revanced_search_in_channel_webview_unavailable,WebView is not available. Using native channel search,WebView kullanılamıyor. Yerel kanal araması kullanılıyor
+revanced_settings_icon_apply_to_all_summary,"Shows an icon on every setting. When off, only the settings that open a screen have one",Her ayarda bir simge gösterir. Kapalıyken yalnızca ekran açan ayarlarda simge olur
+revanced_settings_icon_apply_to_all_title,Apply to all settings,Tüm ayarlara uygula
+revanced_settings_icon_style_entry_bold,Bold,Kalın
+revanced_settings_icon_style_entry_bold_stock,Bold (stock size),Kalın (özgün boyut)
+revanced_settings_icon_style_entry_regular,Regular,Normal
+revanced_settings_icon_style_entry_youtube,YouTube,YouTube
+revanced_settings_icon_style_summary,The weight and size of the icons in the settings. YouTube uses the icons of the app where it has them,"Ayarlardaki simgelerin kalınlığı ve boyutu. YouTube, simgeleri olan yerlerde uygulamanın simgelerini kullanır"
+revanced_settings_icon_style_title,Settings icon style,Ayar simgesi stili
+revanced_settings_menu_icon_entry_extension,Extension,Uzantı
+revanced_settings_menu_icon_entry_gear,Gear,Dişli
+revanced_settings_menu_icon_entry_revanced,ReVanced,ReVanced
+revanced_settings_menu_icon_entry_revanced_colored,ReVanced colored,Renkli ReVanced
+revanced_settings_menu_icon_entry_rvx_letters,RVX letters,RVX harfleri
+revanced_settings_menu_icon_entry_rvx_letters_bold,RVX letters bold,Kalın RVX harfleri
+revanced_settings_menu_icon_entry_yt_alt,YT alt,YT alternatif
+revanced_settings_menu_icon_summary,The icon of the RVX entry in the settings of the app,Uygulama ayarlarındaki RVX girişinin simgesi
+revanced_settings_menu_icon_title,RVX settings menu icon,RVX ayarları menü simgesi
+revanced_settings_color_history,Recent colors,Son kullanılan renkler
+revanced_settings_color_history_clear,Clear history,Geçmişi temizle
+revanced_settings_color_history_select,Select recent color %s,Son kullanılan %s rengini seç
+revanced_settings_search_gemini_results,Gemini results,Gemini sonuçları
+revanced_settings_search_gemini_searching_title,Searching with Gemini…,Gemini ile aranıyor…
+revanced_settings_search_gemini_summary_off,Gemini is not used for settings search,Ayar araması için Gemini kullanılmaz
+revanced_settings_search_gemini_summary_on,Gemini is used when local settings search finds no results,Yerel ayar araması sonuç bulamadığında Gemini kullanılır
+revanced_settings_search_gemini_title,Search settings with Gemini,Ayarları Gemini ile ara
+revanced_settings_show_slider_summaries_summary_off,Summaries below slider settings are hidden,Sürgü ayarlarının altındaki özetler gizli
+revanced_settings_show_slider_summaries_summary_on,Summaries below slider settings are shown,Sürgü ayarlarının altındaki özetler gösteriliyor
+revanced_settings_show_slider_summaries_title,Show summaries for slider settings,Sürgü ayarları için özetleri göster
+revanced_settings_title,RVX,RVX
+revanced_video_download_label,Download,İndir
+revanced_shorts_custom_actions_external_downloader_summary_off,"""Download action is hidden from the Shorts menu.\nRVX > General > Hook buttons > Built-in downloader selects the built-in or external downloader""","""İndirme işlemi Shorts menüsünden gizli.\nRVX > Genel > Düğmeleri bağla > Yerleşik indirici, yerleşik veya harici indiriciyi seçer"""
+revanced_shorts_custom_actions_external_downloader_summary_on,"""Download action is shown in the Shorts menu.\nRVX > General > Hook buttons > Built-in downloader selects the built-in or external downloader""","""İndirme işlemi Shorts menüsünde gösteriliyor.\nRVX > Genel > Düğmeleri bağla > Yerleşik indirici, yerleşik veya harici indiriciyi seçer"""
+revanced_shorts_custom_actions_external_downloader_title,Show download menu,İndirme menüsünü göster
+revanced_shorts_custom_actions_speed_dialog_type_title,Speed dialog type (Shorts),Hız iletişim kutusu türü (Shorts)
+revanced_shorts_custom_actions_voice_over_translation_label,Voice-over translation,Sesli çeviri
+revanced_shorts_custom_actions_voice_over_translation_summary_off,Voice-over translation menu is hidden. Custom actions in Shorts settings should be enabled,Sesli çeviri menüsü gizli. Shorts ayarlarındaki özel işlemler etkinleştirilmiş olmalı
+revanced_shorts_custom_actions_voice_over_translation_summary_on,Voice-over translation menu is shown. Custom actions in Shorts settings should be enabled,Sesli çeviri menüsü gösteriliyor. Shorts ayarlarındaki özel işlemler etkinleştirilmiş olmalı
+revanced_shorts_custom_actions_voice_over_translation_title,Voice-over translation in Shorts,Shorts'ta sesli çeviri
+revanced_show_search_button_summary_off,Search button is not shown,Arama düğmesi gösterilmiyor
+revanced_show_settings_button_summary_off,Settings button is not shown,Ayarlar düğmesi gösterilmiyor
+revanced_show_settings_button_summary_on,Settings button is shown,Ayarlar düğmesi gösteriliyor
+revanced_show_settings_button_type_summary_off,Tap to open YouTube settings,YouTube ayarlarını açmak için dokunun
+revanced_show_settings_button_type_summary_on,Tap to open RVX settings,RVX ayarlarını açmak için dokunun
+revanced_show_toolbar_settings_button_summary_off,Settings button is not shown in the toolbar,Araç çubuğunda Ayarlar düğmesi gösterilmiyor
+revanced_show_toolbar_settings_button_summary_on,Settings button is shown in the toolbar,Ayarlar düğmesi araç çubuğunda gösteriliyor
+revanced_show_toolbar_settings_button_type_in_you_tab_summary_off,Original Settings button action is preserved in the You tab,Özgün Ayarlar düğmesi işlemi Sen sekmesinde korunur
+revanced_show_toolbar_settings_button_type_in_you_tab_summary_on,Settings button action is applied to the You tab,Ayarlar düğmesi işlemi Sen sekmesine uygulanır
+revanced_show_toolbar_settings_button_type_in_you_tab_title,Apply to You tab,Sen sekmesine uygula
+revanced_show_toolbar_settings_button_type_title,Settings button action (toolbar),Ayarlar düğmesi işlemi (araç çubuğu)
+revanced_status_bar_translucency_title,Status bar translucency,Durum çubuğu yarı saydamlığı
+revanced_swipe_bottom_zone_title,Bottom swipe gesture,Alt kaydırma hareketi
+revanced_swipe_horizontal_zone_summary,Percentage of the player height reserved at the top and bottom edges for configured swipe actions,Yapılandırılmış kaydırma işlemleri için üst ve alt kenarlarda ayrılan oynatıcı yüksekliğinin yüzdesi
+revanced_swipe_horizontal_zone_title,Horizontal swipe area,Yatay kaydırma alanı
+revanced_swipe_overlay_background_color_summary,Choose the background color. Use the opacity slider to adjust transparency.,Arka plan rengini seçin. Saydamlığı ayarlamak için saydamlık sürgüsünü kullanın
+revanced_swipe_overlay_background_color_title,Swipe overlay background color,Kaydırma kaplaması arka plan rengi
+revanced_swipe_navigation_summary,"Swipe left or right anywhere on the screen to switch between visible navigation items, including custom tabs",Özel sekmeler dâhil görünür gezinme öğeleri arasında geçiş yapmak için ekranın herhangi bir yerinde sola veya sağa kaydırın
+revanced_swipe_navigation_title,Swipe to switch navigation tabs,Gezinme sekmeleri arasında geçiş için kaydırın
+revanced_swipe_overlay_foreground_color_summary,"Color of text and icons, not progress bars.","Metin ve simgelerin rengi, ilerleme çubuklarının değil"
+revanced_swipe_overlay_foreground_color_title,Swipe overlay foreground color,Kaydırma kaplaması ön plan rengi
+revanced_swipe_overlay_style_entry_8,Horizontal overlay (center),Yatay kaplama (orta)
+revanced_swipe_overlay_style_follow_default,Use default overlay style,Varsayılan kaplama stilini kullan
+revanced_swipe_portrait_summary_off,Swipe controls are available only in fullscreen,Kaydırma kontrolleri yalnızca tam ekranda kullanılabilir
+revanced_swipe_portrait_summary_on,Swipe controls also work inside the portrait watch player while its controls are hidden,"Kaydırma kontrolleri, dikey izleme oynatıcısında kontrolleri gizliyken de çalışır"
+revanced_swipe_portrait_title,Swipe controls in portrait,Dikeyde kaydırma kontrolleri
+revanced_swipe_side_overlay_style_title,Left and right edge overlay style,Sol ve sağ kenar kaplama stili
+revanced_swipe_top_bottom_overlay_style_title,Top and bottom edge overlay style,Üst ve alt kenar kaplama stili
+revanced_swipe_vertical_zone_summary,Percentage of the player width reserved at the left and right edges for configured swipe actions,Yapılandırılmış kaydırma işlemleri için sol ve sağ kenarlarda ayrılan oynatıcı genişliğinin yüzdesi
+revanced_swipe_vertical_zone_title,Vertical swipe area,Dikey kaydırma alanı
+revanced_swipe_zone_label_seek,Seek,Sar
+revanced_toolbar_button_order_cast,Cast,Yayınla
+revanced_toolbar_button_order_create,Create,Oluştur
+revanced_toolbar_button_order_downloads,Downloads,İndirilenler
+revanced_toolbar_button_order_drag_handle,Drag to move %s,%s öğesini taşımak için sürükleyin
+revanced_toolbar_button_order_ghost,Ghost mode,Hayalet modu
+revanced_toolbar_button_order_hidden,%s (hidden),%s (gizli)
+revanced_toolbar_button_order_instructions,Drag a handle to move a button. Buttons shown dimmed are hidden by their own setting and keep their place for when you show them. A custom order replaces the Toolbar Settings button index. Use Reset to restore the default order,"Bir düğmeyi taşımak için bir tutamağı sürükleyin. Soluk gösterilen düğmeler kendi ayarları nedeniyle gizlidir ve gösterdiğinizde yerlerini korur. Özel bir sıra, Araç Çubuğu Ayarları düğmesi dizinini geçersiz kılar. Varsayılan sırayı geri yüklemek için Sıfırla'yı kullanın"
+revanced_toolbar_button_order_messages,Messages,Mesajlar
+revanced_toolbar_button_order_notifications,Notifications,Bildirimler
+revanced_toolbar_button_order_search,Search,Ara
+revanced_toolbar_button_order_settings,Settings,Ayarlar
+revanced_toolbar_button_order_summary,"Drag to reorder the top toolbar buttons, including the ones RVX adds",RVX'in ekledikleri dâhil üst araç çubuğu düğmelerini yeniden sıralamak için sürükleyin
+revanced_toolbar_button_order_title,Toolbar button order,Araç çubuğu düğmesi sırası
+revanced_vot_about_summary,"""Voice-Over Translation provides translated audio tracks for YouTube videos using Yandex VoT\n\nIf Yandex servers are unavailable in your region, use the «Proxy audio stream» option\n\nAuthorization is required to request translation with live voices for videos that do not yet have one""","""Sesli Çeviri, Yandex VoT kullanarak YouTube videoları için çevrilmiş ses parçaları sağlar\n\nBölgenizde Yandex sunucuları kullanılamıyorsa «Ses akışını vekilleştir» seçeneğini kullanın\n\nHenüz çevirisi olmayan videolar için canlı seslerle çeviri istemek için yetkilendirme gerekir"""
+revanced_vot_about_title,About Voice-Over Translation,Sesli Çeviri hakkında
+revanced_vot_auth_required,Authorization required. Add Yandex OAuth token in settings,Yetkilendirme gerekli. Ayarlardan Yandex OAuth belirteci ekleyin
+revanced_vot_auto_translate_summary_off,Tap the translation button to start Yandex translation,Yandex çevirmeyi başlatmak için çeviri düğmesine dokunun
+revanced_vot_auto_translate_summary_on,Yandex translation starts automatically for each video,Her video için Yandex çevirisi otomatik başlar
+revanced_vot_auto_translate_title,Automatically translate videos,Videoları otomatik çevir
+revanced_vot_credits_summary,"Yandex VOT implementation by anddea, COOLak, Jav1x, and sashade8-ship-it. Based on ilyhalight/voice-over-translation","Yandex VOT uygulaması: anddea, COOLak, Jav1x ve sashade8-ship-it. ilyhalight/voice-over-translation temel alınmıştır"
+revanced_vot_google_title,Google,Google
+revanced_vot_oauth_account_management_title,Yandex OAuth token,Yandex OAuth belirteci
+revanced_vot_oauth_auth_method_message,Choose authorization method,Yetkilendirme yöntemini seçin
+revanced_vot_oauth_auth_method_title,Yandex authorization,Yandex yetkilendirmesi
+revanced_vot_oauth_enter_manually_button,Enter token manually,Belirteci elle gir
+revanced_vot_oauth_expired_summary,Token expired. Sign in again,Belirtecin süresi doldu. Yeniden oturum açın
+revanced_vot_oauth_invalid_token,Invalid token,Geçersiz belirteç
+revanced_vot_oauth_no_network,No network connection,Ağ bağlantısı yok
+revanced_vot_oauth_not_signed_in_summary,Not authorized,Yetkilendirilmedi
+revanced_vot_oauth_sign_in_button,Sign in with Yandex,Yandex ile oturum aç
+revanced_vot_oauth_signed_in_expires,Signed in as %1$s (expires in %2$d days),%1$s olarak oturum açıldı (süresi %2$d gün içinde doluyor)
+revanced_vot_oauth_signed_in_summary,Signed in as %s,%s olarak oturum açıldı
+revanced_vot_oauth_switch_token_button,Enter another token,Başka bir belirteç gir
+revanced_vot_oauth_token_summary,Required for live voices,Canlı sesler için gerekir
+revanced_vot_pause_video_while_preparing_translation_summary_off,Video keeps playing while translation is prepared,Çeviri hazırlanırken video oynamaya devam eder
+revanced_vot_pause_video_while_preparing_translation_summary_on,Video pauses when translation is requested and resumes when translated audio is ready,Çeviri istendiğinde video duraklar ve çevrilmiş ses hazır olduğunda devam eder
+revanced_vot_pause_video_while_preparing_translation_title,Pause video while preparing translation,Çeviri hazırlanırken videoyu duraklat
+revanced_vot_percent_value,%d%%,%d%%
+revanced_vot_proxy_url_fetch_failed,Failed to fetch the VOT worker proxy host,VOT çalışanı vekil sunucu ana bilgisayarı alınamadı
+revanced_vot_proxy_url_fetch_success,VOT worker proxy host updated to %s,VOT çalışanı vekil sunucu ana bilgisayarı %s olarak güncellendi
+revanced_vot_proxy_url_fetch_summary,Fetch the current proxy worker host manually. It is never updated automatically,Geçerli vekil çalışanı ana bilgisayarını elle alın. Asla otomatik güncellenmez
+revanced_vot_proxy_url_fetch_title,Fetch latest proxy server,En son vekil sunucuyu al
+revanced_vot_stream_waiting_status,Translation is still being processed…,Çeviri hâlâ işleniyor…
+revanced_vot_yandex_title,Yandex,Yandex
+revanced_webview_visitor_data,Visitor Data,Ziyaretçi verileri
+morphe_you_button_account_switcher_title,Account switcher shortcut,Hesap değiştirici kısayolu
+morphe_you_button_account_switcher_summary,Long press the You tab to open YouTube’s account switcher,YouTube'un hesap değiştiricisini açmak için Sen sekmesine uzun dokunun
+morphe_ghost_play_screen_title,Ghost mode,Hayalet modu
+morphe_ghost_play_screen_summary,Block playback history updates while staying signed in,Oturum açık kalırken oynatma geçmişi güncellemelerini engeller
+morphe_ghost_play_cat_buttons_title,Buttons,Düğmeler
+morphe_ghost_play_cat_rules_title,Automatic rules,Otomatik kurallar
+morphe_ghost_play_cat_history_title,Local history,Yerel geçmiş
+morphe_ghost_play_cat_advanced_title,Advanced privacy,Gelişmiş gizlilik
+morphe_ghost_play_enabled_title,Enable Ghost mode,Hayalet modunu etkinleştir
+morphe_ghost_play_enabled_summary,Make Ghost mode available. You stay signed in for other actions,Hayalet modunu kullanılabilir yap. Diğer işlemler için oturumunuz açık kalır
+morphe_ghost_play_mode_active_title,Ghost mode active,Hayalet modu etkin
+morphe_ghost_play_mode_active_summary,Use Ghost mode for videos you watch in this session,Bu oturumda izlediğiniz videolar için Hayalet modunu kullan
+morphe_ghost_play_persist_mode_title,Remember Ghost mode across restarts,Hayalet modunu yeniden başlatmalarda hatırla
+morphe_ghost_play_persist_mode_summary,Keep the session switch on when you reopen YouTube,YouTube'u yeniden açtığınızda oturum anahtarını açık tut
+morphe_ghost_play_toolbar_button_title,Show Ghost mode in the toolbar,Hayalet modunu araç çubuğunda göster
+morphe_ghost_play_toolbar_button_summary,"Tap to toggle or hold for a timer. On channel pages, tap to toggle the channel rule","Değiştirmek için dokunun, zamanlayıcı için basılı tutun. Kanal sayfalarında kanal kuralını değiştirmek için dokunun"
+morphe_ghost_play_flyout_button_title,Show in video menus,Video menülerinde göster
+morphe_ghost_play_flyout_button_summary,"Add \""Play in Ghost mode\"" to video menus and player settings","""Hayalet modunda oynat"" seçeneğini video menülerine ve oynatıcı ayarlarına ekler"
+morphe_ghost_play_player_button_title,Show Ghost mode button,Hayalet modu düğmesini göster
+morphe_ghost_play_player_button_summary,Toggle Ghost mode from the player controls. Hold for a timer,Hayalet modunu oynatıcı kontrollerinden değiştirin. Zamanlayıcı için basılı tutun
+morphe_ghost_play_anonymize_requests_title,Remove account headers from playback requests,Oynatma isteklerinden hesap başlıklarını kaldır
+morphe_ghost_play_anonymize_requests_summary,Remove account headers during Ghost playback. Content and features that require sign-in may stop working,Hayalet oynatma sırasında hesap başlıklarını kaldırır. Oturum açma gerektiren içerik ve özellikler çalışmayı durdurabilir
+morphe_ghost_play_auto_shorts_title,Use Ghost mode for Shorts,Shorts için Hayalet modunu kullan
+morphe_ghost_play_auto_shorts_summary,Automatically use Ghost mode when watching Shorts,Shorts izlerken Hayalet modunu otomatik kullan
+morphe_ghost_play_auto_search_title,Use Ghost mode for search results,Arama sonuçları için Hayalet modunu kullan
+morphe_ghost_play_auto_search_summary,Automatically use Ghost mode for videos opened from search,Aramadan açılan videolar için Hayalet modunu otomatik kullan
+morphe_ghost_play_manage_channels_title,Auto-ghost channels,Otomatik hayalet kanallar
+morphe_ghost_play_manage_channels_summary,Choose channels whose videos always play in Ghost mode,Videoları her zaman Hayalet modunda oynatılacak kanalları seçin
+morphe_ghost_play_manage_channels_summary_count,"%d channels configured — tap to search, inspect, or remove","%d kanal yapılandırıldı — aramak, incelemek veya kaldırmak için dokunun"
+morphe_ghost_play_local_history_title,Keep local Ghost history,Yerel Hayalet geçmişini tut
+morphe_ghost_play_local_history_summary,Save Ghost videos and playback positions on this device only,Hayalet videolarını ve oynatma konumlarını yalnızca bu cihazda kaydet
+morphe_ghost_play_history_limit_title,Local Ghost history limit,Yerel Hayalet geçmişi sınırı
+morphe_ghost_play_history_limit_summary,Maximum number of saved videos. Older entries are removed first,En fazla kaydedilecek video sayısı. Önce daha eski kayıtlar kaldırılır
+morphe_ghost_play_history_limit_summary_active,%1$s · %2$d videos saved (%3$s),%1$s · %2$d video kaydedildi (%3$s)
+morphe_ghost_play_history_limit_summary_empty,%1$s · No videos saved,%1$s · Kayıtlı video yok
+morphe_ghost_play_history_limit_100,100 videos,100 video
+morphe_ghost_play_history_limit_500,500 videos,500 video
+morphe_ghost_play_history_limit_2000,"2,000 videos",2.000 video
+morphe_ghost_play_history_limit_unlimited,Unlimited,Sınırsız
+morphe_ghost_play_view_history_title,Open local Ghost history,Yerel Hayalet geçmişini aç
+morphe_ghost_play_view_history_summary,"View, search, resume, or clear your on-device history","Cihazınızdaki geçmişi görüntüleyin, arayın, devam edin veya temizleyin"
+morphe_ghost_play_view_history_summary_count,%1$d videos stored on device (%2$s) — tap to view or resume,Cihazda %1$d video saklanıyor (%2$s) — görüntülemek veya devam etmek için dokunun
+morphe_ghost_play_view_history_summary_empty,No videos recorded yet,Henüz kaydedilmiş video yok
+morphe_ghost_play_toolbar_timed_badge,%dm,%d dk
+morphe_ghost_play_flyout_action,Play in Ghost mode,Hayalet modunda oynat
+morphe_ghost_play_video_active_toast,Ghost mode on for this video,Bu video için Hayalet modu açık
+morphe_ghost_play_video_off_toast,Ghost mode off for this video,Bu video için Hayalet modu kapalı
+morphe_ghost_play_session_on_toast,Ghost mode on,Hayalet modu açık
+morphe_ghost_play_session_off_toast,Ghost mode off,Hayalet modu kapalı
+morphe_ghost_play_timer_set_toast,Ghost mode on for %d minutes,Hayalet modu %d dakika açık
+morphe_ghost_play_timer_cancelled_keep_on_toast,Timer cleared. Ghost mode stays on,Zamanlayıcı temizlendi. Hayalet modu açık kalıyor
+morphe_ghost_play_timer_invalid_toast,Enter a duration between 1 and 720 minutes,1 ile 720 dakika arasında bir süre girin
+morphe_ghost_play_dialog_title,Ghost mode,Hayalet modu
+morphe_ghost_play_state_on,On,Açık
+morphe_ghost_play_state_off,Off,Kapalı
+morphe_ghost_play_close,Close,Kapat
+morphe_ghost_play_open_settings,All settings,Tüm ayarlar
+morphe_ghost_play_quick_power_hint,Tap to toggle Ghost mode,Hayalet modunu değiştirmek için dokunun
+morphe_ghost_play_quick_timer_title,Timed Ghost mode,Süreli Hayalet modu
+morphe_ghost_play_quick_timer_sub,Tap to choose a duration,Bir süre seçmek için dokunun
+morphe_ghost_play_quick_timer_running,Timer active · %d min left,Zamanlayıcı etkin · %d dk kaldı
+morphe_ghost_play_quick_timer_running_sub,Ghost mode turns off when the timer ends,Zamanlayıcı bittiğinde Hayalet modu kapanır
+morphe_ghost_play_quick_timer_change,Change time,Süreyi değiştir
+morphe_ghost_play_quick_timer_cancel_keep_on,Clear timer and keep Ghost mode on,Zamanlayıcıyı temizle ve Hayalet modunu açık tut
+morphe_ghost_play_timer_minutes_chip,%dm,%d dk
+morphe_ghost_play_timer_custom_hint,Custom duration (1–720 minutes),Özel süre (1–720 dakika)
+morphe_ghost_play_timer_custom_set,Set,Ayarla
+morphe_ghost_play_quick_channel_state_on,Ghost mode on for this channel,Bu kanal için Hayalet modu açık
+morphe_ghost_play_quick_channel_state_off,Ghost mode off for this channel,Bu kanal için Hayalet modu kapalı
+morphe_ghost_play_quick_channel_count,%d channels configured,%d kanal yapılandırıldı
+morphe_ghost_play_quick_channel_manage_btn,List (%d),Liste (%d)
+morphe_ghost_play_channel_added_toast,"Added \""%s\"" to auto-ghost channels","""%s"" otomatik hayalet kanallara eklendi"
+morphe_ghost_play_channel_removed_toast,"Removed \""%s\"" from auto-ghost channels","""%s"" otomatik hayalet kanallardan kaldırıldı"
+morphe_ghost_play_history_title,Local Ghost history,Yerel Hayalet geçmişi
+morphe_ghost_play_history_subtitle_size,"Videos: %1$d (%2$s) · tap to resume in Ghost mode, hold to remove","Videolar: %1$d (%2$s) · Hayalet modunda devam etmek için dokunun, kaldırmak için basılı tutun"
+morphe_ghost_play_history_search_hint,Filter by video title or channel…,Video başlığı veya kanala göre süzün…
+morphe_ghost_play_history_no_match,No matching videos in local Ghost history,Yerel Hayalet geçmişinde eşleşen video yok
+morphe_ghost_play_history_empty,No local Ghost history yet,Henüz yerel Hayalet geçmişi yok
+morphe_ghost_play_history_clear_all,Clear all,Tümünü temizle
+morphe_ghost_play_history_clear_confirm_title,Clear local Ghost history?,Yerel Hayalet geçmişi temizlensin mi?
+morphe_ghost_play_history_clear_confirm_message,This permanently removes all saved Ghost history from this device.,"Bu, kaydedilmiş tüm Hayalet geçmişini bu cihazdan kalıcı olarak kaldırır"
+morphe_ghost_play_history_cleared_toast,Local Ghost history cleared,Yerel Hayalet geçmişi temizlendi
+morphe_ghost_play_history_item_removed_toast,Removed from local Ghost history,Yerel Hayalet geçmişinden kaldırıldı
+morphe_ghost_play_channels_manager_title,Auto-ghost channels,Otomatik hayalet kanallar
+morphe_ghost_play_channels_enable_here,Use Ghost mode for this channel,Bu kanal için Hayalet modunu kullan
+morphe_ghost_play_channels_disable_here,Stop using Ghost mode for this channel,Bu kanal için Hayalet modunu kullanmayı bırak
+morphe_ghost_play_channels_tab_saved,Added (%d),Eklenen (%d)
+morphe_ghost_play_channels_tab_search,Search & add,Ara ve ekle
+morphe_ghost_play_channels_filter_hint,"Filter by name, @handle, or topic…","Ada, @kullanıcı adına veya konuya göre süzün…"
+morphe_ghost_play_channels_empty,"No channels added. Use \""Search & add\"" to find channels by name, @handle, or URL.","Eklenmiş kanal yok. Ada, @kullanıcı adına veya URL'ye göre kanal bulmak için ""Ara ve ekle"" seçeneğini kullanın"
+morphe_ghost_play_channels_filter_no_match,No added channels match your filter,Süzgecinizle eşleşen eklenmiş kanal yok
+morphe_ghost_play_channels_add_current,Playing: %s,Oynatılıyor: %s
+morphe_ghost_play_channels_add_button,Add,Ekle
+morphe_ghost_play_channels_added_badge,Added,Eklendi
+morphe_ghost_play_channels_delete_button,Remove,Kaldır
+morphe_ghost_play_channels_search_hint,"Channel name, @handle, or URL…","Kanal adı, @kullanıcı adı veya URL…"
+morphe_ghost_play_channels_search_button,Search,Ara
+morphe_ghost_play_channels_search_guide,"Enter a channel name, @handle, or YouTube channel URL and tap Search","Bir kanal adı, @kullanıcı adı veya YouTube kanal URL'si girin ve Ara'ya dokunun"
+morphe_ghost_play_channels_searching,Searching YouTube channels…,YouTube kanalları aranıyor…
+morphe_ghost_play_channels_search_error,Search failed. Check your connection and try again.,Arama başarısız oldu. Bağlantınızı denetleyip yeniden deneyin
+morphe_ghost_play_channels_search_no_results,No channels found,Kanal bulunamadı
+morphe_ghost_play_channels_search_count,%d channels found — tap Add to enable auto-ghost,%d kanal bulundu — otomatik hayaleti etkinleştirmek için Ekle'ye dokunun
+morphe_ghost_play_channels_recent_videos,Recent videos,Son videolar
+morphe_ghost_play_channels_recent_video_item,• %s,• %s
+morphe_ghost_play_channels_loading_details,Loading recent videos…,Son videolar yükleniyor…
+morphe_ghost_play_channels_no_recent_videos,No recent videos found. Tap to retry,Son video bulunamadı. Yeniden denemek için dokunun

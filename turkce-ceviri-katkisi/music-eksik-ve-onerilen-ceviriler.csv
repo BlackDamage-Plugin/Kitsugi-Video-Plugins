@@ -1,0 +1,512 @@
+﻿anahtar,İngilizce (kaynak),Önerilen Türkçe
+morphe_glass_menus_screen_title,Glass menus,Cam menüler
+morphe_glass_menus_title,Enable glass menus,Cam menüleri etkinleştir
+morphe_glass_menus_summary,"Show frosted menus on Android 12+ devices. The system blurs the picture behind a menu in real time when window blur is on, and the app blurs a copy of it when window blur is off. With Battery saver on, menus keep a plain, readable tint without blur.","Android 12+ cihazlarda buzlu menüler gösterir. Pencere bulanıklığı açıkken sistem menünün arkasındaki görüntüyü gerçek zamanlı bulanıklaştırır; kapalıyken uygulama bir kopyasını bulanıklaştırır. Pil tasarrufu açıkken menüler bulanıklık olmadan düz, okunabilir bir renkte kalır"
+morphe_glass_menus_opacity_title,Glass opacity,Cam saydamlığı
+morphe_glass_menus_blur_title,Background blur,Arka plan bulanıklığı
+morphe_glass_menus_dim_title,Dim behind the menu,Menü arkasını karart
+revanced_settings_shortcut_title,Show settings shortcut,Ayarlar kısayolunu göster
+revanced_settings_shortcut_summary,Show a settings button next to your profile. Tap for YouTube Music settings; touch and hold for RVX settings.,Profilinizin yanında bir Ayarlar düğmesi gösterir. YouTube Music ayarları için dokunun; RVX ayarları için dokunup basılı tutun
+revanced_settings_shortcut_long_click,Open RVX settings,RVX ayarlarını aç
+revanced_patches_update_notice_title,Patches update notice,Yamalar güncelleme bildirimi
+revanced_patches_update_check_title,Check now,Şimdi denetle
+revanced_patches_update_check_summary,"Check for newer patches now, including skipped versions. When notices are off, use the installed patches channel.",Atlanan sürümler de dâhil olmak üzere daha yeni yamaları şimdi denetler. Bildirimler kapalıyken yüklü yamalar kanalını kullanın
+revanced_patches_update_off,Off,Kapalı
+revanced_patches_update_stable,Stable,Kararlı
+revanced_patches_update_development,Development,Geliştirme
+revanced_patches_update_title,Patches update available,Yamalar güncellemesi mevcut
+revanced_patches_update_message,"""Installed patches: %1$s\nNew patches: %2$s\n\nRe-patch with Manager to update. This notice does not download or install APKs.""","""Yüklü yamalar: %1$s\nYeni yamalar: %2$s\n\nGüncellemek için Manager ile yeniden yamalayın. Bu bildirim APK indirmez veya kurmaz."""
+revanced_patches_update_manager,Open Manager,Manager'ı aç
+revanced_patches_update_later,Later,Daha sonra
+revanced_patches_update_skip,Skip this version,Bu sürümü atla
+revanced_patches_update_checking,Checking for patches updates…,Yamalar güncellemeleri denetleniyor…
+revanced_patches_update_current,Your patches are up to date for this channel.,Bu kanal için yamalarınız güncel
+revanced_patches_update_error,Could not check for patches updates. Try again later.,Yamalar güncellemeleri denetlenemedi. Daha sonra yeniden deneyin
+morphe_crossfade_duration_150ms,150 milliseconds,150 milisaniye
+morphe_crossfade_duration_400ms,400 milliseconds,400 milisaniye
+morphe_crossfade_duration_600ms,600 milliseconds,600 milisaniye
+morphe_custom_branding_name_entry_2,YT Music RVX,YT Music RVX
+morphe_custom_branding_splash_icon_entry_same,Same as app icon,Uygulama simgesiyle aynı
+morphe_custom_branding_splash_icon_entry_stock,Stock (YouTube Music splash),Özgün (YouTube Music açılış ekranı)
+morphe_custom_branding_splash_icon_title,Splash screen icon,Açılış ekranı simgesi
+morphe_music_android_auto_last_played,Last played,Son oynatılan
+morphe_music_android_auto_downloaded_playlists_title,Android Auto downloaded playlists,Android Auto indirilen oynatma listeleri
+morphe_music_android_auto_downloaded_playlists_summary,"Show stream copies in Playlists and device-file playlists in Downloaded playlists, including offline","Oynatma listelerinde akış kopyalarını ve İndirilen oynatma listelerinde cihaz dosyası oynatma listelerini, çevrimdışı dâhil gösterir"
+morphe_music_android_auto_downloaded_playlists_folder,Downloaded playlists,İndirilen oynatma listeleri
+morphe_music_android_auto_downloaded_playlists_tracks,tracks,parça
+morphe_music_android_auto_downloaded_playlists_library,Library,Kitaplık
+morphe_music_android_auto_downloaded_songs,Downloaded songs,İndirilen şarkılar
+morphe_music_android_auto_turn_on,Turn on,Aç
+morphe_music_android_auto_turn_off,Turn off,Kapat
+morphe_music_android_auto_unavailable_offline,Unavailable offline,Çevrimdışı kullanılamıyor
+morphe_music_android_auto_songs_unavailable,Songs unavailable,Şarkılar kullanılamıyor
+morphe_music_android_auto_track_unavailable,Unavailable track,Kullanılamayan parça
+morphe_music_android_auto_partial_offline,\n        Partially downloaded · %1$d of %2$d tracks available offline\n    ,"""\n        Kısmen indirildi · %2$d parçadan %1$d tanesi çevrimdışı kullanılabilir\n    """
+morphe_music_android_auto_available_offline,Available offline,Çevrimdışı kullanılabilir
+morphe_music_android_auto_album,Album,Albüm
+morphe_music_android_auto_stream_play_all,Play all,Tümünü oynat
+morphe_music_android_auto_other_results,Other results,Diğer sonuçlar
+morphe_music_android_auto_subscriptions,Subscriptions,Abonelikler
+morphe_music_android_auto_uploaded_albums,Uploaded albums,Yüklenen albümler
+morphe_music_android_auto_uploaded_artists,Uploaded artists,Yüklenen sanatçılar
+morphe_music_android_auto_uploaded_songs,Uploaded songs,Yüklenen şarkılar
+morphe_music_android_auto_videos,Videos,Videolar
+morphe_music_apple_music_token_dialog_hint,media-user-token,media-user-token
+morphe_music_crossfade_on_seek_duration_title,Seek crossfade duration,Sararken çapraz geçiş süresi
+morphe_music_crossfade_on_seek_summary,"Fades the old position out and the new position in when you jump to another point in the current track. The fade-out is limited to the audio already buffered, about 0.25 s on most devices, while the fade-in uses the full duration","Geçerli parçada başka bir noktaya atladığınızda eski konumu soldurur ve yeni konumu seslendirir. Çıkış, yalnızca tamponlanan sesle sınırlıdır; çoğu cihazda yaklaşık 0,25 sn; giriş ise tüm süreyi kullanır"
+morphe_music_crossfade_on_seek_title,Crossfade on seek,Sararken çapraz geçiş
+morphe_music_deezer_arl_dialog_hint,arl,arl
+morphe_music_discord_rpc_about_summary,"""Discord Rich Presence shows the playing track on your Discord profile\n\nLog in with your Discord account to use it. Without a login, the Discord app on this device shows the track on the account it is logged in to. If you log in, your login is used instead of the Discord app\n\nIf the track does not show, turn on \""Share your detected activities with others\"" in the Activity Privacy settings of Discord\n\nThe presence needs an internet connection. It is removed while you are offline, and returns when you are online again\n\nTo keep it working during background playback, set the battery usage of YouTube Music to \""Unrestricted\""\n\nLogging out also removes the authorization from the authorized apps of your Discord account""","""Discord Rich Presence, oynatılan parçayı Discord profilinizde gösterir\n\nKullanmak için Discord hesabınızla oturum açın. Oturum açmadan, bu cihazdaki Discord uygulaması parçayı oturum açtığı hesapta gösterir. Oturum açarsanız Discord uygulaması yerine sizin oturumunuz kullanılır\n\nParça görünmüyorsa Discord'un Etkinlik Gizliliği ayarlarında """"Tespit edilen etkinliklerinizi başkalarıyla paylaşın"""" seçeneğini açın\n\nVarlık bir internet bağlantısı gerektirir. Çevrimdışıyken kaldırılır ve tekrar çevrimiçi olduğunuzda geri gelir\n\nArka plan oynatma sırasında çalışmasını sürdürmek için YouTube Music'in pil kullanımını """"Kısıtlı değil"""" olarak ayarlayın\n\nOturumu kapatmak, yetkilendirmeyi Discord hesabınızın yetkili uygulamalarından da kaldırır"""
+morphe_music_discord_rpc_account_login_failed,Could not log in to Discord: %s,Discord'a oturum açılamadı: %s
+morphe_music_discord_rpc_account_no_browser,"Could not log in to Discord, no web browser is installed","Discord'a oturum açılamadı, web tarayıcısı kurulu değil"
+morphe_music_discord_rpc_account_revoke_failed,"Logged out, but Discord could not be reached to remove the authorization. You can remove it in Discord under Authorized Apps",Oturum kapatıldı ancak yetkilendirmeyi kaldırmak için Discord'a ulaşılamadı. Yetkili Uygulamalar altında siz kaldırabilirsiniz
+morphe_music_discord_rpc_account_summary_discord_app,The Discord app on this device shows the track. Tap to log in and use your own account instead,Bu cihazdaki Discord uygulaması parçayı gösterir. Kendi hesabınızı kullanmak için oturum açmak üzere dokunun
+morphe_music_discord_rpc_account_summary_logged_in,Logged in as %s,%s olarak oturum açıldı
+morphe_music_discord_rpc_account_summary_logged_out,Not logged in. Tap to log in,Oturum açılmadı. Oturum açmak için dokunun
+morphe_music_discord_rpc_account_title,Discord account,Discord hesabı
+morphe_music_discord_rpc_activity_name_entry_artist,Artist,Sanatçı
+morphe_music_discord_rpc_activity_name_entry_song_title,Song title,Şarkı adı
+morphe_music_discord_rpc_activity_name_title,Activity name,Etkinlik adı
+morphe_music_discord_rpc_button_label_summary,Text of the button that opens the track,Parçayı açan düğmenin metni
+morphe_music_discord_rpc_button_label_title,Button label,Düğme etiketi
+morphe_music_discord_rpc_details_template_summary,"Placeholders: {song.name}, {artist.name}, {album.name}","Yer tutucular: {song.name}, {artist.name}, {album.name}"
+morphe_music_discord_rpc_details_template_title,First line,Birinci satır
+morphe_music_discord_rpc_display_category_title,Display,Görünüm
+morphe_music_discord_rpc_enabled_summary,Show the playing track on your Discord profile,Oynatılan parçayı Discord profilinizde gösterir
+morphe_music_discord_rpc_enabled_title,Enable Discord Rich Presence,Discord Rich Presence'i etkinleştir
+morphe_music_discord_rpc_hide_when_paused_summary,Remove the track from your profile while playback is paused,Oynatma duraklatıldığında parçayı profilinizden kaldırır
+morphe_music_discord_rpc_hide_when_paused_title,Hide when paused,Duraklatıldığında gizle
+morphe_music_discord_rpc_metadata_cleanup_summary,"Remove clutter such as \""Official Video\"", \""Remastered\"" and \""- Topic\""","\""Resmî Video\"", \""Yeniden Düzenlendi\"" ve \""- Topic\"" gibi dağınıklıkları kaldırır"""
+morphe_music_discord_rpc_metadata_cleanup_title,Clean up metadata,Meta verileri temizle
+morphe_music_discord_rpc_show_album_summary,Show the album name with the artwork,Albüm adını kapak görseliyle gösterir
+morphe_music_discord_rpc_show_album_title,Show album name,Albüm adını göster
+morphe_music_discord_rpc_show_buttons_summary,Show a button that opens the track in YouTube Music,Parçayı YouTube Music'te açan bir düğme gösterir
+morphe_music_discord_rpc_show_buttons_title,Show button,Düğmeyi göster
+morphe_music_discord_rpc_show_timestamps_summary,Show the elapsed and remaining time of the track,Parçanın geçen ve kalan süresini gösterir
+morphe_music_discord_rpc_show_timestamps_title,Show timestamps,Zaman damgalarını göster
+morphe_music_discord_rpc_state_template_summary,"Placeholders: {song.name}, {artist.name}, {album.name}","Yer tutucular: {song.name}, {artist.name}, {album.name}"
+morphe_music_discord_rpc_state_template_title,Second line,İkinci satır
+morphe_music_discord_rpc_templates_category_title,Text,Metin
+morphe_music_downloads_failed_reason,Download failed: %s,İndirme başarısız oldu: %s
+morphe_music_downloads_open_file,Open file,Dosyayı aç
+morphe_music_downloads_stream_already_saved,Stream download already saved,Akış indirmesi zaten kaydedilmiş
+morphe_music_downloads_stream_complete,Stream download saved,Akış indirmesi kaydedildi
+morphe_music_downloads_storage_permission,"Allow storage access, then tap Download again","Depolama erişimine izin verin, sonra tekrar İndir'e dokunun"
+morphe_music_enable_audio_video_switch_summary,Try to switch Audio Track Version and Official Music Video,Ses Parçası Versiyonu ve Resmî Müzik Videosu arasında geçiş yapmayı dener
+morphe_music_enable_audio_video_switch_title,Enable audio/video switch,Ses/video geçişini etkinleştir
+morphe_music_audio_video_switch_no_match,No matching song or music video found,Eşleşen şarkı veya müzik videosu bulunamadı
+morphe_music_audio_video_switch_choose_video_title,Choose the music video,Müzik videosunu seçin
+morphe_music_audio_video_switch_choose_song_title,Choose the song,Şarkıyı seçin
+morphe_music_audio_video_switch_choose_message,Several versions of “%1$s” match. Your choice is remembered,"""%1$s"" seçeneğinin birden fazla sürümü eşleşiyor. Seçiminiz hatırlanır"
+morphe_music_audio_video_switch_confirm_message,Not sure this is the same recording as “%1$s”. Tap it to switch. Your choice is remembered,"Bunun ""%1$s"" ile aynı kayıt olduğundan emin değiliz. Geçiş yapmak için dokunun. Seçiminiz hatırlanır"
+morphe_music_fade_in_duration_summary,"Seconds of the track over which the volume rises. Counted in track time, so a faster playback speed shortens it. Shortened in proportion when the track is shorter than both fades",Sesin yükseldiği parçanın saniyeleri. Parça zamanında sayılır; daha hızlı oynatma süreyi kısaltır. Parça her iki geçişten de kısaysa orantılı olarak kısalır
+morphe_music_fade_in_duration_title,Fade-in duration,Sesi açma süresi
+morphe_music_fade_in_enabled_summary,"Raises the volume from silence over the first seconds of every track, including a repeat-one loop and a seek back to the start. Not used while Crossfade is on",Her parçanın ilk saniyelerinde sesi sessizlikten yükseltir; tekrarla-bir döngüsü ve başa sarma dâhil. Çapraz geçiş açıkken kullanılmaz
+morphe_music_fade_in_enabled_title,Fade in,Girişte sesi aç
+morphe_music_fade_on_pause_resume_duration_title,Pause and resume fade duration,Duraklatma ve sürdürmede soldurma süresi
+morphe_music_fade_on_pause_resume_summary,"Fades the volume out over the chosen time when you pause and back in when you resume. The player shows the pause at once, and the song keeps playing, quieter, until the fade ends","Duraklattığınızda sesi seçilen sürede kısar ve sürdürdüğünüzde geri açar. Oynatıcı duraklamayı hemen gösterir ve şarkı, geçiş bitene kadar daha sessiz çalmaya devam eder"
+morphe_music_fade_on_pause_resume_title,Fade on pause and resume,Duraklatma ve sürdürmede soldurma
+morphe_music_fade_out_duration_summary,"Seconds before the end of the track over which the volume falls. Counted in track time, so a faster playback speed shortens it. Shortened in proportion when the track is shorter than both fades","Sesin azaldığı, parçanın bitişinden önceki saniyeler. Parça zamanında sayılır; daha hızlı oynatma süreyi kısaltır. Parça her iki geçişten de kısaysa orantılı olarak kısalır"
+morphe_music_fade_out_duration_title,Fade-out duration,Sesi kısma süresi
+morphe_music_fade_out_enabled_summary,"Lowers the volume to silence over the last seconds of a track with a known length, such as a song, but not a live stream. Not used while Crossfade is on",Şarkı gibi süresi bilinen bir parçanın son saniyelerinde sesi sessizliğe indirir; canlı yayınlar dâhil değil. Çapraz geçiş açıkken kullanılmaz
+morphe_music_fade_out_enabled_title,Fade out,Çıkışta sesi kıs
+morphe_music_fade_screen_summary,Fade the volume in and out at the start and end of tracks,Parçaların başında ve sonunda sesi açar ve kısar
+morphe_music_fade_screen_title,Fade in and out,Sesi açma ve kısma
+morphe_music_downloads_category_title,Downloads,İndirmeler
+morphe_music_download_method_title,Download method,İndirme yöntemi
+morphe_music_download_method_entry_stream,Stream download (default),Akış indirmesi (varsayılan)
+morphe_music_download_method_entry_device_files,Device files,Cihaz dosyaları
+morphe_music_download_method_entry_delegated,YouTube Music / external app,YouTube Music / harici uygulama
+morphe_music_download_method_info,Info,Bilgi
+morphe_music_download_method_info_title,About download methods,İndirme yöntemleri hakkında
+morphe_music_download_method_help_stream,"Applies to songs, albums and playlists.\n        Saves private copies inside the app for online and offline playback, with green checks in Library, Downloads.\n        Single songs save audio; playlists and albums also save the video when one exists.\n        Other apps and Device files cannot see these copies. Radio and lyrics need internet.\n        Download again to remove a copy. Changing this never deletes saved downloads","""Şarkılara, albümlere ve oynatma listelerine uygulanır.\n        Çevrimiçi ve çevrimdışı oynatma için uygulama içinde özel kopyalar kaydeder; Kitaplık, İndirmeler'de yeşil onay işaretleri görünür.\n        Tek şarkılar ses kaydeder; oynatma listeleri ve albümler, varsa videoyu da kaydeder.\n        Diğer uygulamalar ve Cihaz dosyaları bu kopyaları göremez. Radyo ve şarkı sözleri internet gerektirir.\n        Bir kopyayı kaldırmak için yeniden indirin. Bunu değiştirmek kaydedilmiş indirmeleri asla silmez"""
+morphe_music_download_method_help_device_files,"This is the older method.\n        Applies to songs, albums and playlists. Saves audio files in Music/RVX that Device files and other apps can see;\n        albums and playlists also create a Device files playlist. Library, Downloads opens the device files library.\n        Files do not get stream-download checkmarks. Changing this never deletes saved downloads","""Bu daha eski yöntemdir.\n        Şarkılara, albümlere ve oynatma listelerine uygulanır. Cihaz dosyalarının ve diğer uygulamaların görebildiği Music/RVX klasörüne ses dosyaları kaydeder;\n        albümler ve oynatma listeleri ayrıca bir Cihaz dosyaları oynatma listesi oluşturur. Kitaplık, İndirmeler cihaz dosyaları kitaplığını açar.\n        Dosyalara akış indirmesi onay işareti gelmez. Bunu değiştirmek kaydedilmiş indirmeleri asla silmez"""
+morphe_music_download_method_help_delegated,"Leaves all downloads to YouTube Music,\n        which normally needs Premium. The external overrides below can send single songs to your downloader app instead;\n        they do not send albums or playlists. This patch saves no new copies or files.\n        Changing this never deletes saved downloads","""Tüm indirmeleri YouTube Music'e bırakır;\n        bu genellikle Premium gerektirir. Aşağıdaki harici geçersiz kılmalar tek şarkıları bunun yerine indirici uygulamanıza gönderebilir;\n        albüm veya oynatma listesi göndermezler. Bu yama yeni kopya veya dosya kaydetmez.\n        Bunu değiştirmek kaydedilmiş indirmeleri asla silmez"""
+morphe_music_download_quality_title,Audio download quality,Ses indirme kalitesi
+morphe_music_download_quality_summary,"Audio quality for new song, album and playlist downloads with Stream download or Device files, and for the audio of playlist and album videos. Highest takes the best source offered to your account by the available clients, including 256 kbps when offered; it does not unlock Premium. High targets standard high Opus, Normal targets 128 kbps AAC, and Low targets 48 kbps AAC or about 50 kbps Opus. Missing tiers use an available lower tier first, then the nearest higher tier. Existing downloads stay unchanged; remove a copy before downloading it at another quality. YouTube Music and external apps use their own settings","Akış indirmesi veya Cihaz dosyalarıyla yeni şarkı, albüm ve oynatma listesi indirmeleri için, ayrıca oynatma listesi ve albüm videolarının sesi için ses kalitesi. En yüksek, kullanılabilir istemcilerin hesabınıza sunduğu en iyi kaynağı alır; sunulduğunda 256 kbps dâhil; Premium kilidini açmaz. Yüksek, standart yüksek Opus'u hedefler; Normal 128 kbps AAC'yi, Düşük 48 kbps AAC'yi veya yaklaşık 50 kbps Opus'u hedefler. Eksik kademeler önce kullanılabilir daha düşük bir kademeyi, sonra en yakın yüksek kademeyi kullanır. Mevcut indirmeler değişmeden kalır; başka bir kalitede indirmek için önce kopyayı kaldırın. YouTube Music ve harici uygulamalar kendi ayarlarını kullanır"
+morphe_music_download_quality_highest,Highest,En yüksek
+morphe_music_download_quality_high,High,Yüksek
+morphe_music_download_quality_normal,Normal,Normal
+morphe_music_download_quality_low,Low,Düşük
+morphe_music_download_video_quality_title,Video download quality,Video indirme kalitesi
+morphe_music_download_video_quality_summary,"Picture quality of the videos saved with new playlist and album downloads in Stream download mode. The quality is an upper limit: each video is saved at the highest picture it offers at or below it, in a format this device can play smoothly, and in the smallest file when several fit. The default is Medium (360p). Higher qualities use much more storage, tens of megabytes for a single song at Full HD. Existing downloads stay unchanged; remove a download and download it again to save it at another quality. Device files and YouTube Music or external downloads do not save videos","Akış indirmesi modunda yeni oynatma listesi ve albüm indirmeleriyle kaydedilen videoların görüntü kalitesi. Kalite bir üst sınırdır: her video, bu cihazın akıcı oynatabildiği bir biçimde, kendisinin sunduğu en yüksek görüntüyle ve birden fazlası uygun olduğunda en küçük dosyayla kaydedilir. Varsayılan Orta'dır (360p). Daha yüksek kaliteler çok daha fazla depolama kullanır; tek bir şarkı Tam HD'de onlarca megabayttır. Mevcut indirmeler değişmeden kalır; başka bir kalitede kaydetmek için indirmeyi kaldırıp yeniden indirin. Cihaz dosyaları ve YouTube Music veya harici indirmeler video kaydetmez"
+morphe_music_download_video_quality_low,Low (144p),Düşük (144p)
+morphe_music_download_video_quality_medium,Medium (360p),Orta (360p)
+morphe_music_download_video_quality_medium_high,Medium high (480p),Orta yüksek (480p)
+morphe_music_download_video_quality_high,High (720p),Yüksek (720p)
+morphe_music_download_video_quality_full_hd,Full HD (1080p),Tam HD (1080p)
+morphe_music_downloaded_checkmarks_title,Downloaded checkmarks,İndirildi onay işaretleri
+morphe_music_downloaded_checkmarks_summary,"Shows a green check at the right end of songs, albums and playlists that have a stream download, including copies saved before changing Download method","Akış indirmesi olan şarkıların, albümlerin ve oynatma listelerinin sağ ucunda, İndirme yöntemini değiştirmeden önce kaydedilen kopyalar dâhil yeşil bir onay işareti gösterir"
+morphe_music_start_downloaded_in_audio_title,Start downloaded songs in audio mode,İndirilen şarkıları ses modunda başlat
+morphe_music_start_downloaded_in_audio_summary,"Songs with a stream download start in audio mode, so the saved copy is used. The Song/Video switch still reaches the online video. Also applies to copies saved before changing Download method",Akış indirmesi olan şarkılar ses modunda başlar; böylece kaydedilmiş kopya kullanılır. Şarkı/Video geçişi yine de çevrimiçi videoya ulaşır. İndirme yöntemini değiştirmeden önce kaydedilen kopyalara da uygulanır
+morphe_music_open_downloads_title,Open stream downloads,Akış indirmelerini aç
+morphe_music_open_downloads_summary,"Opens Library, Downloads: the playlists, albums and No Playlist songs saved with Stream download, with or without a connection","Kitaplık, İndirmeler'i açar: Akış indirmesiyle kaydedilen oynatma listeleri, albümler ve Oynatma Listesi Olmayan şarkılar; bağlantılı veya bağlantısız"
+morphe_music_open_downloads_ready,Offline ready: %1$s of %2$s. Songs that are not ready fill in while you are online,Çevrimdışı hazır: %2$s içinde %1$s. Hazır olmayan şarkılar çevrimiçiyken dolar
+morphe_music_export_device_files_title,Export device files,Cihaz dosyalarını dışa aktar
+morphe_music_export_device_files_summary,Copy a saved device file or playlist to a folder you choose,Kaydedilmiş bir cihaz dosyasını veya oynatma listesini seçtiğiniz bir klasöre kopyalayın
+morphe_music_stream_downloads_title,Stream downloads,Akış indirmeleri
+morphe_music_stream_downloads_summary,"%1$s saved for local playback, %2$s MB. Tap to delete them","%1$s yerel oynatma için kaydedildi, %2$s MB. Silmek için dokunun"
+morphe_music_stream_downloads_count_song_one,1 song,1 şarkı
+morphe_music_stream_downloads_count_songs,%d songs,%d şarkı
+morphe_music_stream_downloads_count_copy_one,1 stream download,1 akış indirmesi
+morphe_music_stream_downloads_count_copies,%d stream downloads,%d akış indirmesi
+morphe_music_stream_downloads_count_video_one,1 video,1 video
+morphe_music_stream_downloads_count_videos,%d videos,%d video
+morphe_music_stream_downloads_count_and,%1$s and %2$s,%1$s ve %2$s
+morphe_music_stream_downloads_none,No stream downloads saved,Kaydedilmiş akış indirmesi yok
+morphe_music_stream_downloads_pending_summary,No stream downloads saved yet. A download is running or waiting to resume. Tap to cancel it,Henüz kaydedilmiş akış indirmesi yok. Bir indirme çalışıyor veya devam etmeyi bekliyor. İptal etmek için dokunun
+morphe_music_stream_downloads_cancel_title,Cancel pending stream downloads?,Bekleyen akış indirmeleri iptal edilsin mi?
+morphe_music_stream_downloads_cancel_message,"Stream downloads that are running or waiting to resume are canceled, and anything they saved so far is deleted. Songs saved as device files in Music/RVX and Device files are not affected",Çalışan veya devam etmeyi bekleyen akış indirmeleri iptal edilir ve şu ana kadar kaydettikleri silinir. Music/RVX ve Cihaz dosyaları klasörüne cihaz dosyası olarak kaydedilen şarkılar etkilenmez
+morphe_music_stream_downloads_cancel_confirm,Stop downloads,İndirmeleri durdur
+morphe_music_stream_downloads_canceled,Pending stream downloads canceled,Bekleyen akış indirmeleri iptal edildi
+morphe_music_stream_downloads_delete_title,Delete all stream downloads,Tüm akış indirmelerini sil
+morphe_music_stream_downloads_delete_message,Delete %1$s (%2$s MB)? Songs saved as device files in Music/RVX and Device files are not affected,%1$s (%2$s MB) silinsin mi? Music/RVX ve Cihaz dosyaları klasörüne cihaz dosyası olarak kaydedilen şarkılar etkilenmez
+morphe_music_stream_downloads_deleted,Deleted %1$s,%1$s silindi
+morphe_music_download_item,Download,İndir
+morphe_music_remove_download,Remove download,İndirmeyi kaldır
+morphe_music_song_menu_needs_connection,Song options have not been saved yet. Open this page with internet to load the regular song menu,Şarkı seçenekleri henüz kaydedilmedi. Normal şarkı menüsünü yüklemek için bu sayfayı internetle açın
+morphe_music_remove_song_title,Remove this download?,Bu indirme kaldırılsın mı?
+morphe_music_remove_song_message,The saved stream copy of this song is deleted from the app. Songs saved as device files are not affected,Bu şarkının kaydedilmiş akış kopyası uygulamadan silinir. Cihaz dosyası olarak kaydedilen şarkılar etkilenmez
+morphe_music_remove_song_message_lists,"The saved stream copy of this song is deleted from the app. It also belongs to %s, which will lack it. Songs saved as device files are not affected",Bu şarkının kaydedilmiş akış kopyası uygulamadan silinir. Ayrıca %s listesine aittir ve o bundan yoksun kalır. Cihaz dosyası olarak kaydedilen şarkılar etkilenmez
+morphe_music_remove_list_title,Remove this playlist download?,Bu oynatma listesi indirmesi kaldırılsın mı?
+morphe_music_remove_list_message,"The saved stream copies of this playlist or album are deleted from the app. Songs that another downloaded playlist or album needs, or that you downloaded on their own, are kept. Songs saved as device files are not affected",Bu oynatma listesi veya albümün kaydedilmiş akış kopyaları uygulamadan silinir. Başka bir indirilmiş oynatma listesinin veya albümün ihtiyacı olan ya da tek başına indirdiğiniz şarkılar tutulur. Cihaz dosyası olarak kaydedilen şarkılar etkilenmez
+morphe_music_remove_song_done,Download removed,İndirme kaldırıldı
+morphe_music_remove_list_done,Playlist download removed: %s deleted,Oynatma listesi indirmesi kaldırıldı: %s silindi
+morphe_music_remove_failed,Could not remove the download: %s,İndirme kaldırılamadı: %s
+morphe_music_offline_library_albums,Albums and playlists,Albümler ve oynatma listeleri
+morphe_music_offline_library_untitled,Playlist,Oynatma listesi
+morphe_music_downloads_no_playlist,No Playlist,Oynatma Listesi Yok
+morphe_music_offline_library_song_one,1 song,1 şarkı
+morphe_music_offline_library_songs_count,%d songs,%d şarkı
+morphe_music_offline_library_not_enabled,Offline downloads are not available in this app version,Çevrimdışı indirmeler bu uygulama sürümünde kullanılamıyor
+morphe_music_offline_library_not_ready,Could not start playback yet. Play any song first,Henüz oynatma başlatılamadı. Önce herhangi bir şarkı oynatın
+morphe_music_player_unavailable_offline,Unavailable offline,Çevrimdışı kullanılamıyor
+morphe_music_not_in_playlist,Not in a playlist,Bir oynatma listesinde değil
+morphe_music_playlist_download_complete,Playlist ready in Device files: %s tracks,Oynatma listesi Cihaz dosyaları'nda hazır: %s parça
+morphe_music_playlist_download_complete_one,Playlist ready in Device files: 1 track,Oynatma listesi Cihaz dosyaları'nda hazır: 1 parça
+morphe_music_playlist_download_failed,Playlist download failed: %s,Oynatma listesi indirmesi başarısız oldu: %s
+morphe_music_playlist_download_progress,Downloading track %1$s of %2$s,%2$s parçadan %1$s indiriliyor
+morphe_music_playlist_download_started,Playlist download started,Oynatma listesi indirmesi başladı
+morphe_music_playlist_stream_already_saved,Stream downloads already saved: %s,Akış indirmeleri zaten kaydedilmişti: %s
+morphe_music_playlist_stream_complete,Stream downloads saved: %s,Akış indirmeleri kaydedildi: %s
+morphe_music_playlist_stream_already_saved_videos,"Stream downloads already saved: %1$s, %2$s","Akış indirmeleri zaten kaydedilmişti: %1$s, %2$s"
+morphe_music_playlist_stream_complete_videos,"Stream downloads saved: %1$s, %2$s","Akış indirmeleri kaydedildi: %1$s, %2$s"
+morphe_music_playlist_videos_failed,%s not saved,%s kaydedilmedi
+morphe_music_playlist_video_progress,Saving video %1$s of %2$s,%2$s videodan %1$s kaydediliyor
+morphe_music_playlist_unavailable_skipped,%s unavailable skipped,%s kullanılamayan atlandı
+morphe_music_playlist_count_track_one,1 track,1 parça
+morphe_music_playlist_count_tracks,%d tracks,%d parça
+morphe_music_playlist_count_list_one,1 downloaded playlist or album,1 indirilmiş oynatma listesi veya albüm
+morphe_music_playlist_count_lists,%d downloaded playlists or albums,%d indirilmiş oynatma listesi veya albüm
+morphe_music_jam_add_to_queue,Add to Jam queue,Jam kuyruğuna ekle
+morphe_music_jam_added_to_jam,Added to Jam,Jam'e eklendi
+morphe_music_jam_cancel,Cancel,İptal
+morphe_music_jam_cancel_joining,Cancel joining,Katılmayı iptal et
+morphe_music_jam_cancelled,Joining cancelled,Katılma iptal edildi
+morphe_music_jam_choose_playback,Choose where to play,Nerede oynatılacağını seçin
+morphe_music_jam_code_clip,Jam code,Jam kodu
+morphe_music_jam_code_example,ABCD-EFGH,ABCD-EFGH
+morphe_music_jam_code_expires,Enter this code on a nearby device. Wi-Fi Aware works across separate LANs when supported. Expires in %s minutes,"Bu kodu yakındaki bir cihazda girin. Wi-Fi Aware, desteklendiğinde ayrı LAN'lar arasında çalışır. Süresi %s dakika içinde doluyor"
+morphe_music_jam_companion_package_summary,Choose the installed companion app used for nearby queue sharing,Yakın kuyruk paylaşımı için kullanılan yüklü eşlikçi uygulamayı seçin
+morphe_music_jam_companion_package_title,Jam Layer package,Jam Layer paketi
+morphe_music_jam_connected_aware,Connected via Wi-Fi Aware,Wi-Fi Aware ile bağlandı
+morphe_music_jam_connected_bluetooth,Connected via Bluetooth,Bluetooth ile bağlandı
+morphe_music_jam_connected_wifi,Connected via Wi-Fi,Wi-Fi ile bağlandı
+morphe_music_jam_controls_summary,Host or join a nearby Jam and manage the session,Yakındaki bir Jam'e ev sahipliği yapın veya katılın ve oturumu yönetin
+morphe_music_jam_controls_title,Jam controls,Jam kontrolleri
+morphe_music_jam_copy_code,Copy code,Kodu kopyala
+morphe_music_jam_copy_link,Copy link,Bağlantıyı kopyala
+morphe_music_jam_details,Details,Ayrıntılar
+morphe_music_jam_disconnected,Jam disconnected,Jam bağlantısı kesildi
+morphe_music_jam_done,Done,Tamam
+morphe_music_jam_download_summary,Open the latest Jam Layer release in your browser,En son Jam Layer sürümünü tarayıcınızda açın
+morphe_music_jam_download_title,Download Jam Layer to get working,Çalıştırmak için Jam Layer'ı indirin
+morphe_music_jam_edits_locked,Edits locked,Düzenlemeler kilitli
+morphe_music_jam_edits_open,Edits open,Düzenlemeler açık
+morphe_music_jam_enable_layer_first,Enable Jam Layer first,Önce Jam Layer'ı etkinleştirin
+morphe_music_jam_enable_patch_first,"Enable Jam queue sharing in settings, then restart YouTube Music","Ayarlarda Jam kuyruk paylaşımını etkinleştirin, sonra YouTube Music'i yeniden başlatın"
+morphe_music_jam_enabled_summary,Enables the Jam integration after YouTube Music restarts,YouTube Music yeniden başlatıldıktan sonra Jam bütünleşmesini etkinleştirir
+morphe_music_jam_enabled_title,Enable Jam queue sharing,Jam kuyruk paylaşımını etkinleştir
+morphe_music_jam_end_jam,End Jam,Jam'i bitir
+morphe_music_jam_finding_host,Finding your host on Wi-Fi…,Wi-Fi üzerinden ev sahibiniz aranıyor…
+morphe_music_jam_guest_edits,Guests can edit the queue,Misafirler kuyruğu düzenleyebilir
+morphe_music_jam_install_layer_first,Install the selected Jam Layer package first,Önce seçilen Jam Layer paketini kurun
+morphe_music_jam_invalid_invite,Enter the eight-character code or paste an invitation,Sekiz karakterli kodu girin veya bir davet yapıştırın
+morphe_music_jam_invalid_package,Enter a valid Android package name,Geçerli bir Android paket adı girin
+morphe_music_jam_invitation_clip,Jam invitation,Jam daveti
+morphe_music_jam_invite_message,Scan to join and edit this queue. Ending the Jam revokes the invitation,Bu kuyruğa katılmak ve düzenlemek için tarayın. Jam'i bitirmek daveti geçersiz kılar
+morphe_music_jam_invite_people,Invite people,İnsanları davet et
+morphe_music_jam_invite_title,Invite to your Jam,Jam'inize davet edin
+morphe_music_jam_join,Join,Katıl
+morphe_music_jam_join_hint,Enter the code shown on the host. Wi-Fi Aware can connect nearby devices even when their LANs differ,"Ev sahibinde gösterilen kodu girin. Wi-Fi Aware, LAN'ları farklı olsa bile yakın cihazları bağlayabilir"
+morphe_music_jam_join_with_code,Join with a code,Kodla katıl
+morphe_music_jam_join_your_jam,Join your Jam,Jam'inize katılın
+morphe_music_jam_joining_help,Keep both devices nearby. You can cancel while we look for the host,Her iki cihazı da yakın tutun. Ev sahibini ararken iptal edebilirsiniz
+morphe_music_jam_joining_jam,Joining Jam,Jam'e katılınıyor
+morphe_music_jam_leave_jam,Leave Jam,Jam'den ayrıl
+morphe_music_jam_listen_together,Listen together,Birlikte dinle
+morphe_music_jam_listening_together,Listening together,Birlikte dinleniyor
+morphe_music_jam_loading_song_options,Loading song options…,Şarkı seçenekleri yükleniyor…
+morphe_music_jam_manage,Manage,Yönet
+morphe_music_jam_many_connected,%s people connected,%s kişi bağlı
+morphe_music_jam_move_host_here,Move the host here,Ev sahibini buraya taşı
+morphe_music_jam_no_browser,No browser is available to download Jam Layer,Jam Layer'ı indirmek için kullanılabilir tarayıcı yok
+morphe_music_jam_one_connected,%s person connected,%s kişi bağlı
+morphe_music_jam_open,Open,Aç
+morphe_music_jam_open_song_first,Open a song in YouTube Music first,Önce YouTube Music'te bir şarkı açın
+morphe_music_jam_package_example,app.example.jam,app.example.jam
+morphe_music_jam_package_message,Use an installed companion package. Pairing requires your approval and a local capability token,"Yüklü bir eşlikçi paketi kullanın. Eşleştirme, onayınızı ve yerel bir yetenek belirteci gerektirir"
+morphe_music_jam_package_saved,Package saved. Set up Jam Layer to connect,Paket kaydedildi. Bağlanmak için Jam Layer'ı kurun
+morphe_music_jam_participant_help,"The host plays the music. Add, move or remove songs directly in the YouTube Music queue","Ev sahibi müziği oynatır. Şarkıları doğrudan YouTube Music kuyruğunda ekleyin, taşıyın veya kaldırın"
+morphe_music_jam_play_next,Play next in Jam,Jam'de sıradaki olarak oynat
+morphe_music_jam_play_on_host,Play on host,Ev sahibinde oynat
+morphe_music_jam_play_track,Play this Jam track,Bu Jam parçasını oynat
+morphe_music_jam_probe_summary,Host or join a nearby Jam and edit its queue through Jam Layer,Yakındaki bir Jam'e ev sahipliği yapın veya katılın ve kuyruğunu Jam Layer üzerinden düzenleyin
+morphe_music_jam_probe_title,Jam queue sharing,Jam kuyruk paylaşımı
+morphe_music_jam_queue_changed_gesture,Queue changed; try the gesture again,Kuyruk değişti; hareketi yeniden deneyin
+morphe_music_jam_quit_and_play,Quit Jam and play locally,Jam'den çık ve yerel oynat
+morphe_music_jam_reconnecting_host,Reconnecting to your host…,Ev sahibinize yeniden bağlanılıyor…
+morphe_music_jam_reconnecting_toast,Jam is reconnecting; try again shortly,Jam yeniden bağlanıyor; birazdan yeniden deneyin
+morphe_music_jam_scan_qr,Scan QR,QR kodu tara
+morphe_music_jam_seek_not_ready,Song did not become ready to seek,Şarkı sarmaya hazır hale gelmedi
+morphe_music_jam_seek_to,Seek to %s?,%s konumuna sarılsın mı?
+morphe_music_jam_setup_layer,Set up Jam Layer,Jam Layer'ı kur
+morphe_music_jam_share_prompt,Share a queue. Let everyone add songs,Bir kuyruk paylaşın. Herkes şarkı eklesin
+morphe_music_jam_show_qr,Show QR,QR kodunu göster
+morphe_music_jam_song_options_failed,Could not open song options,Şarkı seçenekleri açılamadı
+morphe_music_jam_song_options_unavailable,Song options unavailable; try again,Şarkı seçenekleri kullanılamıyor; yeniden deneyin
+morphe_music_jam_start_jam,Start a Jam,Bir Jam başlat
+morphe_music_jam_unavailable_toast,Jam is unavailable; the track was not added,Jam kullanılamıyor; parça eklenmedi
+morphe_music_jam_unsupported,Unsupported during Jam,Jam sırasında desteklenmiyor
+morphe_music_jam_update_host_controls,Update the host’s Jam patch to use pause and resume,Duraklatma ve sürdürmeyi kullanmak için ev sahibinin Jam yamasını güncelleyin
+morphe_music_jam_updating,Updating Jam…,Jam güncelleniyor…
+morphe_music_jam_use_package,Use package,Paketi kullan
+morphe_music_jam_waiting_host_queue,Waiting for the host queue,Ev sahibi kuyruğu bekleniyor
+morphe_music_jam_waiting_people,Waiting for people,İnsanlar bekleniyor
+morphe_music_jam_wifi_message,"Turn on Wi-Fi, then try starting or joining the Jam again",Jam'i yeniden başlatmayı veya katılmayı denemek için Wi-Fi'ı açın
+morphe_music_jam_wifi_settings,Open Wi-Fi settings,Wi-Fi ayarlarını aç
+morphe_music_jam_wifi_title,Turn on Wi-Fi?,Wi-Fi açılsın mı?
+morphe_music_jam_your_jam,Your Jam,Jam'iniz
+morphe_music_lastfm_love_on_like_summary,Automatically love tracks on Last.fm when you like them on YouTube Music (and remove love when unliked or disliked),YouTube Music'te beğendiğiniz parçaları Last.fm'de otomatik olarak sevilen yapın (beğenisi kaldırıldığında veya beğenilmediğinde sevgiyi de kaldırır)
+morphe_music_lastfm_love_on_like_title,Love liked tracks,Beğenilen parçaları sevilen yap
+morphe_music_lastfm_title,Last.fm,Last.fm
+morphe_music_lastfm_token_dialog_instruction,Enter your Last.fm credentials to log in,Oturum açmak için Last.fm kimlik bilgilerinizi girin
+morphe_music_lastfm_token_dialog_login,Log in,Oturum aç
+morphe_music_lastfm_token_dialog_password_hint,Password,Parola
+morphe_music_lastfm_token_dialog_username_hint,Username,Kullanıcı adı
+morphe_music_lastfm_token_status_empty,Please enter username and password,Lütfen kullanıcı adı ve parola girin
+morphe_music_lastfm_token_status_failed,Login failed: %s,Oturum açılamadı: %s
+morphe_music_lastfm_token_status_logging_in,Logging in…,Oturum açılıyor…
+morphe_music_lastfm_token_status_no_session,Failed to get session from Last.fm,Last.fm'den oturum alınamadı
+morphe_music_lastfm_token_status_success,Logged in successfully!,Oturum başarıyla açıldı!
+morphe_music_lastfm_token_summary_logged_in,Logged in as %s. Tap to manage account,%s olarak oturum açıldı. Hesabı yönetmek için dokunun
+morphe_music_lastfm_token_title,Last.fm Account,Last.fm Hesabı
+morphe_music_lastfm_token_toast_saved,Last.fm credentials saved!,Last.fm kimlik bilgileri kaydedildi!
+morphe_music_listenbrainz_title,ListenBrainz,ListenBrainz
+morphe_music_listenbrainz_token_dialog_hint,Token,Belirteç
+morphe_music_listenbrainz_token_dialog_instruction,Enter your ListenBrainz User Token to enable scrobbling,Scrobbling'i etkinleştirmek için ListenBrainz Kullanıcı Belirtecinizi girin
+morphe_music_listenbrainz_token_dialog_verify,Verify,Doğrula
+morphe_music_listenbrainz_token_status_empty,Please enter a token,Lütfen bir belirteç girin
+morphe_music_listenbrainz_token_status_failed,Verification failed: %s,Doğrulama başarısız oldu: %s
+morphe_music_listenbrainz_token_status_invalid,Invalid token: %s,Geçersiz belirteç: %s
+morphe_music_listenbrainz_token_status_invalid_unknown,unknown,bilinmiyor
+morphe_music_listenbrainz_token_status_valid,Valid token! User: %s,Geçerli belirteç! Kullanıcı: %s
+morphe_music_listenbrainz_token_status_validating,Validating…,Doğrulanıyor…
+morphe_music_listenbrainz_token_summary_logged_in,Logged in. Tap to manage account,Oturum açıldı. Hesabı yönetmek için dokunun
+morphe_music_listenbrainz_token_title,ListenBrainz Account,ListenBrainz Hesabı
+morphe_music_listenbrainz_token_toast_cleared,Token cleared,Belirteç temizlendi
+morphe_music_listenbrainz_token_toast_invalid_warning,Warning: Saved token is invalid!,Uyarı: Kaydedilen belirteç geçersiz!
+morphe_music_listenbrainz_token_toast_saved,Token saved,Belirteç kaydedildi
+morphe_music_lyrics_ai_config_status_failed_reason,Connection failed: %s,Bağlantı başarısız oldu: %s
+morphe_music_lyrics_ai_config_summary,"Configure API keys, models, endpoints, and prompts","API anahtarlarını, modelleri, uç noktaları ve istemleri yapılandırın"
+morphe_music_lyrics_local_romanization_dict_downloading,%1$s: %2$d%%,%1$s: %2$d%%
+morphe_music_lyrics_player_live_summary,"Shows the line being sung below the song title and artist in the player, following the translation and romanization modes of the lyrics panel. Tap it to open the lyrics. It is hidden while lyrics load, for tracks without synced lyrics and while the lyrics panel is open","Söylenen satırı oynatıcıda şarkı adının ve sanatçının altında gösterir; şarkı sözleri panelinin çeviri ve romanizasyon modlarını izler. Şarkı sözlerini açmak için dokunun. Şarkı sözleri yüklenirken, eşitlenmiş şarkı sözü olmayan parçalarda ve şarkı sözleri paneli açıkken gizlidir"
+morphe_music_lyrics_player_live_title,Show live lyrics below track title,Parça adının altında canlı şarkı sözlerini göster
+morphe_music_lyrics_romanization_provider_google,Google (Default),Google (Varsayılan)
+morphe_music_lyrics_translation_provider_deepl,DeepL API,DeepL API
+morphe_music_lyrics_translation_provider_gemini,Gemini API,Gemini API
+morphe_music_lyrics_translation_provider_google,"Google (Default, Free)","Google (Varsayılan, Ücretsiz)"
+morphe_music_lyrics_translation_provider_openai_compatible,OpenAI Compatible (Custom),OpenAI Uyumlu (Özel)
+morphe_music_play_album_songs_summary,Plays the song version of album tracks instead of music videos. Requires \'Spoof video streams\',Albüm parçalarının müzik videosu yerine şarkı sürümünü oynatır. \'Video akışlarını taklit et\' gerektirir
+morphe_music_play_album_songs_title,Play albums songs,Albüm şarkılarını oynat
+morphe_music_fifo_add_to_queue_title,Add to queue in tap order,Kuyruğa dokunma sırasına göre ekle
+morphe_music_fifo_add_to_queue_summary,"In a local, unshuffled queue, the song menu’s Add to queue puts songs after your other pending additions, before the rest of Up next. Play next still puts a song immediately next.","Yerel, karıştırılmamış bir kuyrukta şarkı menüsünün Kuyruğa ekle seçeneği şarkıları diğer bekleyen eklemelerinizin arkasına, Sıradaki'lerin geri kalanının önüne koyar. Sıradaki olarak oynat, şarkıyı hemen yanına koymaya devam eder"
+morphe_music_ab_repeat_title,A–B repeat,A–B tekrarı
+morphe_music_ab_repeat_summary,"In Now Playing, tap Set A below the seekbar, then tap Set B at a later point. Tap Clear or seek outside the section to stop repeating.","Şimdi Oynatılıyor'da oynatma çubuğunun altındaki A'yı Ayarla'ya, sonra daha sonraki bir noktada B'yi Ayarla'ya dokunun. Tekrarlamayı durdurmak için Temizle'ye dokunun veya bölümün dışına sarın"
+morphe_music_ab_repeat_set_a,A–B repeat: Set A,A–B tekrarı: A'yı ayarla
+morphe_music_ab_repeat_set_b,A: %1$s · Set B,A: %1$s · B'yi ayarla
+morphe_music_ab_repeat_active,Repeating %1$s – %2$s,%1$s – %2$s tekrarlanıyor
+morphe_music_ab_repeat_clear,Clear,Temizle
+morphe_music_ab_repeat_clear_description,Clear A–B repeat,A–B tekrarını temizle
+morphe_music_ab_repeat_invalid_start,"Set A earlier in the track, leaving room for B.",B için yer bırakarak A'yı parçanın daha önceki bir noktasına ayarlayın
+morphe_music_ab_repeat_invalid_end,Set B at least 0.25 seconds after A and 0.5 seconds before the end.,"B'yi A'dan en az 0,25 saniye sonra ve bitişten en az 0,5 saniye önce ayarlayın"
+morphe_music_ab_repeat_unavailable,A–B repeat is unavailable for the current playback.,A–B tekrarı geçerli oynatma için kullanılamıyor
+morphe_music_playback_source_inspector_title,Playback source inspector,Oynatma kaynağı denetçisi
+morphe_music_playback_source_inspector_summary,View confirmed audio and video sources for the current playback,Geçerli oynatma için onaylanmış ses ve video kaynaklarını görüntüleyin
+morphe_music_playback_source_inspector_now_playing_summary,"View the current playback. In Now Playing, touch and hold the three-dot Menu to inspect video without leaving the player.",Geçerli oynatmayı görüntüleyin. Şimdi Oynatılıyor'da üç noktalı Menü'ye uzun dokunarak oynatıcıdan çıkmadan videoyu denetleyin
+morphe_music_playback_source_inspector_snapshot,Snapshot from when you opened this dialog or last refreshed it.,Bu iletişim kutusunu açtığınızda veya en son yenilediğinizde alınan anlık görüntü
+morphe_music_playback_source_inspector_audio,Audio source: %1$s,Ses kaynağı: %1$s
+morphe_music_playback_source_inspector_video,Video source: %1$s,Video kaynağı: %1$s
+morphe_music_playback_source_inspector_audio_format,Audio format: itag %1$d,Ses biçimi: itag %1$d
+morphe_music_playback_source_inspector_video_format,Video format: itag %1$d,Video biçimi: itag %1$d
+morphe_music_playback_source_inspector_unconfirmed,Unconfirmed,Onaysız
+morphe_music_playback_source_inspector_cached_audio,Cached song audio,Önbellekteki şarkı sesi
+morphe_music_playback_source_inspector_cached_video_audio,Audio from cached video,Önbellekteki videodan ses
+morphe_music_playback_source_inspector_cached_video,Cached video,Önbellekteki video
+morphe_music_playback_source_inspector_refresh,Refresh,Yenile
+morphe_music_playback_source_inspector_close,Close,Kapat
+morphe_music_playback_speed_change_pitch_summary,Pitch rises and falls with playback speed,Ses perdesi oynatma hızıyla yükselir ve alçalır
+morphe_music_playback_speed_change_pitch_title,Change pitch with speed,Hızla birlikte perdeyi değiştir
+morphe_music_playback_speed_summary,"Speed used for all tracks. At 100% the app speed is used, such as the podcast playback speed",Tüm parçalar için kullanılan hız. %100'de uygulama hızı kullanılır; örneğin podcast oynatma hızı
+morphe_music_playback_speed_title,Playback speed,Oynatma hızı
+morphe_music_playlist_track_tap_action_entry_add_to_queue,Add the selected track to the queue,Seçilen parçayı kuyruğa ekle
+morphe_music_playlist_track_tap_action_entry_default,Play the playlist,Oynatma listesini oynat
+morphe_music_playlist_track_tap_action_entry_play_single_track,Play only the selected track,Yalnızca seçilen parçayı oynat
+morphe_music_playlist_track_tap_action_title,Playlist track tap action,Oynatma listesi parça dokunma işlemi
+morphe_music_playlist_track_tap_added_to_queue,Added to queue,Kuyruğa eklendi
+morphe_music_scrobbling_about_summary,"""Scrobbling automatically syncs your YouTube Music usage with your Last.fm or ListenBrainz profile\n\nTo ensure scrobbling is synced during background playback, ensure that YouTube Music’s app battery usage is set to \""Unrestricted\""""","""Scrobbling, YouTube Music kullanımınızı Last.fm veya ListenBrainz profilinizle otomatik eşitler\n\nScrobbling'in arka plan oynatma sırasında eşitlendiğinden emin olmak için YouTube Music'in uygulama pil kullanımının """"Kısıtlı değil"""" olarak ayarlandığından emin olun"""
+morphe_music_scrobbling_custom_regex_summary,"Enter a custom regular expression to remove additional text from song titles, artists, or albums. Example: (?i)\\s*\\((clean|explicit)\\)","Şarkı adlarından, sanatçılardan veya albümlerden ek metinleri kaldırmak için özel bir düzenli ifade girin. Örnek: (?i)\\s*\\((clean|explicit)\\)"
+morphe_music_scrobbling_custom_regex_title,Custom regex cleanup,Özel regex temizleme
+morphe_music_scrobbling_delay_percent_summary,Trigger scrobble after listening to this percentage of the song,Şarkının bu yüzdesini dinledikten sonra scrobble'ı tetikle
+morphe_music_scrobbling_delay_percent_title,Scrobble delay percent,Scrobble gecikme yüzdesi
+morphe_music_scrobbling_delay_seconds_summary,Trigger scrobble after listening for this many seconds,Bu kadar saniye dinledikten sonra scrobble'ı tetikle
+morphe_music_scrobbling_delay_seconds_title,Scrobble delay seconds,Scrobble gecikme saniyeleri
+morphe_music_scrobbling_enabled_title,Enable scrobbling,Scrobbling'i etkinleştir
+morphe_music_scrobbling_guess_album_summary,"When the music does not include an album, look it up on Last.fm so your scrobble is complete","Müzik bir albüm içermediğinde, scrobble'ınız tamamlansın diye Last.fm'de arayın"
+morphe_music_scrobbling_guess_album_title,Fill in missing album,Eksik albümü doldur
+morphe_music_scrobbling_logged_out_toast,Logged out,Oturum kapatıldı
+morphe_music_scrobbling_metadata_cleanup_summary,"Automatically clean common clutter (like \""Official Video\"", \""Remaster\"", \""Live\"") from titles, artists, and albums before scrobbling","Scrobble'dan önce başlıklardan, sanatçılardan ve albümlerden yaygın dağınıklıkları (""Resmî Video"", ""Remaster"", ""Canlı"" gibi) otomatik temizler"
+morphe_music_scrobbling_metadata_cleanup_title,Clean up metadata,Meta verileri temizle
+morphe_music_scrobbling_min_song_duration_summary,Songs shorter than this will not be scrobbled,Bundan kısa şarkılar scrobble edilmez
+morphe_music_scrobbling_min_song_duration_title,Minimum song duration,En az şarkı süresi
+morphe_music_scrobbling_now_playing_title,Submit \'Now Playing\' status,\'Şimdi Oynatılıyor\' durumunu gönder
+morphe_music_scrobbling_parse_title_summary,"Extract artist and track name from the video title using \"" - \"" separator. Useful for reuploaded content where the channel name may be used as the artist","Sanatçı ve parça adını video başlığından "" - "" ayırıcısıyla çıkarır. Kanal adının sanatçı olarak kullanılabildiği yeniden yüklenen içerikler için yararlıdır"
+morphe_music_scrobbling_parse_title_title,Parse artist and track from title,Sanatçı ve parçayı başlıktan ayrıştır
+morphe_music_scrobbling_summary_logged_out,Not logged in. Tap to configure,Oturum açılmadı. Yapılandırmak için dokunun
+morphe_music_spotify_token_dialog_hint,sp_dc,sp_dc
+morphe_music_youtube_cookies_dialog_hint,SID=...; HSID=...; SSID=...; SAPISID=...,SID=...; HSID=...; SSID=...; SAPISID=...
+morphe_notification_dot_color_summary,Changes the color of notification dots,Bildirim noktalarının rengini değiştirir
+morphe_notification_dot_color_title,Notification dot color,Bildirim noktası rengi
+morphe_potoken_provider_summary,"""Fixes playback issues using the built-in PoToken provider (Experimental)\n\nIf you are a YouTube Premium user, this setting may not be required""","""Yerleşik PoToken sağlayıcısını kullanarak oynatma sorunlarını düzeltir (Deneysel)\n\nYouTube Premium kullanıcısıysanız bu ayar gerekli olmayabilir"""
+morphe_potoken_provider_title,PoToken provider,PoToken sağlayıcısı
+morphe_potoken_provider_unavailable_summary,"""Fixes playback issues using the built-in PoToken provider (Experimental)\n\nTo use this feature, turn off \'Spoof video streams\'""","""Yerleşik PoToken sağlayıcısını kullanarak oynatma sorunlarını düzeltir (Deneysel)\n\nBu özelliği kullanmak için \'Video akışlarını taklit et\' seçeneğini kapatın"""
+morphe_proxy_allow_direct_fallback_summary,Connect directly if the proxy fails,Vekil sunucu başarısız olursa doğrudan bağlanır
+morphe_proxy_allow_direct_fallback_title,Allow direct fallback,Doğrudan bağlantı yedeğine izin ver
+morphe_proxy_auth_enabled_summary,Sends Basic authentication with proxy requests,Vekil sunucu istekleriyle Basic kimlik doğrulaması gönderir
+morphe_proxy_auth_enabled_title,Proxy authentication,Vekil sunucu kimlik doğrulaması
+morphe_proxy_auth_password_summary,Password for Basic proxy authentication,Basic vekil sunucu kimlik doğrulaması için parola
+morphe_proxy_auth_password_title,Proxy password,Vekil sunucu parolası
+morphe_proxy_auth_username_summary,Username for Basic proxy authentication,Basic vekil sunucu kimlik doğrulaması için kullanıcı adı
+morphe_proxy_auth_username_title,Proxy username,Vekil sunucu kullanıcı adı
+morphe_proxy_enabled_summary,Routes supported network requests through a configured HTTP or HTTPS proxy,Desteklenen ağ isteklerini yapılandırılmış bir HTTP veya HTTPS vekil sunucusu üzerinden yönlendirir
+morphe_proxy_enabled_title,Enable proxy,Vekil sunucuyu etkinleştir
+morphe_proxy_host_summary,Hostname or IP address of the proxy server,Vekil sunucunun ana bilgisayar adı veya IP adresi
+morphe_proxy_host_title,Proxy host,Vekil sunucu ana bilgisayarı
+morphe_proxy_https_summary,Use HTTPS to connect to the proxy server instead of HTTP,Vekil sunucuya HTTP yerine HTTPS ile bağlan
+morphe_proxy_https_title,Use HTTPS proxy,HTTPS vekil sunucusu kullan
+morphe_proxy_port_summary,Port of the proxy server,Vekil sunucunun bağlantı noktası
+morphe_proxy_port_title,Proxy port,Vekil sunucu bağlantı noktası
+morphe_proxy_screen_summary,Route supported network requests through a proxy,Desteklenen ağ isteklerini bir vekil sunucu üzerinden yönlendirir
+morphe_proxy_screen_title,Network proxy,Ağ vekil sunucusu
+morphe_settings_music_scrobbling_metadata_title,Metadata cleanup,Meta verileri temizleme
+morphe_settings_name_entry_1,ReVanced Extended,ReVanced Extended
+morphe_settings_name_entry_2,Extras,Ekstralar
+morphe_settings_name_entry_3,Tweaks,İnce Ayarlar
+morphe_settings_name_entry_4,Premium,Premium
+morphe_spoof_video_streams_webview_dialog_title,Android System WebView,Android System WebView
+morphe_spoof_video_streams_webview_dialog_message_missing,"""Android System WebView is unavailable.\n\nVideo playback needs Android System WebView. Turn it on and update it to the latest version.\n\nTap OK to open Android System WebView.""","""Android System WebView kullanılamıyor.\n\nVideo oynatma için Android System WebView gerekir. Etkinleştirin ve son sürüme güncelleyin.\n\nAndroid System WebView'i açmak için Tamam'a dokunun."""
+morphe_spoof_video_streams_webview_dialog_message_outdated,"""WebView is out of date (version %s).\n\nVideo playback may fail until Android System WebView is updated to the latest version.\n\nTap OK to open Android System WebView.""","""WebView güncel değil (sürüm %s).\n\nAndroid System WebView son sürüme güncellenene kadar video oynatma başarısız olabilir.\n\nAndroid System WebView'i açmak için Tamam'a dokunun."""
+morphe_spoof_video_streams_webview_dialog_ignore,Do not show again,Bir daha gösterme
+morphe_spoof_video_streams_webview_toast_not_installed,Android System WebView is not installed.\nInstall it to fix video playback,Android System WebView kurulu değil.\nVideo oynatmayı düzeltmek için kurun
+morphe_theme_entry_light,Light,Açık
+morphe_theme_entry_material_you_primary,Material You - Primary,Material You - Birincil
+morphe_theme_entry_material_you_secondary,Material You - Secondary,Material You - İkincil
+morphe_theme_entry_material_you_tertiary,Material You - Tertiary,Material You - Üçüncül
+morphe_theme_entry_modern_youtube,Modern YouTube,Modern YouTube
+morphe_music_disable_audio_ducking_title,Disable audio ducking,Ses alçaltmayı devre dışı bırak
+morphe_music_disable_audio_ducking_summary,"Volume is not lowered when another app plays a short sound, such as a notification",Başka bir uygulama bildirim gibi kısa bir ses çaldığında ses kısılmaz
+revanced_debug_export_logs_to_file_summary,Export RVX debug logs to a file,RVX hata ayıklama günlüklerini bir dosyaya dışa aktarır
+revanced_debug_export_logs_to_file_title,Export debug logs,Hata ayıklama günlüklerini dışa aktar
+revanced_debug_logs_disabled,Debug logging is disabled,Hata ayıklama günlüğü devre dışı
+revanced_debug_logs_export_success,Logs were successfully exported,Günlükler başarıyla dışa aktarıldı
+revanced_debug_logs_failed_to_export,Failed to export logs: %s,Günlükler dışa aktarılamadı: %s
+revanced_debug_logs_none_found,No logs found,Günlük bulunamadı
+morphe_music_disable_loudness_normalization_title,Disable loudness normalization,Ses yüksekliği normalizasyonunu devre dışı bırak
+morphe_music_disable_loudness_normalization_summary,Stops the player from lowering loud tracks to a standard level. Does not change which audio stream plays.,Oynatıcının yüksek sesli parçaları standart bir seviyeye indirmesini önler. Hangi ses akışının oynatıldığını değiştirmez
+morphe_music_prefer_original_audio_stream_title,Prefer original audio stream,Özgün ses akışını tercih et
+morphe_music_prefer_original_audio_stream_summary,Prefers audio without dynamic range compression when available. Keeps DRC audio when it is the only choice and does not modify downloads.,Mevcutken dinamik aralık sıkıştırması olmayan sesi tercih eder. Tek seçenek olduğunda DRC sesini korur ve indirmeleri değiştirmez
+revanced_disable_notification_media_seekbar_summary,Prevents dragging the seekbar on the lock screen and notification panel,Kilit ekranında ve bildirim panelinde oynatma çubuğunun sürüklenmesini önler
+revanced_disable_notification_media_seekbar_title,Disable seekbar,Oynatma çubuğunu devre dışı bırak
+revanced_force_portrait_orientation_summary,Keeps the app in portrait orientation when the device is rotated,Cihaz döndürüldüğünde uygulamayı dikey yönde tutar
+revanced_force_portrait_orientation_title,Force portrait orientation,Dikey yönlendirmeyi zorla
+morphe_music_hide_your_downloads_shelf_summary,"Hides the Your downloads shelf, not the Downloads chip in Library","Kitaplık'taki İndirilenler çipini değil, Sizin indirmeleriniz rafını gizler"
+morphe_music_hide_you_may_also_like_section_summary,Hides the suggested searches shown in Search before you type,Yazmadan önce Arama'da gösterilen önerilen aramaları gizler
+morphe_music_hide_horizontal_shelves_summary,Hides the horizontal shelves in the feed,Akıştaki yatay rafları gizler
+morphe_music_hide_horizontal_shelves_title,Hide horizontal shelves,Yatay rafları gizle
+morphe_music_hide_list_shelves_summary,Hides the list shelves in the feed,Akıştaki liste raflarını gizler
+morphe_music_hide_list_shelves_title,Hide list shelves,Liste raflarını gizle
+morphe_music_hide_new_from_shelf_summary,Hides the \'New from\' shelf in the feed,Akıştaki \'Şunlardan yeni\' rafını gizler
+morphe_music_hide_new_from_shelf_title,Hide \'New from\' shelf,\'Şunlardan yeni\' rafını gizle
+morphe_music_hide_albums_for_you_shelf_summary,Hides the Albums for you shelf in the feed,Akıştaki Sizin için albümler rafını gizler
+morphe_music_hide_albums_for_you_shelf_title,Hide Albums for you shelf,Sizin için albümler rafını gizle
+morphe_music_hide_ask_for_music_shelf_summary,Hides the \'Ask for music\' shelf in the feed,Akıştaki \'Müzik iste\' rafını gizler
+morphe_music_hide_ask_for_music_shelf_title,Hide \'Ask for music\' shelf,\'Müzik iste\' rafını gizle
+morphe_music_hide_keep_listening_shelf_summary,Hides the Keep listening shelf in the feed,Akıştaki Dinlemeye devam rafını gizler
+morphe_music_hide_keep_listening_shelf_title,Hide Keep listening shelf,Dinlemeye devam rafını gizle
+morphe_music_hide_live_performances_shelf_summary,Hides the Live performances shelf in the feed,Akıştaki Canlı performanslar rafını gizler
+morphe_music_hide_live_performances_shelf_title,Hide Live performances shelf,Canlı performanslar rafını gizle
+morphe_music_hide_recaps_shelf_summary,Hides the Recaps shelf in the feed,Akıştaki Özetler rafını gizler
+morphe_music_hide_recaps_shelf_title,Hide Recaps shelf,Özetler rafını gizle
+morphe_music_hide_shows_for_you_shelf_summary,Hides the Shows for you shelf in the feed,Akıştaki Sizin için programlar rafını gizler
+morphe_music_hide_shows_for_you_shelf_title,Hide Shows for you shelf,Sizin için programlar rafını gizle
+revanced_hide_overlay_filter_title,Hide overlay filter,Kaplama süzgecini gizle
+revanced_hide_overlay_filter_summary,Removes the dimming behind player flyout menus,Oynatıcı açılır menülerinin arkasındaki karartmayı kaldırır
+revanced_hide_player_overlay_filter_title,Hide player overlay filter,Oynatıcı kaplama süzgecini gizle
+revanced_hide_player_overlay_filter_summary,Removes the dark tint behind the player controls when tapping once,Bir kez dokunulduğunda oynatıcı kontrollerinin arkasındaki koyu tonu kaldırır
+revanced_hide_flyout_menu_dont_recommend_artist_title,Hide “Don’t recommend artist”,"""Sanatçıyı önerme""yi gizle"
+revanced_hide_navigation_search_tab_summary,Hides the native Search tab when it is available,Yerel Arama sekmesi kullanılabilirken onu gizler
+revanced_hide_navigation_search_tab_title,Hide Search tab,Arama sekmesini gizle
+revanced_hide_notification_media_prev_next_summary,"Hides Previous and Next buttons in media notification, lock screen, and headphone controls","Bildirim, kilit ekranı ve kulaklık kontrollerindeki Önceki ve Sonraki düğmelerini gizler"
+revanced_hide_notification_media_prev_next_title,Hide Previous & Next buttons,Önceki ve Sonraki düğmelerini gizle
+revanced_hide_podcast_episode_download_button_summary,Hides the Download button in podcast show,Podcast programındaki İndir düğmesini gizler
+revanced_hide_podcast_episode_download_button_title,Hide Download button,İndir düğmesini gizle
+morphe_music_hide_get_premium_label_title,Hide \'Get Music Premium\' label,\'Music Premium Al\' etiketini gizle
+morphe_music_hide_get_premium_label_summary,Hides the Get Music Premium footer in the account menu,Hesap menüsündeki Music Premium Al alt bilgisini gizler
+revanced_hide_premium_menu_promotion_summary,Hides the Premium offer under the Download item of the menus,Menülerdeki İndir öğesinin altındaki Premium teklifini gizler
+revanced_hide_premium_menu_promotion_title,Hide Premium offer in menus,Menülerdeki Premium teklifini gizle
+revanced_hide_speed_dial_shelf_summary,Hides Speed dial on Home. Pin and Unpin stay in menus.,Ana Sayfa'daki Hızlı aramayı gizler. Sabitle ve Sabitlemeyi kaldır menülerde kalır
+revanced_hide_speed_dial_shelf_title,Hide \'Speed dial\' shelf,\'Hızlı arama\' rafını gizle
+revanced_hide_toolbar_samples_button_summary,Hides the Samples button in the toolbar of artist and album pages,Sanatçı ve albüm sayfalarının araç çubuğundaki Örnekler düğmesini gizler
+revanced_hide_toolbar_samples_button_title,Hide toolbar Samples button,Araç çubuğu Örnekler düğmesini gizle
+revanced_preference_screen_discord_rpc_title,Discord Rich Presence,Discord Rich Presence
+revanced_preference_screen_feed_title,Feed,Akış
+revanced_preference_screen_scrobbling_title,Scrobbling,Scrobbling
+revanced_restart,Restart,Yeniden başlat
+revanced_restore_navigation_samples_tab_summary,"""Adds the Samples button back to the navigation bar when the app no longer shows it\nOpens the global Samples feed. Has no effect while Hide Samples button is on or when offline""","""Uygulama artık göstermediğinde Örnekler düğmesini gezinme çubuğuna geri ekler\nGenel Örnekler akışını açar. Örnekler düğmesini gizle açıkken veya çevrimdışıyken etkisi yoktur"""
+revanced_restore_navigation_samples_tab_title,Restore Samples button,Örnekler düğmesini geri getir
+revanced_settings_color_history,Recent colors,Son kullanılan renkler
+revanced_settings_color_history_clear,Clear history,Geçmişi temizle
+revanced_settings_color_history_select,Select recent color %s,Son kullanılan %s rengini seç
+revanced_settings_title,RVX,RVX
+revanced_show_navigation_settings_button_summary,"""Adds a Settings button to the end of the navigation bar\nTap it to open the YouTube Music settings, touch and hold it to open the RVX settings""","""Gezinme çubuğunun sonuna bir Ayarlar düğmesi ekler\nYouTube Music ayarlarını açmak için dokunun, RVX ayarlarını açmak için uzun dokunun"""
+revanced_show_navigation_settings_button_title,Show Settings button,Ayarlar düğmesini göster
+revanced_spoof_app_version_target_entry_8_05_50,8.05.50 - Fix update app screen,8.05.50 - Uygulama güncelleme ekranını düzelt
+revanced_swipe_navigation_summary,"Swipe left or right anywhere on the screen to switch between visible navigation items, including custom tabs",Özel sekmeler dâhil görünür gezinme öğeleri arasında geçiş yapmak için ekranın herhangi bir yerinde sola veya sağa kaydırın
+revanced_swipe_navigation_title,Swipe to switch navigation tabs,Gezinme sekmeleri arasında geçiş için kaydırın
+revanced_webview_visitor_data,Visitor Data,Ziyaretçi verileri
+morphe_music_navigation_bar_glass_size_summary,"Adjust the height, the width, the button spacing, the opacity and the rim brightness of the glass navigation bar, with a preview. Buttons that do not fit in the width of the screen are hidden","Cam gezinme çubuğunun yüksekliğini, genişliğini, düğme boşluğunu, saydamlığını ve kenar parlaklığını önizlemeyle ayarlayın. Ekran genişliğine sığmayan düğmeler gizlenir"
+morphe_music_navigation_bar_glass_opacity_title,Opacity,Saydamlık
+morphe_music_navigation_bar_glass_rim_title,Rim brightness,Kenar parlaklığı
+morphe_music_navigation_bar_glass_blur_title,Glass blur,Cam bulanıklığı
+morphe_music_navigation_bar_glass_light_title,Light glass,Açık cam
+morphe_music_navigation_bar_glass_album_tint_title,Album art tint,Albüm kapağı tonu
+morphe_music_miniplayer_glass_style_summary,"Adjust the corner radius, the artwork padding, the rim brightness and the opacity of the glass miniplayer, with a preview","Cam mini oynatıcının köşe yarıçapını, kapak görseli boşluğunu, kenar parlaklığını ve saydamlığını önizlemeyle ayarlayın"
+morphe_music_navigation_bar_glass_preview_samples,Samples,Örnekler
+morphe_music_navigation_bar_glass_preview_explore,Explore,Keşfet
+morphe_music_navigation_bar_glass_preview_library,Library,Kitaplık
+morphe_smart_shuffle_suggested,Suggested,Önerilen
+morphe_smart_shuffle_keep,Keep,Tut
+morphe_smart_shuffle_keep_unavailable,Save to playlist is unavailable for this song.,Bu şarkı için oynatma listesine kaydetme kullanılamıyor
+morphe_smart_shuffle_dismiss,Dismiss,Yoksay
+morphe_smart_shuffle_on,Smart Shuffle on. Long press to turn off.,Akıllı Karıştırma açık. Kapatmak için uzun dokunun
+morphe_smart_shuffle_off,Smart Shuffle off. Long press to turn on.,Akıllı Karıştırma kapalı. Açmak için uzun dokunun
