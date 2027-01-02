@@ -12,7 +12,7 @@ import com.lagradost.cloudstream3.LoadResponse.Companion.addTrailer
 import java.util.Locale
 
 class Nekokun : MainAPI() {
-    override var mainUrl = "https://nekokun.my.id"
+    override var mainUrl = "https://nekokun.my.id/cgi-sys/suspendedpage.cgi"
     override var name = "Nekokun"
     override val hasMainPage = true
     override var lang = "id"

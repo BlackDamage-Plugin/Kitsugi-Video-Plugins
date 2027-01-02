@@ -11,9 +11,9 @@ import kotlinx.coroutines.coroutineScope
 import org.json.JSONObject
 
 class BelgeselProvider : MainAPI() {
-    override var mainUrl = "https://www.dmax.com.tr"
+    override var mainUrl = "https://www.wbd.com/details-of-broadcaster/turkey"
     val tlcUrl = "https://www.tlctv.com.tr"
-    val dmaxUrl = "https://www.dmax.com.tr"
+    val dmaxUrl = "https://www.wbd.com/details-of-broadcaster/turkey"
     val bXUrl = "https://belgeselx.com"
     
     // version bump

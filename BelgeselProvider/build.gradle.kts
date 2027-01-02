@@ -2,7 +2,7 @@ plugins {
     // CloudStream Gradle plugin automatically applied by parent
 }
 
-version = 60
+version = 61
 
 cloudstream {
     authors     = listOf("caca1403")
